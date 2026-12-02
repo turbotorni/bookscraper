@@ -1,0 +1,37 @@
+[20:24:33] P4 run: mode=full_downloads quick=False data=p4_svm/data/full
+[20:24:34] data: 3735 development rows (2231 authors), 954 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}
+[20:24:48] E2 meta           accuracy 0.681 ± 0.017 | balanced_accuracy 0.681 ± 0.018 | roc_auc 0.740 ± 0.017 | f1_macro 0.681 ± 0.017  (14.0s, params {'svm__C': 0.01})
+[20:25:02] E2 style          accuracy 0.593 ± 0.044 | balanced_accuracy 0.593 ± 0.044 | roc_auc 0.628 ± 0.043 | f1_macro 0.591 ± 0.046  (13.8s, params {'svm__C': 0.001})
+[20:25:33] E2 bigrams        accuracy 0.642 ± 0.023 | balanced_accuracy 0.642 ± 0.022 | roc_auc 0.700 ± 0.028 | f1_macro 0.641 ± 0.023  (30.7s, params {'svm__C': 1.0})
+[20:25:49] E2 meta+style     accuracy 0.703 ± 0.018 | balanced_accuracy 0.703 ± 0.018 | roc_auc 0.777 ± 0.025 | f1_macro 0.703 ± 0.018  (16.2s, params {'svm__C': 0.01})
+[20:30:55] E2 meta+bigrams   accuracy 0.729 ± 0.022 | balanced_accuracy 0.729 ± 0.021 | roc_auc 0.804 ± 0.019 | f1_macro 0.729 ± 0.021  (306.4s, params {'prep__bigrams__w__weight': 1.7492855684535902, 'svm__C': 1.0})
+[20:36:18] E2 style+bigrams  accuracy 0.641 ± 0.021 | balanced_accuracy 0.641 ± 0.021 | roc_auc 0.696 ± 0.028 | f1_macro 0.640 ± 0.022  (322.5s, params {'prep__bigrams__w__weight': 30.594117081556707, 'svm__C': 0.01})
+[20:40:14] E2 all            accuracy 0.724 ± 0.017 | balanced_accuracy 0.725 ± 0.016 | roc_auc 0.797 ± 0.024 | f1_macro 0.724 ± 0.017  (236.1s, params {'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.01})
+[21:04:03] E3 permutation: observed 0.725, null 0.491 ± 0.010, p = 0.0020 (500 perms, 1412s)
+[21:04:43] E4 q=0.10: 1459 rows done
+[21:07:42] E4 q=0.20: 2965 rows done
+[21:11:22] E4 q=0.25: 3735 rows done
+[21:15:47] E6 dedup: naive accuracy 0.725 ± 0.013 | balanced_accuracy 0.725 ± 0.013 | roc_auc 0.798 ± 0.025 | f1_macro 0.725 ± 0.013 | dedup accuracy 0.724 ± 0.017 | balanced_accuracy 0.725 ± 0.016 | roc_auc 0.797 ± 0.024 | f1_macro 0.724 ± 0.017 | {'n_books': 10296, 'n_works': 10291, 'n_groups_multi': 5, 'n_books_in_multi_groups': 10, 'n_books_before': 10296, 'download_mass_moved': 5832, 'download_mass_moved_share': 0.00040212206266278033, 'labels_compared': 9385, 'labels_flipped_0_1': 1, 'labels_changed_any': 2}
+[21:19:54] E8 random CV accuracy 0.730 ± 0.009 | balanced_accuracy 0.730 ± 0.010 | roc_auc 0.806 ± 0.008 | f1_macro 0.730 ± 0.009  vs grouped accuracy 0.724 ± 0.017 | balanced_accuracy 0.725 ± 0.016 | roc_auc 0.797 ± 0.024 | f1_macro 0.724 ± 0.017
+[21:19:55] done in 3322.1s -> p4_svm/results/full_downloads
+[22:54:47] data: 3735 development rows (2231 authors), 954 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}
+[22:54:51] check meta           0.6807 (main run 0.6807)
+[22:54:55] check meta+style     0.7031 (main run 0.7031)
+[22:59:42] check meta+bigrams   0.7288 (main run 0.7288)
+[23:02:45] check all            0.7246 (main run 0.7246)
+[23:02:46] paired
+                    added         from           to  diff_mean  diff_sd  folds_improved  n_folds    ci_low  ci_high
+        style, given meta         meta   meta+style   0.022411 0.009523               5        5  0.006964 0.036911
+      bigrams, given meta         meta meta+bigrams   0.048095 0.014758               5        5  0.033049 0.063304
+style, given meta+bigrams meta+bigrams          all  -0.004136 0.009409               1        5 -0.012887 0.006479
+bigrams, given meta+style   meta+style          all   0.021548 0.005029               5        5  0.011767 0.032590
+[23:03:07] wide  bigrams        accuracy 0.642 ± 0.020 | balanced_accuracy 0.643 ± 0.020 | roc_auc 0.699 ± 0.029 | f1_macro 0.642 ± 0.020 (main grid 0.6418) [{'svm__C': 10.0}, {'svm__C': 1.0}, {'svm__C': 10.0}, {'svm__C': 1.0}, {'svm__C': 1.0}]
+[23:03:13] wide  meta+style     accuracy 0.703 ± 0.018 | balanced_accuracy 0.703 ± 0.018 | roc_auc 0.777 ± 0.025 | f1_macro 0.703 ± 0.018 (main grid 0.7031) [{'svm__C': 0.01}, {'svm__C': 0.01}, {'svm__C': 0.001}, {'svm__C': 0.001}, {'svm__C': 0.1}]
+[23:19:58] data: 3735 development rows (2231 authors), 954 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}
+[23:35:47] wide  meta+bigrams   accuracy 0.728 ± 0.021 | balanced_accuracy 0.728 ± 0.021 | roc_auc 0.804 ± 0.019 | f1_macro 0.728 ± 0.021 (main grid 0.7288) [{'prep__bigrams__w__weight': 0.5830951894845301, 'svm__C': 10.0}, {'prep__bigrams__w__weight': 1.7492855684535902, 'svm__C': 10.0}, {'prep__bigrams__w__weight': 1.7492855684535902, 'svm__C': 1.0}, {'prep__bigrams__w__weight': 17.492855684535904, 'svm__C': 0.01}, {'prep__bigrams__w__weight': 5.830951894845301, 'svm__C': 0.1}]
+[00:01:10] wide  all            accuracy 0.724 ± 0.017 | balanced_accuracy 0.725 ± 0.016 | roc_auc 0.797 ± 0.024 | f1_macro 0.724 ± 0.017 (main grid 0.7246) [{'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.01}, {'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.01}, {'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.01}, {'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.001}, {'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.1}]
+[00:01:10] paired (wide grid)
+                    added         from  to  diff_mean  diff_sd  folds_improved  n_folds    ci_low  ci_high
+style, given meta+bigrams meta+bigrams all  -0.003605 0.008503               1        5 -0.012107 0.006029
+bigrams, given meta+style   meta+style all   0.021548 0.005029               5        5  0.011128 0.032016
+[00:30:23] data: 3735 development rows (2231 authors), 954 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}

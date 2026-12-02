@@ -1,0 +1,32 @@
+| feature              |   mean_weight |   sd_weight |   sign_stability | family   | direction     |
+|:---------------------|--------------:|------------:|-----------------:|:---------|:--------------|
+| bigram:said he       |         0.046 |       0.022 |            1.000 | bigram   | popular (+)   |
+| bigram:upon a        |         0.045 |       0.022 |            1.000 | bigram   | popular (+)   |
+| bigram:and began     |         0.044 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:happened that |         0.044 |       0.015 |            1.000 | bigram   | popular (+)   |
+| bigram:the garden    |         0.044 |       0.020 |            1.000 | bigram   | popular (+)   |
+| bigram:only to       |         0.042 |       0.020 |            1.000 | bigram   | popular (+)   |
+| bigram:so on         |         0.040 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:she went      |         0.040 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:do a          |         0.039 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:leave it      |         0.038 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:the evil      |         0.038 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:the student   |         0.038 |       0.017 |            1.000 | bigram   | popular (+)   |
+| bigram:of persons    |         0.038 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:shirt and     |         0.038 |       0.018 |            1.000 | bigram   | popular (+)   |
+| bigram:for my        |         0.037 |       0.015 |            1.000 | bigram   | popular (+)   |
+| bigram:the rock      |        -0.047 |       0.022 |            1.000 | bigram   | unpopular (−) |
+| bigram:the church    |        -0.046 |       0.015 |            1.000 | bigram   | unpopular (−) |
+| bigram:few minutes   |        -0.046 |       0.024 |            1.000 | bigram   | unpopular (−) |
+| bigram:the war       |        -0.044 |       0.020 |            1.000 | bigram   | unpopular (−) |
+| bigram:condition of  |        -0.042 |       0.018 |            1.000 | bigram   | unpopular (−) |
+| bigram:a chair       |        -0.041 |       0.023 |            1.000 | bigram   | unpopular (−) |
+| bigram:and gazed     |        -0.041 |       0.020 |            1.000 | bigram   | unpopular (−) |
+| bigram:the storm     |        -0.040 |       0.016 |            1.000 | bigram   | unpopular (−) |
+| bigram:hand of       |        -0.040 |       0.013 |            1.000 | bigram   | unpopular (−) |
+| bigram:the sick      |        -0.040 |       0.014 |            1.000 | bigram   | unpopular (−) |
+| bigram:whether or    |        -0.039 |       0.018 |            1.000 | bigram   | unpopular (−) |
+| bigram:of jesus      |        -0.039 |       0.017 |            1.000 | bigram   | unpopular (−) |
+| bigram:sorry to      |        -0.039 |       0.017 |            1.000 | bigram   | unpopular (−) |
+| bigram:the bible     |        -0.039 |       0.015 |            1.000 | bigram   | unpopular (−) |
+| bigram:she will      |        -0.039 |       0.021 |            1.000 | bigram   | unpopular (−) |

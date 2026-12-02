@@ -1,0 +1,5 @@
+| model             |   accuracy_mean |   balanced_accuracy_mean |   roc_auc_mean |   accuracy_sd |   balanced_accuracy_sd |   roc_auc_sd |   f1_macro_mean |   f1_macro_sd |   n_folds |   n_test_total |
+|:------------------|----------------:|-------------------------:|---------------:|--------------:|-----------------------:|-------------:|----------------:|--------------:|----------:|---------------:|
+| chance (theory)   |           0.500 |                    0.500 |          0.500 |       nan     |                nan     |      nan     |         nan     |       nan     |   nan     |        nan     |
+| majority class    |           0.592 |                    0.500 |          0.500 |         0.016 |                  0.000 |        0.000 |           0.372 |         0.006 |     5.000 |       7450.000 |
+| stratified random |           0.516 |                    0.494 |          0.494 |         0.020 |                  0.019 |        0.019 |           0.494 |         0.019 |     5.000 |       7450.000 |

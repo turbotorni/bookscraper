@@ -1,0 +1,29 @@
+genre,n,popular,unpopular,n_authors,downloads_median
+Adventure / Action,274,105,169,125,670.0
+Arts / Music / Architecture / Photography,102,45,57,95,830.0
+Biography / Memoir / Autobiography,353,147,206,322,773.0
+Children's / Juvenile / Young Adult,325,127,198,227,641.0
+Cooking / Food / Home,76,32,44,68,759.5
+Drama / Plays,211,85,126,118,714.0
+Fantasy,177,82,95,117,805.0
+Fiction,646,295,351,394,560.0
+Folklore / Mythology / Fairy Tales,151,66,85,129,1025.0
+General / Misc / Unclassified,177,93,84,173,679.0
+Historical Fiction,958,347,611,503,703.5
+History,582,235,347,517,781.5
+Horror / Gothic / Supernatural,182,85,97,145,767.5
+Humor / Satire,115,51,64,83,695.0
+Literature / Criticism / Writing,228,94,134,172,796.5
+Mystery / Detective / Crime,400,138,262,236,599.5
+Nature / Environment / Science,223,87,136,180,817.0
+Philosophy / Psychology / Ethics,172,62,110,141,1099.5
+Poetry,169,71,98,140,826.0
+Regional / Cultural Studies,72,28,44,63,788.5
+Religion / Spirituality / Theology,411,191,220,312,680.0
+Romance,311,124,187,250,610.0
+Science Fiction,256,103,153,175,508.5
+Social Sciences / Society / Politics,320,121,199,269,748.5
+Sports / Recreation / Games,48,23,25,46,729.5
+Transportation / Military / War,64,22,42,62,771.0
+Travel / Geography / Places,312,123,189,252,689.5
+Western,135,64,71,75,604.0

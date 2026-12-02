@@ -1,0 +1,28 @@
+[21:19:58] P4 run: mode=full quick=False data=p4_svm/data/full
+[21:19:58] data: 7450 development rows (3694 authors), 1881 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}
+[21:20:16] E2 meta           accuracy 0.569 ± 0.020 | balanced_accuracy 0.569 ± 0.021 | roc_auc 0.595 ± 0.023 | f1_macro 0.564 ± 0.022  (16.7s, params {'svm__C': 0.001})
+[21:20:35] E2 style          accuracy 0.538 ± 0.017 | balanced_accuracy 0.535 ± 0.023 | roc_auc 0.555 ± 0.022 | f1_macro 0.531 ± 0.020  (18.7s, params {'svm__C': 0.01})
+[21:21:35] E2 bigrams        accuracy 0.579 ± 0.011 | balanced_accuracy 0.559 ± 0.008 | roc_auc 0.588 ± 0.017 | f1_macro 0.559 ± 0.008  (60.4s, params {'svm__C': 0.1})
+[21:21:57] E2 meta+style     accuracy 0.586 ± 0.009 | balanced_accuracy 0.585 ± 0.010 | roc_auc 0.616 ± 0.011 | f1_macro 0.580 ± 0.011  (22.0s, params {'svm__C': 1.0})
+[21:40:33] E2 meta+bigrams   accuracy 0.609 ± 0.015 | balanced_accuracy 0.593 ± 0.019 | roc_auc 0.634 ± 0.022 | f1_macro 0.593 ± 0.019  (1116.1s, params {'prep__bigrams__w__weight': 1.7492855684535902, 'svm__C': 0.1})
+[21:55:36] E2 style+bigrams  accuracy 0.578 ± 0.014 | balanced_accuracy 0.552 ± 0.012 | roc_auc 0.576 ± 0.023 | f1_macro 0.550 ± 0.013  (903.0s, params {'prep__bigrams__w__weight': 30.594117081556707, 'svm__C': 0.001})
+[22:08:40] E2 all            accuracy 0.602 ± 0.012 | balanced_accuracy 0.593 ± 0.014 | roc_auc 0.629 ± 0.016 | f1_macro 0.591 ± 0.014  (783.5s, params {'prep__bigrams__w__weight': 11.74734012447073, 'svm__C': 0.001})
+[22:30:40] E3 permutation: observed 0.593, null 0.511 ± 0.006, p = 0.0020 (500 perms, 1298s)
+[22:31:27] E4 q=0.10: 1487 rows done
+[22:34:55] E4 q=0.20: 2991 rows done
+[22:39:48] E4 q=0.25: 3733 rows done
+[22:53:19] E8 random CV accuracy 0.623 ± 0.011 | balanced_accuracy 0.607 ± 0.016 | roc_auc 0.639 ± 0.020 | f1_macro 0.607 ± 0.015  vs grouped accuracy 0.602 ± 0.012 | balanced_accuracy 0.593 ± 0.014 | roc_auc 0.629 ± 0.016 | f1_macro 0.591 ± 0.014
+[22:53:20] done in 5602.5s -> p4_svm/results/full
+[23:14:56] data: 7450 development rows (3694 authors), 1881 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}
+[00:01:14] data: 7450 development rows (3694 authors), 1881 held-out rows; blocks {'meta': 34, 'style': 104, 'bigrams': 100000}
+[00:01:20] check meta           0.5692 (main run 0.5692)
+[00:01:32] check meta+style     0.5846 (main run 0.5846)
+[00:19:08] check meta+bigrams   0.5928 (main run 0.5928)
+[00:29:55] check all            0.5926 (main run 0.5926)
+[00:29:57] paired
+                    added         from           to  diff_mean  diff_sd  folds_improved  n_folds    ci_low  ci_high
+        style, given meta         meta   meta+style   0.015486 0.013727               4        5  0.002569 0.027180
+      bigrams, given meta         meta meta+bigrams   0.023674 0.008770               5        5  0.010375 0.035583
+style, given meta+bigrams meta+bigrams          all  -0.000261 0.004953               2        5 -0.009414 0.008772
+bigrams, given meta+style   meta+style          all   0.007927 0.012835               4        5 -0.000745 0.015789
+[00:30:10] wide  meta+style     accuracy 0.586 ± 0.010 | balanced_accuracy 0.584 ± 0.010 | roc_auc 0.616 ± 0.011 | f1_macro 0.580 ± 0.011 (main grid 0.5846) [{'svm__C': 10.0}, {'svm__C': 0.01}, {'svm__C': 0.1}, {'svm__C': 0.001}, {'svm__C': 1.0}]

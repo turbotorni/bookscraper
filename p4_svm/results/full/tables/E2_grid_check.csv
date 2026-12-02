@@ -1,0 +1,2 @@
+model,main_run,params_per_fold,accuracy_mean,accuracy_sd,balanced_accuracy_mean,balanced_accuracy_sd,roc_auc_mean,roc_auc_sd,f1_macro_mean,f1_macro_sd,n_folds,n_test_total
+meta+style,0.5846497067592592,"[{""svm__C"": 10.0}, {""svm__C"": 0.01}, {""svm__C"": 0.1}, {""svm__C"": 0.001}, {""svm__C"": 1.0}]",0.5856505508499656,0.009689438112667637,0.5843635086485179,0.010341163360464561,0.6157080977289577,0.01123940516706884,0.5798019157185403,0.01103431736654452,5,7450

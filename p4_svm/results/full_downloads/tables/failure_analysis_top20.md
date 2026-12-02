@@ -1,0 +1,22 @@
+|   book_id | title                                                                   | author                      | genre                                |   downloads |   label |   score |
+|----------:|:------------------------------------------------------------------------|:----------------------------|:-------------------------------------|------------:|--------:|--------:|
+|      1681 | Eryxias                                                                 | plato                       | Philosophy / Psychology / Ethics     |         577 |       0 |   3.475 |
+|     26699 | The Woman and the Right to Vote                                         | palma rafael                | Social Sciences / Society / Politics |         571 |       0 |   2.006 |
+|     79250 | Waiting                                                                 | hull helen r                | Romance                              |        2035 |       1 |  -1.341 |
+|     28766 | Elements of Gaelic Grammar                                              | stewart alexander           | Regional / Cultural Studies          |         604 |       0 |   1.173 |
+|     33702 | The Story of Sir Launcelot and His Companions                           | pyle howard                 | Folklore / Mythology / Fairy Tales   |         706 |       0 |   1.112 |
+|     79838 | Textiles; a handbook for the student and the consumer                   | woolman mary schenck        | General / Misc / Unclassified        |         517 |       0 |   1.081 |
+|     79539 | Squee                                                                   | st clair margaret           | Humor / Satire                       |        2225 |       1 |  -1.081 |
+|     75503 | Knitting : $b how to knit and what to knit. With numerous illustrations | kerzman marie louise active | Cooking / Food / Home                |         547 |       0 |   1.065 |
+|     76476 | Missing men                                                             | starrett vincent            | Biography / Memoir / Autobiography   |        4839 |       1 |  -1.048 |
+|     22871 | Over the Rocky Mountains to Alaska                                      | stoddard charles warren     | Travel / Geography / Places          |         992 |       1 |  -1.041 |
+|      1632 | A Book of Scoundrels                                                    | whibley charles             | Mystery / Detective / Crime          |         870 |       1 |  -1.016 |
+|     13131 | The Were-Wolf                                                           | housman clemence            | Horror / Gothic / Supernatural       |        1683 |       1 |  -1.015 |
+|     26709 | Lord, Teach Us To Pray                                                  | murray andrew               | General / Misc / Unclassified        |        1068 |       1 |  -0.988 |
+|      3317 | Now It Can Be Told                                                      | gibbs philip                | Travel / Geography / Places          |        1184 |       1 |  -0.987 |
+|      8011 | The Bible, King James version, Book 11: 1 Kings                         | unknown_8011                | Religion / Spirituality / Theology   |         357 |       0 |   0.964 |
+|     32701 | Kant's Theory of Knowledge                                              | prichard h a                | Literature / Criticism / Writing     |         527 |       0 |   0.949 |
+|        57 | Aladdin and the Magic Lamp                                              | unknown_57                  | Folklore / Mythology / Fairy Tales   |        2124 |       1 |  -0.948 |
+|     25141 | The Pursuit of God                                                      | tozer a w                   | Religion / Spirituality / Theology   |        5929 |       1 |  -0.938 |
+|     15055 | The Free Rangers: A Story of the Early Days Along the Mississippi       | altsheler joseph a          | Western                              |         434 |       0 |   0.932 |
+|      5690 | The Innocents Abroad — Volume 03                                        | twain mark                  | Travel / Geography / Places          |         540 |       0 |   0.924 |

@@ -1,0 +1,32 @@
+| feature             |   mean_weight |   sd_weight |   sign_stability | family   | direction     |
+|:--------------------|--------------:|------------:|-----------------:|:---------|:--------------|
+| bigram:the universe |         0.041 |       0.028 |            1.000 | bigram   | popular (+)   |
+| bigram:direction of |         0.040 |       0.023 |            1.000 | bigram   | popular (+)   |
+| bigram:said he      |         0.038 |       0.024 |            1.000 | bigram   | popular (+)   |
+| bigram:it means     |         0.037 |       0.026 |            1.000 | bigram   | popular (+)   |
+| bigram:we reached   |         0.037 |       0.024 |            1.000 | bigram   | popular (+)   |
+| bigram:what does    |         0.037 |       0.026 |            1.000 | bigram   | popular (+)   |
+| bigram:but why      |         0.036 |       0.026 |            1.000 | bigram   | popular (+)   |
+| bigram:stairs and   |         0.036 |       0.028 |            1.000 | bigram   | popular (+)   |
+| bigram:the stove    |         0.036 |       0.027 |            1.000 | bigram   | popular (+)   |
+| bigram:you said     |         0.034 |       0.016 |            1.000 | bigram   | popular (+)   |
+| bigram:he sat       |         0.034 |       0.023 |            1.000 | bigram   | popular (+)   |
+| bigram:to exist     |         0.034 |       0.022 |            1.000 | bigram   | popular (+)   |
+| bigram:if a         |         0.033 |       0.022 |            1.000 | bigram   | popular (+)   |
+| bigram:they should  |         0.033 |       0.023 |            1.000 | bigram   | popular (+)   |
+| bigram:longer and   |         0.033 |       0.020 |            1.000 | bigram   | popular (+)   |
+| bigram:the camp     |        -0.052 |       0.030 |            1.000 | bigram   | unpopular (−) |
+| bigram:the king     |        -0.051 |       0.033 |            1.000 | bigram   | unpopular (−) |
+| bigram:the young    |        -0.042 |       0.028 |            1.000 | bigram   | unpopular (−) |
+| bigram:the lake     |        -0.040 |       0.033 |            1.000 | bigram   | unpopular (−) |
+| bigram:however was  |        -0.040 |       0.025 |            1.000 | bigram   | unpopular (−) |
+| bigram:the girl     |        -0.038 |       0.026 |            1.000 | bigram   | unpopular (−) |
+| bigram:on their     |        -0.037 |       0.021 |            1.000 | bigram   | unpopular (−) |
+| bigram:heaven and   |        -0.037 |       0.025 |            1.000 | bigram   | unpopular (−) |
+| bigram:the party    |        -0.035 |       0.024 |            1.000 | bigram   | unpopular (−) |
+| bigram:where a      |        -0.035 |       0.025 |            1.000 | bigram   | unpopular (−) |
+| bigram:i wonder     |        -0.035 |       0.022 |            1.000 | bigram   | unpopular (−) |
+| bigram:old woman    |        -0.033 |       0.022 |            1.000 | bigram   | unpopular (−) |
+| bigram:a delightful |        -0.033 |       0.023 |            1.000 | bigram   | unpopular (−) |
+| bigram:many of      |        -0.032 |       0.018 |            1.000 | bigram   | unpopular (−) |
+| bigram:the officer  |        -0.032 |       0.024 |            1.000 | bigram   | unpopular (−) |

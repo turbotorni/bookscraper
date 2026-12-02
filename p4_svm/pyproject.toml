@@ -1,0 +1,15 @@
+[project]
+name = "p4svm"
+version = "1.0.0"
+description = "02807 P4: linear SVM on stylometric + metadata features (Gutenberg popularity)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy", "scikit-learn>=1.4", "matplotlib", "joblib", "flask", "tabulate"]
+
+[project.optional-dependencies]
+mock = ["spacy>=3.7"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::sklearn.exceptions.ConvergenceWarning"]

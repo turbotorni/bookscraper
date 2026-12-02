@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P4 SVM Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="{{ url_for('static', filename='chart.umd.js') }}"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">◆</span>
+    <div>
+      <div class="title">P4 · Linear SVM</div>
+      <div class="subtitle">02807 · What predicts download popularity on Project Gutenberg?</div>
+    </div>
+  </div>
+  <div class="controls">
+    <label class="sr" for="mode">Results</label>
+    <select id="mode" aria-label="Results set"></select>
+    <span id="status-pill" class="pill">…</span>
+    <button id="theme" class="ghost" title="Toggle light / dark" aria-label="Toggle theme">◐</button>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="overview" class="active">Overview</button>
+  <button role="tab" data-tab="r1">R1 · Accuracy</button>
+  <button role="tab" data-tab="significance">Significance</button>
+  <button role="tab" data-tab="r2">R2 · Weights</button>
+  <button role="tab" data-tab="r34">R3 · R4 · Checks</button>
+  <button role="tab" data-tab="books">Books</button>
+  <button role="tab" data-tab="report">Report draft</button>
+  <button role="tab" data-tab="run">Run</button>
+  <button role="tab" data-tab="demo">Starter · 20NG</button>
+</nav>
+
+<main>
+  <div id="mock-banner" class="banner hidden" role="note">
+    <strong>Mock data.</strong> These results come from stand-in files built from the 476-book sample
+    (P1/P2/P3/P5 placeholders). Use them to check the pipeline, not for the report. The real
+    results are the <code>full</code> and <code>full_downloads</code> runs.
+  </div>
+
+  <!-- OVERVIEW -->
+  <section id="tab-overview" class="tab active">
+    <div class="tiles" id="tiles"></div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Development set by genre</h2>
+        <p class="muted" id="label-note"></p>
+        <div id="genre-table"></div>
+      </div>
+      <div class="card">
+        <h2>Contract files</h2>
+        <p class="muted" id="data-dir"></p>
+        <div id="contract-table"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Pipeline</h2>
+      <pre class="diagram">books.parquet ─┐  meta    → impute → standardise ─────────┐
+splits.parquet │  style   → impute → standardise ─────────┤
+labels*.parquet├─ bigrams → TF-IDF → norm-matched weight ──┼─► LinearSVC (C tuned in inner author-grouped CV)
+features_*     │  rules   → quartile bins (train fold) → 0/1 ┘        │
+rules.json  ───┘                                          outer folds from splits.parquet (authors never shared)
+              everything left of the SVM is re-fitted on each training fold → no leakage</pre>
+    </div>
+  </section>
+
+  <!-- R1 -->
+  <section id="tab-r1" class="tab">
+    <div class="card">
+      <h2>Feature-family ablation</h2>
+      <p class="muted">Balanced accuracy, mean ± SD over author-grouped folds (whiskers). Dashed line = chance. "all" is the pre-declared primary model.</p>
+      <div class="chart-box" style="height:340px"><canvas id="ablation-chart" role="img" aria-label="Ablation bar chart"></canvas></div>
+      <details><summary>Table</summary><div id="ablation-table"></div></details>
+    </div>
+    <div class="card">
+      <h2>What does each family add?</h2>
+      <p class="muted">Difference in balanced accuracy on the same folds and books. The interval resamples authors; if it includes 0, the gain is not clear.</p>
+      <div id="paired-table"></div>
+      <div id="grid-check"></div>
+    </div>
+    <div class="card">
+      <h2>One model per genre, or one for all?</h2>
+      <p class="muted">Metadata + style SVM on the same books: balanced accuracy (95% author-bootstrap interval). "Other genres only" never saw this genre, so it shows what genres have in common.</p>
+      <details><summary>Table by genre</summary><div id="genre-models"></div></details>
+    </div>
+    <div class="card">
+      <h2>Baselines</h2>
+      <div id="baseline-table"></div>
+    </div>
+    <div class="card">
+      <h2>Genre × feature family</h2>
+      <p class="muted">Balanced accuracy on out-of-fold predictions per genre (hover for 95% author-bootstrap CI).</p>
+      <div id="heatmap" class="heatmap-wrap"></div>
+    </div>
+  </section>
+
+  <!-- SIGNIFICANCE -->
+  <section id="tab-significance" class="tab">
+    <div class="grid2">
+      <div class="card">
+        <h2>Permutation test</h2>
+        <p class="muted" id="perm-note"></p>
+        <div class="chart-box" style="height:280px"><canvas id="perm-chart" role="img" aria-label="Permutation histogram"></canvas></div>
+      </div>
+      <div class="card">
+        <h2>Threshold-gap curve</h2>
+        <p class="muted">Does the signal get stronger when only the extremes (top/bottom 10%) are compared?</p>
+        <div class="chart-box" style="height:280px"><canvas id="threshold-chart" role="img" aria-label="Threshold curve"></canvas></div>
+        <details><summary>Table</summary><div id="threshold-table"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- R2 -->
+  <section id="tab-r2" class="tab">
+    <div class="card">
+      <div class="row-between">
+        <h2>Which single features go with popularity</h2>
+        <div class="filters">
+          <select id="w-model" aria-label="Model"><option value="meta+style">meta+style (dense)</option><option value="all">all (primary)</option></select>
+          <select id="w-family" aria-label="Feature family"><option value="">all families</option></select>
+          <input id="w-q" type="search" placeholder="filter features…" aria-label="Filter features">
+          <select id="w-k" aria-label="How many"><option>10</option><option selected>15</option><option>25</option></select>
+        </div>
+      </div>
+      <p class="muted">Mean standardised weight ± SD across folds. Right/blue = pushes towards <strong>popular</strong>, left/red = towards <strong>unpopular</strong>. Stability = share of folds with the same sign; read the sign, not the size (correlated features share weight).</p>
+      <div class="chart-box" id="weights-box"><canvas id="weights-chart" role="img" aria-label="Feature weights"></canvas></div>
+      <details><summary>Table</summary><div id="weights-table"></div></details>
+    </div>
+    <div class="card">
+      <h2>Share of total |weight| by family (primary model)</h2>
+      <div id="family-share"></div>
+    </div>
+  </section>
+
+  <!-- R3 R4 -->
+  <section id="tab-r34" class="tab">
+    <div class="grid2">
+      <div class="card"><h2>R4 · With vs without deduplication</h2><div id="dedup"></div></div>
+      <div class="card"><h2>R3 · Adding P5's rules as features</h2><div id="rules"></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h2>Author identity check: random vs grouped CV</h2><div id="rvg"></div></div>
+      <div class="card"><h2>Held-out authors (final, once)</h2><div id="heldout"></div></div>
+    </div>
+  </section>
+
+  <!-- BOOKS -->
+  <section id="tab-books" class="tab">
+    <div class="card">
+      <div class="row-between">
+        <h2>Out-of-fold predictions (primary model)</h2>
+        <div class="filters">
+          <input id="b-q" type="search" placeholder="title or author…" aria-label="Search books">
+          <select id="b-genre" aria-label="Genre"><option value="">all genres</option></select>
+          <label class="check"><input id="b-wrong" type="checkbox"> misclassified only</label>
+        </div>
+      </div>
+      <p class="muted">Score = SVM decision value (positive → predicted popular). Sorted by confidence: confident mistakes are the most interesting cases for the failure analysis.</p>
+      <div id="books-count" class="muted"></div>
+      <div id="books-table" class="scroll"></div>
+    </div>
+  </section>
+
+  <!-- REPORT -->
+  <section id="tab-report" class="tab">
+    <div class="card prose" id="report"></div>
+  </section>
+
+  <!-- RUN -->
+  <section id="tab-run" class="tab">
+    <div class="card">
+      <h2>Run the experiments</h2>
+      <p class="muted">Starts <code>python -m p4svm run</code> in the background. Quick = smaller grids and 30 permutations (~1 min on the sample). Full = complete grids and 500 permutations. On the real data a run takes one hour or more and replaces the saved results.</p>
+      <div class="run-controls">
+        <select id="run-mode" aria-label="Data"></select>
+        <button id="run-quick" class="primary">Quick run</button>
+        <button id="run-full">Full run</button>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <div id="run-msg" class="muted"></div>
+      <pre id="run-log" class="log"></pre>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section id="tab-demo" class="tab">
+    <div class="card" id="demo"></div>
+  </section>
+</main>
+<footer>Folds grouped by author · TF-IDF, scaling and bins fitted inside each training fold · held-out authors scored once from the CLI</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
