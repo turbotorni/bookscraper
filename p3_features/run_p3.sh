@@ -14,7 +14,7 @@ export OMP_NUM_THREADS=1
 export OPENBLAS_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 
-python extract_features.py extract \
+python p3_features/extract_features.py extract \
   --books data/books.parquet \
   --texts-dir data/texts \
   --out-dir out/parts \
