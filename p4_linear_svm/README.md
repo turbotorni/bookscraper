@@ -36,7 +36,7 @@ Everything reads the **contract files** from plan v4, p. 3. There are three mode
 ## Setup (once)
 
 ```bash
-cd p4_svm
+cd p4_linear_svm
 ./setup.sh      # Python 3.12 venv with the pinned versions in requirements.txt, spaCy model, Jupyter kernel
 ./start.sh      # runs the experiments once if there are no results yet, then opens the dashboard
 ```

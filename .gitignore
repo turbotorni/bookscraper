@@ -1,8 +1,26 @@
+# Python, notebooks, editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/
 
-data/
+# Large or generated data (the raw scrape is on the project Google Drive)
+data/*
+!data/books.parquet
+!data/final_data_categorized.jsonl.gz
+!data/deduplicated_final_data_categorized.jsonl.gz
 out/
 *.pkl
 *.npz
-*.parquet
 *.err
 *.out
+*.part
+
+# Created when the final notebook runs
+final_notebook/src/
+final_notebook/outputs/
+final_notebook/_project/
