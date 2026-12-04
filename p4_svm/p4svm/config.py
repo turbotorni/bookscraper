@@ -15,9 +15,11 @@ DATA_DIRS = {
                                 if (PROJECT_DIR / "03_data" / "full").exists() else P4_DIR / "data" / "full")),
 }
 DATA_DIRS["full_downloads"] = DATA_DIRS["full"]      # same data, plan v4's downloads label
+DATA_DIRS["style_only"] = DATA_DIRS["full"]          # agreed Dec 2: style features only, downloads T/F
+DATA_DIRS["style_success"] = DATA_DIRS["full"]       # style features only, the group's success_category
 # Which label each mode predicts (an unknown mode/directory uses "naive").
 #   team  = the group's success_category      dedup = top/bottom downloads quartile within genre
-LABEL_SOURCE = {"sample": "naive", "full": "team", "full_downloads": "dedup"}
+LABEL_SOURCE = {"sample": "naive", "full": "team", "full_downloads": "dedup", "style_only": "dedup", "style_success": "team"}
 RESULTS_ROOT = Path(os.environ.get("P4_RESULTS_DIR", P4_DIR / "results"))
 
 SEED = 2807

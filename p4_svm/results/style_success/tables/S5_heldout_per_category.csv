@@ -1,0 +1,29 @@
+category,books,T,correct,balanced_accuracy
+Adventure / Action,64,31,32,0.4995112414467253
+Arts / Music / Architecture / Photography,30,8,19,0.4318181818181818
+Biography / Memoir / Autobiography,86,32,48,0.5335648148148149
+Children's / Juvenile / Young Adult,84,31,51,0.5815581253804016
+Cooking / Food / Home,12,4,8,0.625
+Drama / Plays,61,23,25,0.5091533180778032
+Fantasy,34,9,18,0.6088888888888889
+Fiction,152,71,81,0.5382542166579725
+Folklore / Mythology / Fairy Tales,35,11,20,0.6136363636363636
+General / Misc / Unclassified,58,24,33,0.5281862745098039
+Historical Fiction,230,95,114,0.5189083820662768
+History,162,57,96,0.5333333333333333
+Horror / Gothic / Supernatural,40,21,23,0.5676691729323309
+Humor / Satire,34,12,16,0.4772727272727273
+Literature / Criticism / Writing,76,30,39,0.5340579710144927
+Mystery / Detective / Crime,95,38,56,0.6052631578947368
+Nature / Environment / Science,60,25,32,0.5085714285714286
+Philosophy / Psychology / Ethics,45,9,19,0.5972222222222222
+Poetry,41,15,25,0.6217948717948718
+Regional / Cultural Studies,24,10,15,0.5928571428571429
+Religion / Spirituality / Theology,78,35,46,0.5774086378737542
+Romance,65,32,33,0.5108901515151515
+Science Fiction,83,42,47,0.5662020905923345
+Social Sciences / Society / Politics,72,23,43,0.5656610470275066
+Sports / Recreation / Games,17,6,11,0.6515151515151515
+Transportation / Military / War,17,5,12,0.675
+Travel / Geography / Places,79,40,51,0.6471153846153846
+Western,47,14,14,0.31493506493506496

@@ -1,5 +1,26 @@
 # P4 · Linear SVM
 
+## Main result: stylometric features only (agreed with the group on Dec 2)
+
+| | |
+|---|---|
+| Inputs | the 104 stylometric features from P3 only (no metadata, no word pairs, no downloads) |
+| Answer | `popular` T/F = the group's `success_category` (popularity score above the category average). **All books are used, none left aside.** |
+| Learning | 7,450 books of 3,694 authors, the group's 5 author-grouped folds, C tuned inside each training part |
+| Cross-validation | balanced accuracy **0.535 ± 0.023** (chance 0.5); labels shuffled 500 times: 0.500, p = 0.002 |
+| Test on unseen authors (run once) | 1,881 books of 916 authors: balanced accuracy **0.548** (95% CI 0.523–0.571), accuracy 0.546, ROC AUC 0.571 |
+
+- Notebook: `notebooks/P4_style_success.ipynb` (plain scikit-learn, outputs saved)
+- Results: `results/style_success/` (`style_dataset.csv`, `summary.json`, `report_draft.md`, `tables/`, `figures/`)
+- Commands: `.venv/bin/python scripts/style_only.py --label success` (the held-out test is locked after its one run),
+  then `.venv/bin/python scripts/make_style_notebook.py --label success`
+
+**Earlier tries, not the answer:** `results/style_only/` and `notebooks/P4_style_only.ipynb` use a downloads label
+(top vs bottom 25% within the category), which leaves the middle half of the books out. Everything below documents
+the first exploration with metadata and word pairs (modes `full`, `full_downloads`).
+
+
+
 The question: how much does writing style add over metadata when predicting whether a Gutenberg book is in the
 popular group **within its genre**? And which single features go with popularity (R1, R2)?
 The package also covers the SVM side of R3 (P5's rules used as features) and R4 (with vs without dedup).
@@ -11,8 +32,6 @@ Everything reads the **contract files** from plan v4, p. 3. There are three mode
 | `full` | the group's data and split (`data/full` in this folder) | the group's `success_category` |
 | `full_downloads` | same books, same split | plan v4: top vs bottom quartile of downloads within genre, after dedup |
 | `sample` | November stand-in files (not in the repository; pipeline check only) | top vs bottom quartile |
-
-**Quick look without installing anything:** open `notebooks/P4_svm.ipynb` on GitHub; every table and figure is saved in it. Results are in `results/full/` and `results/full_downloads/` (`report_draft.md`, `tables/`, `figures/`). The held-out authors have not been evaluated yet.
 
 ## Setup (once)
 
