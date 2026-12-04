@@ -1,0 +1,1938 @@
+book_id,title,author,genre,popular,predicted,score
+18,The Federalist Papers,hamilton alexander,Social Sciences / Society / Politics,T,T,0.1568692721158772
+35,The Time Machine,wells h g,Science Fiction,T,T,0.3367058473736453
+36,The war of the worlds,wells h g,Children's / Juvenile / Young Adult,T,T,0.38767294627267757
+41,The Legend of Sleepy Hollow,irving washington,Romance,T,T,0.5229528512319536
+50,Pi,hemphill scott,Nature / Environment / Science,F,F,-0.05155376889821432
+82,Ivanhoe: A Romance,scott walter,Historical Fiction,T,F,-0.12203988281536968
+105,Persuasion,austen jane,Historical Fiction,T,T,0.43651303795649576
+121,Northanger Abbey,austen jane,Horror / Gothic / Supernatural,F,T,0.3603903503649162
+128,The Arabian Nights Entertainments,lang andrew,Travel / Geography / Places,T,T,0.1815900431493527
+132,The Art of War,sunzi active th century b c,Nature / Environment / Science,T,T,0.08667691108913116
+141,Mansfield Park,austen jane,Romance,T,T,0.4489427880509034
+157,Daddy-Long-Legs,webster jean,Romance,T,T,0.049101181957606654
+158,Emma,austen jane,Romance,T,T,0.3881297733513059
+161,Sense and Sensibility,austen jane,Romance,T,T,0.3758661287076773
+172,The Haunted Bookshop,morley christopher,Mystery / Detective / Crime,T,T,0.04229103344069517
+176,Roderick Hudson,james henry,Historical Fiction,T,F,-0.010389578221837491
+177,The American,james henry,Romance,F,F,-0.01045711240937311
+178,Confidence,james henry,Fiction,F,T,0.0874878855344577
+179,The Europeans,james henry,Travel / Geography / Places,T,F,-0.08585119947725407
+203,Uncle Tom's Cabin,stowe harriet beecher,Fiction,T,F,-0.05960132829370189
+210,An International Episode,james henry,Literature / Criticism / Writing,F,F,-0.05152880372517396
+211,The Aspern Papers,james henry,Historical Fiction,T,T,0.5654125028496283
+213,The Man from Snowy River,paterson a b,Western,T,F,-0.03613993516448608
+215,The call of the wild,london jack,Adventure / Action,T,F,-0.01628203014789395
+217,Sons and Lovers,lawrence d h,Literature / Criticism / Writing,T,F,-0.04678991736353805
+236,The Jungle Book,kipling rudyard,Adventure / Action,T,F,-0.030921914974637754
+265,The Life and Death of Cormac the Skald,collingwood w g,Folklore / Mythology / Fairy Tales,F,T,0.25624352475271184
+308,Three men in a boat (to say nothing of the dog),jerome jerome k,Regional / Cultural Studies,T,T,0.16968068695926186
+318,John Barleycorn,london jack,Biography / Memoir / Autobiography,T,T,0.10645167074391908
+323,Verses 1889-1896,kipling rudyard,Poetry,F,T,0.1979258506005559
+326,Steep Trails,muir john,Nature / Environment / Science,T,F,-0.17584237086944954
+333,Robert Louis Stevenson,raleigh walter alexander sir,Historical Fiction,F,F,-0.04917819411205103
+345,Dracula,stoker bram,Horror / Gothic / Supernatural,T,T,0.08827447830865914
+368,Acres of Diamonds: Our Every-day Opportunities,conwell russell h,General / Misc / Unclassified,T,T,0.07819260287291734
+391,The Song of Roland,scott moncrieff c k,Philosophy / Psychology / Ethics,F,F,-0.24438396890647685
+393,The Blue Lagoon: A Romance,stacpoole h de vere,Adventure / Action,T,T,0.1823138745219005
+394,Cranford,gaskell elizabeth cleghorn,Historical Fiction,T,T,0.5070999015177704
+432,The Ambassadors,james henry,Fiction,T,T,0.2843335935623239
+440,Just David,porter eleanor h,Children's / Juvenile / Young Adult,T,T,0.08800198624544499
+465,The Mountains,white stewart edward,Travel / Geography / Places,T,F,-0.04492849941955172
+471,The Bride of Lammermoor,scott walter,Historical Fiction,T,F,-0.017753862863707177
+477,Criminal Sociology,ferri enrico,Mystery / Detective / Crime,F,F,-0.05600908952932046
+481,In the Bishop's Carriage,michelson miriam,Mystery / Detective / Crime,F,T,0.08411483354517729
+524,Ann Veronica: A Modern Love Story,wells h g,Romance,T,T,0.03837027044072491
+557,Puck of Pook's Hill,kipling rudyard,Fantasy,T,T,0.12280968596479276
+626,The Love of Books: The Philobiblon of Richard de Bury,bury richard de,Literature / Criticism / Writing,F,T,0.13146968574936022
+642,The Altar of the Dead,james henry,Horror / Gothic / Supernatural,T,T,0.31225417076390705
+643,The Death of the Lion,james henry,Literature / Criticism / Writing,F,T,0.24300674203647335
+645,The Figure in the Carpet,james henry,Historical Fiction,T,T,0.3050283844781996
+657,The Anglo-Saxon Chronicle,ingram j,History,T,F,-0.12921058697368676
+718,Tono-Bungay,wells h g,Literature / Criticism / Writing,T,T,0.42536194979154135
+738,The Puzzle of Dickens's Last Plot,lang andrew,Mystery / Detective / Crime,F,F,-0.054390191283526956
+746,Burning Daylight,london jack,Historical Fiction,T,T,0.11538747210466889
+749,Barlaam and Ioasaph,john of damascus saint,Folklore / Mythology / Fairy Tales,F,T,0.24354898120767038
+753,Arizona nights,white stewart edward,Western,T,F,-0.03927235999866286
+775,When the Sleeper Wakes,wells h g,Science Fiction,T,T,0.2332013427519966
+780,The War in the Air,wells h g,Science Fiction,F,T,0.3881824805592606
+782,The Travels of Sir John Mandeville,mandeville john sir,Travel / Geography / Places,T,T,0.10054263568782894
+783,The Lost City,badger jos e,Fantasy,F,F,-0.1684751884189801
+820,Edison: His Life and Inventions,dyer frank lewis,Biography / Memoir / Autobiography,T,F,-0.04863759301091626
+843,The Life of Francis Marion,simms william gilmore,Biography / Memoir / Autobiography,F,F,-0.16128576336913591
+856,Dreams,jerome jerome k,General / Misc / Unclassified,F,T,0.16574007528660753
+863,The Mysterious Affair at Styles,christie agatha,Mystery / Detective / Crime,T,T,0.11582584298732035
+898,The Lesson of the Master,james henry,Literature / Criticism / Writing,T,T,0.19842860032464824
+906,Abraham Lincoln,lowell james russell,Historical Fiction,T,F,-0.020121793514536086
+910,White Fang,london jack,Adventure / Action,T,T,0.10874238309967206
+911,Tales of the Fish Patrol,london jack,Adventure / Action,T,F,-0.0024472806360052533
+947,"The Life of Horatio, Lord Nelson",southey robert,Biography / Memoir / Autobiography,T,F,-0.059656144299196
+949,"Tom Swift and His Submarine Boat; Or, Under the Ocean for Sunken Treasure",appleton victor,Children's / Juvenile / Young Adult,T,T,0.07546102225694683
+953,"Tom Swift and His Big Tunnel; Or, The Hidden City of the Andes",appleton victor,Adventure / Action,T,F,-0.014580137423662149
+981,Beowulf,gummere francis barton,Poetry,T,T,0.018483218092457107
+1013,The First Men in the Moon,wells h g,Science Fiction,T,T,0.42580789820931586
+1015,The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life,parkman francis,Travel / Geography / Places,T,F,-0.0354587033175698
+1020,Sword Blades and Poppy Seed,lowell amy,Poetry,T,T,0.013509501946613768
+1038,Style,raleigh walter alexander sir,Cooking / Food / Home,F,T,0.08202669089623865
+1041,Shakespeare's Sonnets,shakespeare william,Regional / Cultural Studies,T,T,0.12471646514089953
+1045,Venus and Adonis,shakespeare william,Poetry,T,T,0.0788180803538671
+1046,"God, the Invisible King",wells h g,Religion / Spirituality / Theology,F,T,0.004561508567723379
+1047,The New Machiavelli,wells h g,Literature / Criticism / Writing,F,T,0.08003962766232701
+1051,Sartor Resartus: The Life and Opinions of Herr Teufelsdröckh,carlyle thomas,Humor / Satire,T,T,0.035155963203180415
+1056,Martin Eden,london jack,Historical Fiction,T,T,0.1906475614045683
+1059,The World Set Free,wells h g,Science Fiction,T,T,0.16559448641495972
+1074,The Sea-Wolf,london jack,History,T,T,0.14429100878376755
+1075,The Strength of the Strong,london jack,Adventure / Action,T,T,0.21051507786450965
+1093,The Beast in the Jungle,james henry,Fiction,T,T,0.4342564777464215
+1099,The Riverman,white stewart edward,Children's / Juvenile / Young Adult,T,F,-0.1437547608764562
+1102,"King Henry VI, Part 3",shakespeare william,Drama / Plays,T,T,0.46384871875973444
+1103,King Richard III,shakespeare william,Drama / Plays,F,T,0.5712927278232705
+1104,The Comedy of Errors,shakespeare william,Drama / Plays,F,T,0.9120936219374632
+1105,The Sonnets,shakespeare william,Poetry,T,T,0.11901276340860055
+1106,Titus Andronicus,shakespeare william,Drama / Plays,T,T,0.7543020982200993
+1107,The Taming of the Shrew,shakespeare william,Drama / Plays,F,T,0.7984024760088465
+1108,The Two Gentlemen of Verona,shakespeare william,Drama / Plays,F,T,0.8242874113189452
+1109,Love's Labour's Lost,shakespeare william,Drama / Plays,T,T,0.5574204046385367
+1110,King John,shakespeare william,Drama / Plays,T,T,0.8490374010074994
+1112,Romeo and Juliet,shakespeare william,Drama / Plays,T,T,0.8235720399740348
+1113,A Midsummer Night's Dream,shakespeare william,Drama / Plays,F,T,0.5911650028950161
+1114,The Merchant of Venice,shakespeare william,Drama / Plays,F,T,0.9132993170768858
+1116,The Merry Wives of Windsor,shakespeare william,Drama / Plays,F,T,0.9144026256922247
+1117,"King Henry IV, Part 2",shakespeare william,Drama / Plays,T,T,0.5519062601965345
+1118,Much Ado about Nothing,shakespeare william,Drama / Plays,T,T,0.7841142506723938
+1119,King Henry V,shakespeare william,Drama / Plays,F,T,0.7156161492413743
+1120,Julius Caesar,shakespeare william,Drama / Plays,T,T,0.610951930463396
+1121,As You Like It,shakespeare william,Drama / Plays,F,T,0.9782840129977503
+1122,Hamlet,shakespeare william,Drama / Plays,F,T,0.6435465886517464
+1123,Twelfth Night,shakespeare william,Drama / Plays,F,T,0.7670371130205457
+1124,Troilus and Cressida,shakespeare william,Drama / Plays,T,T,0.1634572105450225
+1125,All's Well That Ends Well,shakespeare william,Drama / Plays,T,T,0.7512302116217738
+1126,Measure for Measure,shakespeare william,Drama / Plays,F,T,0.806494215320673
+1127,Othello,shakespeare william,Drama / Plays,F,T,0.6677996503834405
+1128,King Lear,shakespeare william,Drama / Plays,F,T,0.6270455411699462
+1130,Antony and Cleopatra,shakespeare william,Drama / Plays,T,T,0.662590346630295
+1131,Coriolanus,shakespeare william,Drama / Plays,F,T,0.7159763307676662
+1132,Timon of Athens,shakespeare william,Drama / Plays,F,T,0.519610691421641
+1134,The Winter's Tale,shakespeare william,Drama / Plays,T,T,0.8514222283181542
+1135,The Tempest,shakespeare william,Drama / Plays,F,T,0.91388044366598
+1136,King Henry VIII,shakespeare william,Drama / Plays,F,T,0.4811701856753329
+1140,Latter-Day Pamphlets,carlyle thomas,Historical Fiction,T,F,-0.01881286511179875
+1155,The Secret Adversary,christie agatha,Mystery / Detective / Crime,T,T,0.02507825687015612
+1160,The Game,london jack,Fiction,F,T,0.02947531808521605
+1161,Jerry of the Islands,london jack,Adventure / Action,T,T,0.04648987126866015
+1162,The Jacket (The Star-Rover),london jack,Children's / Juvenile / Young Adult,T,T,0.17954374656242675
+1163,Adventure,london jack,Adventure / Action,T,T,0.0495596446587684
+1164,The iron heel,london jack,Science Fiction,T,T,0.12058563327513099
+1187,War of the Classes,london jack,Social Sciences / Society / Politics,F,F,-0.05275583010901176
+1195,Glasses,james henry,Fiction,T,T,0.2253577521007655
+1211,A Selection from the Lyrical Poems of Robert Herrick,herrick robert,Poetry,F,F,-0.07404627522811315
+1245,Night and Day,woolf virginia,Romance,T,T,0.11389406270026965
+1264,The Wheels of Chance: A Bicycling Idyll,wells h g,Historical Fiction,T,F,-0.11836925338089167
+1269,The soul of a bishop,wells h g,Historical Fiction,F,T,0.12575805302831206
+1301,The French Revolution: A History,carlyle thomas,History,T,T,0.033720774791372365
+1320,"Criminal Psychology: A Manual for Judges, Practitioners, and Students",gross hans,Mystery / Detective / Crime,T,T,0.03206084890655335
+1327,Elizabeth and Her German Garden,von arnim elizabeth,Fiction,F,T,0.03487540651632898
+1342,Pride and Prejudice,austen jane,Romance,T,T,0.31233252545185985
+1349,Russia,wallace donald mackenzie,History,T,F,-0.01773420023826948
+1362,"Tom Swift and His Undersea Search; Or, the Treasure on the Floor of the Atlantic",appleton victor,Adventure / Action,T,F,-0.05418335272368237
+1363,"Tom Swift Among the Fire Fighters; Or, Battling with Flames from the Air",appleton victor,Adventure / Action,F,T,0.017460259955198586
+1371,"Astoria; Or, Anecdotes of an Enterprise Beyond the Rocky Mountains",irving washington,Travel / Geography / Places,T,F,-0.076353071792412
+1372,"The Adventures of Captain Bonneville, U. S. A., in the Rocky Mountains and the Far West",irving washington,Travel / Geography / Places,T,F,-0.15287725652473128
+1377,The Talisman,scott walter,Historical Fiction,F,T,0.04120548317227458
+1381,Poems — Volume 1,meredith george,Poetry,F,T,0.19510835371886173
+1424,Castle Rackrent,edgeworth maria,Historical Fiction,T,F,-0.033365016399056376
+1431,Trooper Peter Halket of Mashonaland,schreiner olive,Historical Fiction,F,T,0.10555021161890928
+1441,The Story of an African Farm,schreiner olive,Historical Fiction,T,T,0.03672776840897594
+1446,Perfect Behavior: A Guide for Ladies and Gentlemen in All Social Crises,stewart donald ogden,Humor / Satire,F,F,-0.07862435635297853
+1448,Heidi,spyri johanna,Historical Fiction,T,T,0.02488073191140168
+1450,Pollyanna,porter eleanor h,Historical Fiction,T,T,0.021963058289970985
+1461,A Legend of Montrose,scott walter,Historical Fiction,F,F,-0.09879434215748682
+1491,Letters to Dead Authors,lang andrew,Biography / Memoir / Autobiography,F,T,0.08648861641973664
+1506,The Two Noble Kinsmen,shakespeare william,Drama / Plays,T,T,0.061243800672491966
+1533,Macbeth,shakespeare william,Drama / Plays,T,T,0.48482621265366255
+1561,Pagan and Christian Creeds: Their Origin and Meaning,carpenter edward,Religion / Spirituality / Theology,T,F,-0.17904267847248073
+1575,The Foundations of Personality,myerson abraham,Philosophy / Psychology / Ethics,F,T,0.03809092651995431
+1596,Smoke Bellew,london jack,Western,T,F,-0.06789511899834708
+1606,Kenilworth,scott walter,Historical Fiction,T,F,-0.14091465156296146
+1653,The Imitation of Christ,thomas a kempis,Religion / Spirituality / Theology,T,T,0.2895563104674417
+1655,The God of His Fathers: Tales of the Klondyke,london jack,Adventure / Action,T,T,0.016182722624670597
+1676,Alcibiades I,plato,Philosophy / Psychology / Ethics,T,T,0.3880483524819911
+1684,The Egoist: A Comedy in Narrative,meredith george,Historical Fiction,T,T,0.06352141994800346
+1688,The People of the Abyss,london jack,Social Sciences / Society / Politics,T,T,0.16370795417797437
+1709,New Grub Street,gissing george,Historical Fiction,T,T,0.16563738032138287
+1743,Twelve Stories and a Dream,wells h g,Science Fiction,T,T,0.06425430247920329
+1770,King Edward III,shakespeare william,History,F,F,-0.05760358001483075
+1814,The Agony Column,biggers earl derr,Mystery / Detective / Crime,T,F,-0.07081844643149682
+1850,Old Christmas,irving washington,Historical Fiction,T,F,-0.06647199440317877
+1852,Lucile,lytton edward robert bulwer lytton earl of,Historical Fiction,F,T,0.01940827435393848
+1876,The Shape of Fear,peattie elia wilkinson,Horror / Gothic / Supernatural,F,T,0.09647338668277568
+1905,"The Governess; Or, The Little Female Academy",fielding sarah,Fiction,F,F,-0.07732900450710364
+1909,Darwin and Modern Science,seward a c,Nature / Environment / Science,F,F,-0.08185972524625595
+1930,Penguin Island,france anatole,Humor / Satire,T,F,-0.021495317576361472
+1932,Early Kings of Norway,carlyle thomas,History,F,F,-0.12222925182664161
+1959,The Crown of Thorns: A Token for the Sorrowing,chapin e h,Philosophy / Psychology / Ethics,T,T,0.17945493986094027
+1973,"Tales of Troy: Ulysses, the Sacker of Cities",lang andrew,Children's / Juvenile / Young Adult,F,T,0.09872412089049294
+1991,Old Friends: Essays in Epistolary Parody,lang andrew,Biography / Memoir / Autobiography,T,F,-0.08855109583514477
+1999,Crome Yellow,huxley aldous,Humor / Satire,F,F,-0.03168039256480076
+2011,Rudder Grange,stockton frank r,Humor / Satire,F,T,0.09597762835636946
+2018,The Library,lang andrew,Literature / Criticism / Writing,F,F,-0.22606565138794488
+2023,Malvina of Brittany,jerome jerome k,Fiction,T,T,0.19795065976656037
+2024,Diary of a Pilgrimage,jerome jerome k,Travel / Geography / Places,T,T,0.03414353524885041
+2030,Legends of Babylon and Egypt in Relation to Hebrew Tradition,king l w,Religion / Spirituality / Theology,F,F,-0.2737819101102414
+2032,Martin Pippin in the Apple Orchard,farjeon eleanor,Children's / Juvenile / Young Adult,T,T,0.08196577658318424
+2034,"Waverley; or, 'Tis sixty years since",scott walter,Historical Fiction,T,F,-0.02237122778879335
+2036,Eight Years' Wanderings in Ceylon,baker samuel white sir,Travel / Geography / Places,F,F,-0.07885987460370207
+2037,Novel Notes,jerome jerome k,Literature / Criticism / Writing,F,T,0.09426292851489688
+2062,"All for Love; Or, The World Well Lost: A Tragedy",dryden john,Drama / Plays,T,T,0.06120941224913749
+2069,The Religion of Babylonia and Assyria,pinches theophilus g,Religion / Spirituality / Theology,F,F,-0.28192048588525387
+2072,Michael,benson e f,Historical Fiction,T,T,0.1278905864959837
+2076,The Civilization of China,giles herbert allen,History,T,F,-0.10618124369138145
+2123,The Crime of Sylvestre Bonnard,france anatole,Mystery / Detective / Crime,T,T,0.0263683707369642
+2153,Mary Barton,gaskell elizabeth cleghorn,Romance,F,T,0.07050789961723694
+2156,China and the Manchus,giles herbert allen,History,F,F,-0.1731716831115692
+2159,A little tour in France,james henry,Travel / Geography / Places,T,F,-0.038814719549105176
+2183,Three men on the bummel,jerome jerome k,Humor / Satire,T,T,0.09673731407365858
+2186,"""Captains Courageous"": A Story of the Grand Banks",kipling rudyard,Historical Fiction,T,F,-0.07017778615565325
+2194,Mauprat,sand george,Literature / Criticism / Writing,T,T,0.5637322454303916
+2195,The Master of Mrs. Chilvers: An Improbable Comedy,jerome jerome k,Drama / Plays,F,T,0.0961357942355554
+2226,Kim,kipling rudyard,Children's / Juvenile / Young Adult,T,T,0.11199727389278336
+2231,All Roads Lead to Calvary,jerome jerome k,Historical Fiction,F,T,0.19281122288517338
+2279,A Waif of the Plains,harte bret,Western,F,F,-0.11387851662746513
+2286,Devil's Ford,harte bret,Western,F,T,0.009825170940436525
+2297,Snow-Bound at Eagle's,harte bret,Western,F,F,-0.07493167816170532
+2298,Great Astronomers,ball robert s,Nature / Environment / Science,T,F,-0.10870969928003214
+2299,Pandora,james henry,Fantasy,T,T,0.1174485083374771
+2309,The Freelands,galsworthy john,Historical Fiction,F,T,0.08269147112887834
+2311,Travels through France and Italy,smollett t,Travel / Geography / Places,T,F,-0.034874622921561176
+2330,Religions of Ancient China,giles herbert allen,Religion / Spirituality / Theology,F,F,-0.059802190111023196
+2353,Tea-Table Talk,jerome jerome k,Humor / Satire,F,F,-0.07355630671792117
+2366,The Beldonald Holbein,james henry,Fiction,F,T,0.07014288451110602
+2368,"The Angel and the Author, and Others",jerome jerome k,Humor / Satire,F,T,0.23851932702643222
+2374,Dora Thorne,brame charlotte m,Fiction,T,T,0.0177739957003337
+2377,The Son of the Wolf,london jack,Adventure / Action,T,T,0.13234358511204025
+2381,Actions and reactions,kipling rudyard,Poetry,F,F,-0.04347939966960133
+2384,The Deliverance: A Romance of the Virginia Tobacco Fields,glasgow ellen anderson gholson,Fiction,T,T,0.04197071184531665
+2391,Bruce,terhune albert payson,Biography / Memoir / Autobiography,F,F,-0.1321823782284197
+2415,The Mutiny of the Elsinore,london jack,Historical Fiction,T,T,0.108767164027799
+2416,"The house of pride, and other tales of Hawaii",london jack,Adventure / Action,T,T,0.18011524413687038
+2421,The Beggar's Opera,gay john,Drama / Plays,T,F,-0.19770515939193573
+2426,The Diary of a Man of Fifty,james henry,Historical Fiction,T,F,-0.0467731923559974
+2429,Lost Face,london jack,Adventure / Action,T,T,0.09930619645448607
+2436,The Marriages,james henry,Historical Fiction,F,T,0.2424115453794029
+2444,Oxford,lang andrew,History,F,F,-0.09457743454989104
+2445,Letters on England,voltaire,Historical Fiction,T,F,-0.05308319167093884
+2453,Beyond,galsworthy john,Historical Fiction,T,T,0.09420146199127212
+2471,The Crusade of the Excelsior,harte bret,Western,F,F,-0.06021574503850763
+2516,Redgauntlet: A Tale of the Eighteenth Century,scott walter,Historical Fiction,T,T,0.09159144878529575
+2531,An Accursed Race,gaskell elizabeth cleghorn,History,F,T,0.026513939438147408
+2534,Eugene Pickering,james henry,Historical Fiction,F,T,0.09967785157384473
+2553,Jeanne D'Arc: Her Life And Death,oliphant mrs,History,F,T,0.07809336335565008
+2566,How to Fail in Literature: A Lecture,lang andrew,Humor / Satire,F,F,-0.05832334116333102
+2568,Trent's Last Case,bentley e c,Mystery / Detective / Crime,T,T,0.22914991473989696
+2574,On the Frontier,harte bret,Western,F,T,0.009732664710087961
+2590,Guy Mannering,scott walter,Historical Fiction,T,T,0.00024992544915266625
+2635,Clarence,harte bret,Historical Fiction,F,T,0.034174472405803624
+2680,Meditations,marcus aurelius emperor of rome,Religion / Spirituality / Theology,T,T,0.48599095590189834
+2684,Five Tales,galsworthy john,Fiction,T,T,0.12403070834597969
+2712,A Drift from Redwood Camp,harte bret,Western,F,T,0.05524529229286544
+2715,The Real Thing and Other Tales,james henry,Historical Fiction,F,T,0.22394060655708478
+2717,Nona Vincent,james henry,Historical Fiction,F,T,0.0884283916823904
+2718,The Chaperon,james henry,Historical Fiction,F,T,0.16121204483651214
+2720,The Pension Beaurepas,james henry,Fiction,T,F,-0.06988095599962359
+2771,The Island Pharisees,galsworthy john,Literature / Criticism / Writing,F,F,-0.006367015152600854
+2772,The Country House,galsworthy john,Drama / Plays,F,T,0.008678534430815751
+2773,Fraternity,galsworthy john,Historical Fiction,F,T,0.052270019055735584
+2791,Essays and Tales,addison joseph,Historical Fiction,F,T,0.09521611827649364
+2793,Flip: A California Romance,harte bret,Historical Fiction,T,T,0.09369672778384493
+2798,The Queen of the Pirate Isle,harte bret,Historical Fiction,F,F,-0.035345868493997026
+2824,Sintram and His Companions,la motte fouque friedrich heinrich karl freiherr de,Fantasy,F,F,-0.1376706493760604
+2825,Undine,la motte fouque friedrich heinrich karl freiherr de,Folklore / Mythology / Fairy Tales,T,F,-0.011008145022473577
+2827,Aslauga's Knight,la motte fouque friedrich heinrich karl freiherr de,Fantasy,F,F,-0.06792338860399634
+2833,The Portrait of a Lady — Volume 1,james henry,Romance,T,T,0.03927158073085456
+2869,The Point of View,james henry,Religion / Spirituality / Theology,T,T,0.14608514160054004
+2870,Washington Square,james henry,Romance,T,T,0.04725915954933141
+2876,The Light That Failed,kipling rudyard,Literature / Criticism / Writing,T,F,-0.008488004615485713
+2908,Strife: A Drama in Three Acts,galsworthy john,Drama / Plays,F,T,0.10779623175276258
+2911,Justice,galsworthy john,Drama / Plays,F,T,0.05281203888681546
+2913,The Pigeon: A Fantasy in Three Acts,galsworthy john,Drama / Plays,F,T,0.09888804893297329
+2917,The Skin Game (A Tragi-Comedy),galsworthy john,Drama / Plays,F,F,-0.051684023523462394
+2982,"Mark Twain: A Biography. Volume I, Part 1: 1835-1866",paine albert bigelow,Historical Fiction,T,T,0.0713258982076371
+3011,The Lady of the Lake,scott walter,Fantasy,T,T,0.3449275730356174
+3014,The Old Northwest: A Chronicle of the Ohio Valley and Beyond,ogg frederic austin,History,F,F,-0.3095890003509394
+3021,A Boy's Will,frost robert,Historical Fiction,T,T,0.07776650324332118
+3032,The Fathers of the Constitution: A Chronicle of the Establishment of the Union,farrand max,History,T,F,-0.22593313009028868
+3072,Andersonville: A Story of Rebel Military Prisons,mcelroy john,Mystery / Detective / Crime,T,T,0.006994433974898422
+3075,The Return,de la mare walter,Horror / Gothic / Supernatural,T,T,0.09182208501752777
+3095,The Lady of the Shroud,stoker bram,Horror / Gothic / Supernatural,T,T,0.03262787716120193
+3140,Idle Ideas in 1905,jerome jerome k,Humor / Satire,T,T,0.1753817776657673
+3163,"Birds and Bees, Sharp Eyes, and Other Papers",burroughs john,Nature / Environment / Science,F,T,0.3699577254823795
+3165,Rashi,liber maurice,Biography / Memoir / Autobiography,F,F,-0.06316034763276192
+3229,Helen of Troy,lang andrew,History,T,T,0.0912386350190224
+3231,The Rifle and the Hound in Ceylon,baker samuel white sir,Sports / Recreation / Games,F,T,0.016829516577680573
+3233,In the Heart of Africa,baker samuel white sir,Travel / Geography / Places,F,F,-0.08954701343285114
+3265,The Re-Creation of Brian Kent,wright harold bell,Historical Fiction,T,T,0.07283132916753961
+3318,Days with Sir Roger De Coverley,addison joseph,Regional / Cultural Studies,F,F,-0.003540198807527749
+3336,Within an Inch of His Life,gaboriau emile,Mystery / Detective / Crime,F,F,-0.08416863243858676
+3364,Dr. Breen's Practice,howells william dean,Fiction,F,T,0.21693446275798067
+3365,Their Wedding Journey,howells william dean,Fiction,T,T,0.14960132270758134
+3377,Criticism and Fiction,howells william dean,Literature / Criticism / Writing,F,T,0.06819294161551996
+3390,My Mark Twain (from Literary Friends and Acquaintance),howells william dean,Historical Fiction,F,T,0.15559284189234812
+3401,The Elevator,howells william dean,Drama / Plays,T,T,0.5343598081177172
+3413,The Blazed Trail,white stewart edward,Western,T,T,0.014424072097467778
+3463,The Boys' Life of Mark Twain,paine albert bigelow,Historical Fiction,F,F,-0.014827881018454553
+3470,Such Is Life,furphy joseph,Western,T,F,-0.05327316302399826
+3607,Ismailia,baker samuel white sir,Travel / Geography / Places,F,F,-0.03749172521805354
+3608,The Ragged Trousered Philanthropists,tressell robert,Historical Fiction,T,T,0.1379445165184398
+3654,Alfred Tennyson,lang andrew,Historical Fiction,F,F,-0.1249219608822794
+3656,"Cyprus, as I Saw It in 1879",baker samuel white sir,Travel / Geography / Places,F,T,0.0157566758090983
+3657,"Wild Beasts and Their Ways, Reminiscences of Europe, Asia, Africa and America — Volume 1",baker samuel white sir,Sports / Recreation / Games,F,F,-0.0017513765475235133
+3668,"The Albert N'Yanza, Great Basin of the Nile, And Explorations of the Nile Sources",baker samuel white sir,History,F,F,-0.03549892019871705
+3690,"Floor Games; a companion volume to ""Little Wars""",wells h g,Sports / Recreation / Games,T,T,0.06151003260581728
+3691,Little Wars; a game for boys from twelve years of age to one hundred and fifty and for that more intelligent sort of girl who likes boys' games and books.,wells h g,Sports / Recreation / Games,T,T,0.11628375914991022
+3703,Dot and the Kangaroo,pedley ethel c,Children's / Juvenile / Young Adult,F,F,-0.02687938460491844
+3777,"Tom Swift and His Electric Rifle; Or, Daring Adventures in Elephant Land",appleton victor,Science Fiction,T,F,-0.09437652424725836
+3781,The Jewel of Seven Stars,stoker bram,Horror / Gothic / Supernatural,T,T,0.13658274877797588
+3791,The Reign of Law; a tale of the Kentucky hemp fields,allen james lane,Fiction,F,T,0.1064728774635021
+3803,File No. 113,gaboriau emile,Mystery / Detective / Crime,T,F,-0.0426643005970662
+3817,To Let,galsworthy john,Historical Fiction,T,T,0.036027716764724604
+3818,By Reef and Palm,becke louis,Adventure / Action,F,F,-0.0034079554210411107
+3822,Balzac,lawton frederick,Biography / Memoir / Autobiography,F,F,-0.07858154580233809
+4010,Marmion: A Tale Of Flodden Field,scott walter,Poetry,T,F,-0.05998314423004085
+4034,The Untilled Field,moore george,Fiction,T,T,0.09945213235233044
+4050,Mates at Billabong,bruce mary grant,Children's / Juvenile / Young Adult,T,F,-0.001167848600386977
+4084,The Adventures of Peregrine Pickle,smollett t,Literature / Criticism / Writing,T,T,0.03448578701259647
+4099,The Angel in the House,patmore coventry,Poetry,T,F,-0.07893071040599979
+4204,The Elements of Geology,norton william harmon,Nature / Environment / Science,F,T,0.0014029061722382174
+4209,At the Mercy of Tiberius,evans augusta j,Historical Fiction,F,T,0.062058514003325946
+4227,"Tom Swift and His Wireless Message; Or, The Castaways of Earthquake Island",appleton victor,Adventure / Action,T,F,-0.07456235992071279
+4240,Women in Love,lawrence d h,Romance,F,T,0.05093670900157923
+4242,Belgium,morris joseph e,Travel / Geography / Places,F,F,-0.2120121733327658
+4249,In the Sweet Dry and Dry,morley christopher,Humor / Satire,F,F,-0.013461630134162976
+4250,Imperial Purple,saltus edgar,History,T,T,0.2359138214571484
+4274,Wives and Daughters,gaskell elizabeth cleghorn,Romance,F,F,-0.012124983689187479
+4275,Ruth,gaskell elizabeth cleghorn,Fiction,T,F,-0.06105339439365749
+4276,North and South,gaskell elizabeth cleghorn,Fiction,T,T,0.06467032507649806
+4279,Winter Sunshine,burroughs john,History,T,T,0.0064483789606173385
+4301,The Nether World,gissing george,Historical Fiction,T,T,0.5021825957913403
+4307,In the Year of Jubilee,gissing george,Historical Fiction,F,T,0.16464998308384074
+4309,Demos,gissing george,Historical Fiction,F,T,0.17673606708718614
+4313,The Odd Women,gissing george,Historical Fiction,T,T,0.06086285326598123
+4314,"Appendicitis: The Etiology, Hygenic and Dietetic Treatment",tilden j h,General / Misc / Unclassified,F,T,0.05410556242227991
+4332,"The Ghetto, and Other Poems",ridge lola,Poetry,F,F,-0.05953617493088055
+4342,Organic Gardener's Composting,solomon steve,Nature / Environment / Science,F,T,0.011778054140282308
+4354,By the Ionian Sea: Notes of a Ramble in Southern Italy,gissing george,Travel / Geography / Places,T,T,0.16511836473358404
+4363,Beyond Good and Evil,nietzsche friedrich wilhelm,Philosophy / Psychology / Ethics,T,T,0.711827972465067
+4401,The Shaving of Shagpat; an Arabian entertainment — Volume 1,meredith george,Fantasy,F,T,0.32356758617476905
+4512,"Gardening without irrigation : $b or without much, anyway",solomon steve,Nature / Environment / Science,F,F,-0.3696968157947453
+4520,Aaron's Rod,lawrence d h,Literature / Criticism / Writing,F,T,0.07818741242956857
+4532,Tom Swift and His Photo Telephone or the Picture That Saved a Fortune,appleton victor,Adventure / Action,T,F,-0.09419178177583867
+4541,The Crown of Life,gissing george,Historical Fiction,F,T,0.12658045551548627
+4553,St. Elmo,evans augusta j,Historical Fiction,T,T,0.041910604441701714
+4557,The Idea of Progress: An Inquiry into Its Origin and Growth,bury j b,History,T,T,0.0211256557304002
+4584,Mont-Saint-Michel and Chartres,adams henry,Religion / Spirituality / Theology,T,F,-0.0915401156336307
+4604,The Clique of Gold,gaboriau emile,Mystery / Detective / Crime,F,T,0.07193034202959882
+4608,"Tom Swift in Captivity, Or, A Daring Escape By Airship",appleton victor,Adventure / Action,T,F,-0.03280355624990218
+4640,San Francisco During the Eventful Days of April 1906,stetson james b,History,F,F,-0.08045826974040714
+4669,"Town and Country; Or, Life at Home and Abroad, Without and Within Us",adams john s,Poetry,F,T,0.0502399276546122
+4683,Socrates,voltaire,Drama / Plays,T,T,0.04894426916729917
+4689,Famous Affinities of History: The Romance of Devotion. Volume 1,orr lyndon,Biography / Memoir / Autobiography,F,F,-0.10636941325658597
+4711,"Tom Swift in the City of Gold; Or, Marvelous Adventures Underground",appleton victor,Adventure / Action,F,F,-0.020963240283541275
+4716,A Day in Old Athens; a Picture of Athenian Life,davis william stearns,Social Sciences / Society / Politics,F,F,-0.2679174343411078
+4731,Seven Little Australians,turner ethel,Children's / Juvenile / Young Adult,T,F,-0.019949171637542257
+4735,The Shepherd of the Hills,wright harold bell,Religion / Spirituality / Theology,T,T,0.031124764642344857
+4789,Black Caesar's Clan : A Florida Mystery Story,terhune albert payson,Mystery / Detective / Crime,F,T,0.021485933637588717
+4924,Dry-Farming : A System of Agriculture for Countries under a Low Rainfall,widtsoe john andreas,Nature / Environment / Science,F,F,-0.1740485101992334
+4946,Madame Midas,hume fergus,Mystery / Detective / Crime,F,T,0.007151801799063757
+4953,"Revolution, and Other Essays",london jack,Social Sciences / Society / Politics,F,T,0.11415079958683784
+4987,"The Outdoor Girls at Rainbow Lake; Or, The Stirring Cruise of the Motor Boat Gem",hope laura lee,Children's / Juvenile / Young Adult,F,F,-0.01679401025040739
+5003,"The Rover Boys in New York; Or, Saving Their Father's Honor",stratemeyer edward,Mystery / Detective / Crime,F,F,-0.12538399605721548
+5055,Plays : First Series,galsworthy john,Drama / Plays,F,T,0.2913803264953315
+5083,The Man of Feeling,mackenzie henry,Literature / Criticism / Writing,T,T,0.18256146187545744
+5119,The Lion and the Mouse; a Story of an American Life,klein charles,Romance,F,F,-0.012477812825120177
+5125,Last Poems: Translations from the Book of Indian Love,hope laurence,Poetry,T,T,0.11127044696546289
+5177,Birds and Poets : with Other Papers,burroughs john,Nature / Environment / Science,F,T,0.08674494127015346
+5211,The Famous Missions of California,hudson william henry,History,F,F,-0.2365521370488401
+5227,Sant' Ilario,crawford f marion,Romance,F,T,0.07576223517688223
+5230,The Invisible Man: A Grotesque Romance,wells h g,Science Fiction,T,F,-0.026402466223192672
+5245,Tales from the Arabic — Complete,payne john,Travel / Geography / Places,F,T,0.5743143541367717
+5246,Modern French Philosophy: a Study of the Development Since Comte,gunn john alexander,Philosophy / Psychology / Ethics,F,T,0.012140908471520528
+5262,Curly and Floppy Twistytail (The Funny Piggie Boys),garis howard roger,Fiction,F,T,0.029204486011219215
+5268,Courts and Criminals,train arthur cheney,Mystery / Detective / Crime,F,F,-0.07061105213595956
+5311,Parnassus on Wheels,morley christopher,Literature / Criticism / Writing,T,T,0.06897249888372596
+5321,Concerning the Spiritual in Art,kandinsky wassily,Arts / Music / Architecture / Photography,T,F,-0.11406408763743502
+5339,Peter Schlemihl,chamisso adelbert von,Literature / Criticism / Writing,T,F,-0.0210426070826902
+5427,Emile,rousseau jean jacques,Social Sciences / Society / Politics,T,T,0.04595890273918064
+5434,"The Physiology of Taste; Or, Transcendental Gastronomy",brillat savarin,Cooking / Food / Home,T,T,0.06749205279229355
+5601,Jan of the Windmill: A Story of the Plains,ewing juliana horatia,Fiction,T,T,0.004073716595923467
+5652,"Thoughts out of Season, Part I",nietzsche friedrich wilhelm,Philosophy / Psychology / Ethics,F,F,-0.07142025511928586
+5670,Jacob's Room,woolf virginia,Literature / Criticism / Writing,T,F,-0.017388185218866883
+5716,Memoirs (Vieux Souvenirs) of the Prince de Joinville,joinville francois ferdinand philippe louis marie d orleans prince de,Biography / Memoir / Autobiography,T,F,-0.02224744458231588
+5732,Bunny Brown and His Sister Sue,hope laura lee,Children's / Juvenile / Young Adult,F,F,-0.016070130143845493
+5770,"The Rover Boys in the Jungle; Or, Stirring Adventures in Africa",stratemeyer edward,Adventure / Action,F,F,-0.15944998812773203
+5891,"Travels in West Africa: Congo Français, Corisco and Cameroons",kingsley mary henrietta,Travel / Geography / Places,T,F,-0.04173770873130228
+5948,The Bobbsey Twins on a Houseboat,hope laura lee,Children's / Juvenile / Young Adult,T,F,-0.0392872499796314
+5959,Peveril of the Peak,scott walter,Historical Fiction,F,F,-0.03236366124251711
+5991,The Solitary Summer,von arnim elizabeth,Nature / Environment / Science,T,T,0.1486436336405547
+6071,"The Rover Boys out West; Or, The Search for a Lost Mine",stratemeyer edward,Fiction,F,F,-0.12377000839385276
+6077,History of the Donner Party: A Tragedy of the Sierra,mcglashan c f,History,T,F,-0.23889507100813104
+6078,Louis Agassiz: His Life and Correspondence,agassiz louis,History,F,F,-0.09164187593355506
+6087,The Vampyre; a Tale,polidori john william,Horror / Gothic / Supernatural,T,T,0.7154549978416369
+6100,Pollyanna Grows Up,porter eleanor h,Children's / Juvenile / Young Adult,T,T,0.22693764934625724
+6103,Tales of the Road,crewdson charles n,Travel / Geography / Places,F,T,0.020901690821428773
+6106,Definitions: Essays in Contemporary Criticism [First Series],canby henry seidel,Literature / Criticism / Writing,F,F,-0.07923252897727638
+6120,Soldiers Three,kipling rudyard,Fiction,F,T,0.019910863330172626
+6135,When the Holy Ghost is Come,brengle samuel logan,General / Misc / Unclassified,T,F,-0.023623515830231992
+6136,Bars and Shadows: The Prison Poems of Ralph Chaplin,chaplin ralph,Poetry,F,F,-0.004744995279556978
+6324,The Story of a White Rocking Horse,hope laura lee,Children's / Juvenile / Young Adult,F,F,-0.271609436077885
+6354,Italian Hours,james henry,Travel / Geography / Places,T,T,0.011546797950354291
+6366,The Principles of Aesthetics,parker de witt h,Philosophy / Psychology / Ethics,F,T,0.035141449319648375
+6368,"Here, There and Everywhere",hamilton frederic lord,Science Fiction,T,F,-0.13250744603216813
+6369,Medieval Europe,davis h w carless,History,T,F,-0.08758859610103319
+6384,That Printer of Udell's: A Story of the Middle West,wright harold bell,Religion / Spirituality / Theology,T,F,-0.03893325108031774
+6406,The Monastery,scott walter,Historical Fiction,T,T,0.06624541265900803
+6407,The Abbot,scott walter,Historical Fiction,T,F,-0.06624983763480263
+6428,The Surgeon's Daughter,scott walter,Historical Fiction,F,T,0.0014270879329661684
+6451,"The Rover Boys on the Great Lakes; Or, The Secret of the Island Cave",stratemeyer edward,Fiction,T,F,-0.004480419992169736
+6471,The Children of the New Forest,marryat frederick,Historical Fiction,F,T,0.020754366155601334
+6490,The Betrothed,scott walter,Romance,T,T,0.00629488889851107
+6604,Two Months in the Camp of Big Bear,gowanlock theresa,Historical Fiction,F,F,-0.04200464446007189
+6606,Myths and Legends of Our Own Land — Volume 01: the Hudson and its hills,skinner charles m,Folklore / Mythology / Fairy Tales,F,F,-0.008405743553835459
+6609,Myths and Legends of Our Own Land — Volume 04 : Tales of Puritan Land,skinner charles m,Folklore / Mythology / Fairy Tales,F,T,0.10331101200519474
+6610,Myths and Legends of Our Own Land — Volume 05 : Lights and shadows of the South,skinner charles m,Folklore / Mythology / Fairy Tales,F,T,0.08410817036064099
+6611,Myths and Legends of Our Own Land — Volume 06 : Central States and Great Lakes,skinner charles m,Folklore / Mythology / Fairy Tales,F,T,0.014034328347324277
+6614,Myths and Legends of Our Own Land — Volume 09 : as to buried treasure,skinner charles m,Folklore / Mythology / Fairy Tales,F,F,-0.029410182730970832
+6629,Mr. Midshipman Easy,marryat frederick,Historical Fiction,T,F,-0.10326944621085558
+6632,A Popular History of Ireland : from the Earliest Period to the Emancipation of the Catholics — Volume 1,mcgee thomas d arcy,History,F,F,-0.13537553271044397
+6657,The Theology of Holiness,clark dougan,General / Misc / Unclassified,T,F,-0.13618626673409906
+6669,"Godliness : being reports of a series of addresses delivered at James's Hall, London, W. during 1881",booth catherine mumford,Religion / Spirituality / Theology,F,T,0.1010237897588777
+6674,Umbrellas and Their History,sangster william,History,F,F,-0.13939426037735536
+6702,"Life of Harriet Beecher Stowe
+Compiled From Her Letters and Journals by Her Son Charles Edward Stowe",stowe harriet beecher,Biography / Memoir / Autobiography,T,F,-0.09210200157782439
+6744,The Apology of the Augsburg Confession,melanchthon philipp,Religion / Spirituality / Theology,F,T,0.006724927780155659
+6764,Army Life in a Black Regiment,higginson thomas wentworth,Historical Fiction,T,F,-0.0589716464490381
+6840,Queen Lucia,benson e f,Historical Fiction,T,T,0.047153761961609635
+6850,Esther : a book for girls,carey rosa nouchette,Historical Fiction,F,F,-0.03969457196053029
+6872,The Battle Ground,glasgow ellen anderson gholson,Historical Fiction,F,T,0.08648471860718697
+6903,Miss Ludington's Sister,bellamy edward,Fiction,F,T,0.14359635407666183
+6997,The Winning of Barbara Worth,wright harold bell,Western,T,T,0.034162213753942454
+7023,Rob Roy — Volume 01,scott walter,Historical Fiction,F,T,0.03308010409795577
+7024,Rob Roy — Volume 02,scott walter,Historical Fiction,F,F,-0.017062420357431017
+7052,Dr. Heidenhoff's Process,bellamy edward,Science Fiction,F,T,0.1895737317172217
+7055,Gone to Earth,webb mary,Literature / Criticism / Writing,T,T,0.03043657799954315
+7058,Mankind in the Making,wells h g,Social Sciences / Society / Politics,F,F,-0.09284914508543865
+7064,A Half-Century of Conflict - Volume II,parkman francis,History,F,F,-0.06260838145273258
+7074,Beauty and the Beast,leprince de beaumont jeanne marie,Romance,T,F,-0.05359237105381595
+7083,Venetian Life,howells william dean,Travel / Geography / Places,T,T,0.07776827166604951
+7091,The Yosemite,muir john,Nature / Environment / Science,T,F,-0.2791093548373574
+7098,Tales of the Enchanted Islands of the Atlantic,higginson thomas wentworth,Children's / Juvenile / Young Adult,F,T,0.04117626875357578
+7118,What Maisie Knew,james henry,Historical Fiction,T,T,0.16795062300763786
+7168,Introduction to the Old Testament,mcfadyen john edgar,Religion / Spirituality / Theology,F,F,-0.2233254152918289
+7208,Kathleen,morley christopher,Romance,F,T,0.006049703728004957
+7214,Pan,hamsun knut,Fiction,T,T,0.19396194580020146
+7223,The Belgian Cookbook,luck brian mrs,Cooking / Food / Home,T,T,0.12010396568506822
+7254,"Personal Narrative of Travels to the Equinoctial Regions of America, During the Year 1799-1804 — Volume 3",humboldt alexander von,Travel / Geography / Places,F,F,-0.04030067696244864
+7308,The History of Mr. Polly,wells h g,Literature / Criticism / Writing,T,T,0.02166057327083172
+7311,The Leatherwood God,howells william dean,Western,F,T,0.20698437460762184
+7345,Travels in Alaska,muir john,Biography / Memoir / Autobiography,T,F,-0.11879579555768398
+7359,Indian Summer,howells william dean,Children's / Juvenile / Young Adult,F,T,0.13969635485844578
+7363,Master Olof: A Drama in Five Acts,strindberg august,Drama / Plays,F,T,0.03229587090642004
+7373,The Path to Rome,belloc hilaire,Travel / Geography / Places,T,T,0.14394491029052786
+7404,John James Audubon,burroughs john,Biography / Memoir / Autobiography,F,F,-0.1064967003206256
+7410,"The Minister's Charge; Or, The Apprenticeship of Lemuel Barker",howells william dean,Fiction,T,T,0.11209209758491194
+7437,A Peep Behind the Scenes,walton o f mrs,Children's / Juvenile / Young Adult,T,T,0.04720323048460753
+7439,English Fairy Tales,jacobs joseph,Folklore / Mythology / Fairy Tales,T,F,-0.08424649979769894
+7472,The Duke of Stockbridge: A Romance of Shays' Rebellion,bellamy edward,Fiction,F,T,0.037682081982635174
+7490,Dryden's Palamon and Arcite,dryden john,Poetry,T,F,-0.04057336460885824
+7494,"The Outdoor Girls in Army Service; Or, Doing Their Bit for the Soldier Boys",hope laura lee,Adventure / Action,F,F,-0.07535597416630274
+7502,Annie Kilburn : a Novel,howells william dean,Fiction,T,T,0.08107384364529456
+7508,A Mummer's Wife,moore george,Historical Fiction,F,T,0.17937779707765
+7762,Wanderers,hamsun knut,Science Fiction,T,T,0.08230762550538633
+7778,History of California,bandini helen elliott,History,F,F,-0.09928198004122589
+7783,Birch Bark Legends of Niagara,owahyah,Folklore / Mythology / Fairy Tales,F,F,-0.26764218949966406
+7785,Leonardo Da Vinci,brockwell maurice w,Biography / Memoir / Autobiography,F,F,-0.23254642901371783
+7789,Memoirs of My Dead Life,moore george,Fiction,T,T,0.07265252074876409
+7797,The Lady of the Aroostook,howells william dean,Adventure / Action,F,T,0.09799361937756348
+7824,Melody : The Story of a Child,richards laura elizabeth howe,Humor / Satire,F,F,-0.11240442035658992
+7828,The Web of Life,herrick robert,Nature / Environment / Science,F,T,0.056436233820904444
+7853,Quentin Durward,scott walter,Historical Fiction,T,F,-0.03669702777108588
+7867,Crooked Trails,remington frederic,Western,F,T,0.03331135113808003
+7885,Celtic Fairy Tales,jacobs joseph,Folklore / Mythology / Fairy Tales,T,T,0.03236958125032728
+7948,Abbotsford and Newstead Abbey,irving washington,History,T,T,0.13642080544682442
+7956,Married,strindberg august,Fiction,T,T,0.16325407033590272
+7987,"The Fair Maid of Perth; Or, St. Valentine's Day",scott walter,Historical Fiction,T,F,-0.06998632489146152
+7993,Oliver Goldsmith: A Biography,irving washington,Historical Fiction,F,F,-0.07014469183867346
+8077,The Mind in the Making: The Relation of Intelligence to Social Reform,robinson james harvey,Philosophy / Psychology / Ethics,F,T,0.06522265178643903
+8101,Bertram Cope's Year,fuller henry blake,Literature / Criticism / Writing,F,F,-0.03549458108015063
+8134,Together,herrick robert,Historical Fiction,F,F,-0.10824361327986655
+8147,The Man Who Would Be King,kipling rudyard,Historical Fiction,T,F,-0.08814953884790995
+8156,"Twilight and Dawn; Or, Simple Talks on the Six Days of Creation",pridham caroline,Children's / Juvenile / Young Adult,F,T,0.11233127478389913
+8158,Barlasch of the Guard,merriman henry seton,Historical Fiction,F,T,0.1122347709050138
+8162,Modern Painting,moore george,Arts / Music / Architecture / Photography,F,F,-0.07662645936644079
+8197,India's Love Lyrics,hope laurence,Poetry,T,F,-0.0885677257396535
+8219,The Desert and the Sown,foote mary hallock,Biography / Memoir / Autobiography,T,T,0.026808779745041283
+8295,Through the Eye of the Needle: A Romance,howells william dean,Romance,F,T,0.1819571074160931
+8387,Hunger,hamsun knut,Science Fiction,T,T,0.21573684581545605
+8402,East and West: Poems,harte bret,Historical Fiction,F,T,0.03422182332523375
+8409,Love-Letters Between a Nobleman and His Sister,behn aphra,Historical Fiction,F,T,0.1327629998710872
+8413,The Bishop's Shadow,thurston i t,Children's / Juvenile / Young Adult,F,F,-0.06913526242039349
+8449,A Traveler from Altruria: Romance,howells william dean,Science Fiction,F,T,0.09398060185425844
+8493,The Last Hope,merriman henry seton,Adventure / Action,T,T,0.023978274158907867
+8505,"Normandy: The Scenery & Romance of Its Ancient Towns, Complete",home gordon,History,T,F,-0.05694716148663358
+8519,The Life and Voyages of Christopher Columbus (Volume II),irving washington,Adventure / Action,T,T,0.004090588712701527
+8539,In Those Days: The Story of an Old Man,steinberg judah,Fiction,F,T,0.06581082966648243
+8547,Pirke Avot: The Sayings of the Jewish Fathers,gorfinkle joseph i,Religion / Spirituality / Theology,T,F,-0.20718155094383467
+8730,A Little Bush Maid,bruce mary grant,Children's / Juvenile / Young Adult,T,T,0.015694754913582826
+8797,"The Divine Comedy by Dante, Illustrated, Paradise, Volume 2",dante alighieri,Poetry,F,F,-0.004040283382410624
+8798,"The Divine Comedy by Dante, Illustrated, Paradise, Volume 3",dante alighieri,Poetry,F,T,0.1625913826193386
+8800,The divine comedy,dante alighieri,Poetry,T,T,0.5915461179677862
+9063,The Penance of Magdalena and Other Tales of the California Missions,chase j smeaton,Fiction,F,T,0.12008597364200899
+9100,My Double Life: The Memoirs of Sarah Bernhardt,bernhardt sarah,Children's / Juvenile / Young Adult,F,T,0.08151210513889669
+9307,Life: Its True Genesis,flaccus horatius,History,F,F,-0.13975886221169748
+9314,The Calling of Dan Matthews,wright harold bell,Religion / Spirituality / Theology,T,F,-0.013928129352406554
+9376,The Forest,white stewart edward,General / Misc / Unclassified,T,F,-0.0558321626093457
+9378,The Lone Wolf: A Melodrama,vance louis joseph,Mystery / Detective / Crime,F,T,0.008411064210980092
+9383,Moni the Goat-Boy,spyri johanna,Children's / Juvenile / Young Adult,F,F,-0.0018622475633979386
+9476,Ridgeway: An Historical Romance of the Fenian Invasion of Canada,dubh scian,Science Fiction,F,F,-0.06660899434799847
+9482,What Sami Sings with the Birds,spyri johanna,Fiction,T,T,0.06906383556894026
+9497,Twilight in Italy,lawrence d h,Travel / Geography / Places,T,F,-0.01143332140317317
+9608,The Cords of Vanity: A Comedy of Shirking,cabell james branch,Fantasy,F,T,0.11883384024318044
+9619,Who Can Be Happy and Free in Russia?,nekrasov nikolai alekseevich,Historical Fiction,F,F,-0.1819484802460449
+9746,The Ashiel mystery : $b a detective story,bryce marion,Mystery / Detective / Crime,F,T,0.09796485264246112
+9779,The Black Bag,vance louis joseph,Adventure / Action,F,F,-0.030935209285642723
+9782,"Female Scripture Biography, Volume I",cox f a,Religion / Spirituality / Theology,F,F,-0.09885987842907805
+9783,"Female Scripture Biography, Volume II
+Including an Essay on What Christianity Has Done for Women",cox f a,Religion / Spirituality / Theology,F,F,-0.13606657685644735
+9785,"Woodstock; or, the Cavalier",scott walter,Historical Fiction,F,T,0.018134809634314214
+9790,Traffics and Discoveries,kipling rudyard,Poetry,F,T,0.05722453017251852
+9851,Love at Second Sight,leverson ada,Romance,T,T,0.03170474946780797
+9908,The False Faces: Further Adventures from the History of the Lone Wolf,vance louis joseph,Mystery / Detective / Crime,F,F,-0.0251445580294625
+9957,The Personal Touch,chapman j wilbur,Romance,F,T,0.04278933952934456
+9965,"An Enemy to the King
+From the Recently Discovered Memoirs of the Sieur de la Tournoire",stephens robert neilson,Historical Fiction,F,T,0.08633553206587027
+9973,Yorkshire,home gordon,Travel / Geography / Places,T,F,-0.15651093709877834
+10001,Apocolocyntosis,seneca lucius annaeus,Humor / Satire,T,T,0.10661789214837683
+10012,The Mountains of California,muir john,Nature / Environment / Science,T,F,-0.2054267854590927
+10021,Tenterhooks,leverson ada,Historical Fiction,F,T,0.24681877778828976
+10022,White Queen of the Cannibals: the Story of Mary Slessor of Calabar,bueltmann a j,Biography / Memoir / Autobiography,F,F,-0.14429301880756193
+10028,Spalding's Official Baseball Guide - 1913,foster john b,Sports / Recreation / Games,F,F,-0.2660656694534949
+10041,The Rivet in Grandfather's Neck: A Comedy of Limitations,cabell james branch,Fantasy,F,T,0.06761906781765399
+10049,Old Lady Mary: A Story of the Seen and the Unseen,oliphant mrs,Historical Fiction,F,T,0.1479686091138243
+10211,At Whispering Pine Lodge,leslie lawrence j,Fiction,F,F,-0.07520173320482959
+10214,Introduction to the Philosophy and Writings of Plato,taylor thomas,Philosophy / Psychology / Ethics,F,F,-0.14557490160314138
+10338,With the Turks in Palestine,aaronsohn alexander,Regional / Cultural Studies,F,T,0.05302299800312994
+10342,The Velvet Glove,merriman henry seton,Historical Fiction,F,T,0.04963968154567147
+10368,The Vizier of the Two-Horned Alexander,stockton frank r,Fantasy,F,T,0.5403466595015297
+10440,Tutt and Mr. Tutt,train arthur cheney,Social Sciences / Society / Politics,T,F,-0.08945846419701614
+10577,International Short Stories: French,reynolds francis j,Literature / Criticism / Writing,F,T,0.09104317745048925
+10633,"The History of the Rise, Progress and Accomplishment of the Abolition of the African Slave-Trade, by the British Parliament (1839)",clarkson thomas,Social Sciences / Society / Politics,F,F,-0.1053679178465385
+10688,"The Camp Fire Girls at Camp Keewaydin; Or, Paddles Down",frey hildegard g,Fiction,F,F,-0.03773645154432139
+10725,The Centralia Conspiracy,chaplin ralph,Travel / Geography / Places,F,F,-0.12473192191107786
+10777,Probable Sons,le feuvre amy,Religion / Spirituality / Theology,T,F,-0.11738876161922103
+10849,Saved at sea : $b a lighthouse story,walton o f mrs,Adventure / Action,T,T,0.03165117971663992
+10860,"The Gracchi Marius and Sulla
+Epochs of Ancient History",beesly a h,History,F,F,-0.06775464757671286
+10882,The Eagle's Shadow,cabell james branch,Historical Fiction,F,F,-0.006560568714361907
+10935,The Wonderful Adventures of Nils,lagerlof selma,Fantasy,T,T,0.21079005733013323
+10942,The Claim Jumpers: A Romance,white stewart edward,Fiction,F,T,0.004265024209728919
+10948,The Stories of the Three Burglars,stockton frank r,Mystery / Detective / Crime,F,T,0.058426901661491226
+10973,The Late Mrs. Null,stockton frank r,Fiction,F,F,-0.003596472101872585
+11022,Sowing and reaping : $b a temperance story,harper frances ellen watkins,Fiction,F,T,0.0873714619389016
+11051,The Cruise of the Dazzler,london jack,Children's / Juvenile / Young Adult,T,T,0.023627607305728035
+11060,The Aspirations of Jean Servien,france anatole,Fiction,T,T,0.0919930665710293
+11097,Young Robin Hood,fenn george manville,Philosophy / Psychology / Ethics,F,F,-0.06334917669237287
+11143,Mary Marie,porter eleanor h,Children's / Juvenile / Young Adult,F,T,0.21342819660681753
+11160,"A Cotswold Village; Or, Country Life and Pursuits in Gloucestershire",gibbs j arthur,Social Sciences / Society / Politics,F,F,-0.06646303177675543
+11229,The Purple Cloud,shiel m p,Science Fiction,T,T,0.37522385158967225
+11289,What is Coming? A Forecast of Things after the War,wells h g,Social Sciences / Society / Politics,F,F,-0.09951602629168828
+11297,Travels through the Empire of Morocco,buffa john,Travel / Geography / Places,F,F,-0.20988126908806248
+11304,The Lake,moore george,Fiction,T,T,0.6162631247406676
+11310,Hindu Tales from the Sanskrit,d anvers n,Literature / Criticism / Writing,F,T,0.07830180328797876
+11353,"History of Liberia
+Johns Hopkins University Studies in Historical and Political Science",mcpherson j h t,History,F,F,-0.28619520574545193
+11470,His big opportunity,le feuvre amy,Fiction,T,F,-0.09850344881031795
+11503,Keeping up with Lizzie,bacheller irving,Historical Fiction,F,F,-0.02709331379660549
+11603,The House of Cobwebs and Other Stories,gissing george,Historical Fiction,F,T,0.19009119301723693
+11615,The Grammar of English Grammars,brown goold,Regional / Cultural Studies,T,F,-0.32461324525593604
+11640,Love and Mr. Lewisham,wells h g,Historical Fiction,T,T,0.15386641650461136
+11654,Confessions of a Young Man,moore george,Biography / Memoir / Autobiography,F,T,0.03606801649049463
+11664,"The Camp Fire Girls Do Their Bit; Or, Over the Top with the Winnebagos",frey hildegard g,Fiction,F,T,0.07270727866617592
+11673,Stickeen,muir john,Nature / Environment / Science,T,F,-0.014699849519192345
+11697,Mare Nostrum (Our Sea): A Novel,blasco ibanez vicente,History,T,T,0.07268487902184355
+11715,The Eyes of the World,wright harold bell,Historical Fiction,T,T,0.0028257768173834113
+11718,"The Camp Fire Girls at School; Or, The Wohelo Weavers",frey hildegard g,Children's / Juvenile / Young Adult,F,T,0.07561012280686381
+11752,Chivalry: Dizain des Reines,cabell james branch,Romance,F,T,0.10323082228615764
+11933,A Narrative of a Nine Months' Residence in New Zealand in 1827,earle augustus,Travel / Geography / Places,F,F,-0.14907664217691577
+11938,Folklore of the Santal Parganas,bompas cecil henry,Folklore / Mythology / Fairy Tales,F,T,0.18350716974514564
+12078,"Ireland, Historic and Picturesque",johnston charles,History,F,F,-0.11959482766502964
+12088,Composition-Rhetoric,brooks stratton d,Literature / Criticism / Writing,F,T,0.07739855779751681
+12106,"Old Gorgon Graham
+More Letters from a Self-Made Merchant to His Son",lorimer george horace,Philosophy / Psychology / Ethics,F,T,0.18047648688695983
+12190,The Adventures of Captain Horn,stockton frank r,Adventure / Action,F,T,0.09964472428471317
+12224,We Girls: a Home Story,whitney a d t,Fiction,T,F,-0.13919798424935026
+12248,The King's Cup-Bearer,walton o f mrs,Children's / Juvenile / Young Adult,F,F,-0.03585920826709245
+12249,Bart Ridgeley: A Story of Northern Ohio,riddle a g,Fiction,F,T,0.046618199868725896
+12254,Illustrated History of Furniture: From the Earliest to the Present Time,litchfield frederick,History,F,F,-0.1742091083328947
+12293,Old Cookery Books and Ancient Cuisine,hazlitt william carew,Cooking / Food / Home,T,F,-0.021670052530203335
+12298,The Grand Cañon of the Colorado,muir john,Travel / Geography / Places,F,F,-0.24129989422981235
+12311,"Christ: The Way, the Truth, and the Life",brown john,Religion / Spirituality / Theology,F,F,-0.13549383501172318
+12334,A Bicycle of Cathay,stockton frank r,Fiction,F,T,0.07042077989887456
+12335,Overland: A Novel,de forest john william,Fiction,T,T,0.12390019689461186
+12341,Against the Grain,huysmans j k,Fiction,F,T,0.3116534398969733
+12346,A Roman Singer,crawford f marion,Romance,F,T,0.021453189834569772
+12353,The Making of Religion,lang andrew,History,F,F,-0.16652112672388525
+12371,"The Experiences of a Barrister, and Confessions of an Attorney",warren samuel,Social Sciences / Society / Politics,F,T,0.04151009040628307
+12385,The Italians: A Novel,elliot frances minto dickinson,Arts / Music / Architecture / Photography,F,F,-0.07791809230191905
+12420,"The three additions to Daniel, a study",daubney william heaford,Religion / Spirituality / Theology,F,F,-0.2983174713776333
+12439,"Notes on Nursing: What It Is, and What It Is Not",nightingale florence,Nature / Environment / Science,T,F,-0.0451067626753765
+12513,A Classification and Subject Index for Cataloguing and Arranging the Books and Pamphlets of a Library,dewey melvil,General / Misc / Unclassified,T,F,-0.26573762874070306
+12527,Kimono,paris john,Fiction,F,F,-0.06475039717016133
+12644,Through the Iron Bars: Two Years of German Occupation in Belgium,cammaerts emile,History,F,F,-0.21571111780224173
+12669,Marriage,ferrier susan,Fiction,F,F,-0.08793558301387362
+12674,Cock Lane and Common-Sense,lang andrew,Horror / Gothic / Supernatural,F,F,-0.12629492697590997
+12678,"The House of Mystery: An Episode in the Career of Rosalie Le Grange, Clairvoyant",irwin will,Mystery / Detective / Crime,F,T,0.08683380500880697
+12742,"Minstrelsy of the Scottish border, Volume 1",scott walter,Poetry,F,F,-0.132833911808158
+12764,The Forty-Niners: A Chronicle of the California Trail and El Dorado,white stewart edward,History,F,F,-0.18215488123670992
+12821,The Brook Kerith: A Syrian story,moore george,Historical Fiction,F,T,0.22927814874983876
+12857,Cambridge,home gordon,Travel / Geography / Places,F,F,-0.35677707872143727
+12894,Sacred Books of the East,wilson epiphanius,Religion / Spirituality / Theology,T,T,0.08874087618600089
+12920,"The ""Goldfish""
+Being the Confessions af a Successful Man",train arthur cheney,Sports / Recreation / Games,F,F,-0.026486977690438833
+12954,The Phantom Ship,marryat frederick,Horror / Gothic / Supernatural,T,F,-0.0163224510028677
+12991,The Uncrowned King,wright harold bell,Biography / Memoir / Autobiography,F,F,-0.2258886919723428
+13009,The Reign of Andrew Jackson: A Chronicle of the Frontier in Politics,ogg frederic austin,Social Sciences / Society / Politics,F,F,-0.39422522931594306
+13022,My Book of Indoor Games,squareman clarence,Sports / Recreation / Games,F,F,-0.0796329840471156
+13042,"Knickerbocker's History of New York, Complete",irving washington,History,T,T,0.07497620553040459
+13046,The Historic Thames,belloc hilaire,History,F,F,-0.14994116190468337
+13051,Sketches of Japanese Manners and Customs,silver j m w,Social Sciences / Society / Politics,F,F,-0.16436477577100292
+13141,The Princess Priscilla's Fortnight,von arnim elizabeth,Historical Fiction,T,T,0.04919359248156985
+13144,Medieval People,power eileen,History,T,T,0.03618835153284
+13148,"Peter Simple; and, The Three Cutters, Vol. 1-2",marryat frederick,Historical Fiction,T,F,-0.07608484548865266
+13172,True Stories of Crime From the District Attorney's Office,train arthur cheney,Mystery / Detective / Crime,F,T,0.39515694695493586
+13206,A Short History of Monks and Monasteries,wishart alfred wesley,History,F,F,-0.07934528498117187
+13218,Don Orsino,crawford f marion,Fiction,F,T,0.08903340621763135
+13243,In the Palace of the King: A Love Story of Old Madrid,crawford f marion,Historical Fiction,F,F,-0.024447688871308507
+13276,The Mission,marryat frederick,Adventure / Action,F,F,-0.06966391824373834
+13367,Hills and the Sea,belloc hilaire,Travel / Geography / Places,T,T,0.22886308350382417
+13435,On the Choice of Books,carlyle thomas,Literature / Criticism / Writing,F,F,-0.06970571341783989
+13455,"The Rover Boys In The Mountains; Or, A Hunt for Fun and Fortune",stratemeyer edward,Fiction,T,F,-0.12445444864918662
+13477,Watts (1817-1904),hare william loftus,Biography / Memoir / Autobiography,T,F,-0.2523317262288909
+13514,Tales of a Traveller,irving washington,Travel / Geography / Places,T,T,0.1425509062751932
+13529,"The Influence of Sea Power Upon History, 1660-1783",mahan a t,History,T,F,-0.1366101256037685
+13534,Past and Present,carlyle thomas,Social Sciences / Society / Politics,T,F,-0.02689391910408536
+13583,"The Correspondence of Thomas Carlyle and Ralph Waldo Emerson, 1834-1872, Vol. I",carlyle thomas,Biography / Memoir / Autobiography,F,F,-0.13860497550488227
+13589,"The Theory of the Theatre, and Other Principles of Dramatic Criticism",hamilton clayton meeker,Drama / Plays,F,F,-0.21487469335110154
+13652,Exposition of the Apostles' Creed,dodds james,Religion / Spirituality / Theology,F,T,0.10568970594096153
+13694,Mince Pie,morley christopher,Historical Fiction,F,T,0.056124802241484806
+13757,Saracinesca,crawford f marion,Fiction,F,T,0.05165777630677336
+13759,Secret Societies: A Discussion of Their Character and Claims,macdill david,General / Misc / Unclassified,F,F,-0.24319922974402938
+13786,The Influence of Old Norse Literature on English Literature,nordby conrad hjalmar,Literature / Criticism / Writing,F,F,-0.19991120669791157
+13789,Great Britain and the American Civil War,adams ephraim douglass,Historical Fiction,F,F,-0.1920265308393303
+13970,"Nick of the Woods; Or, Adventures of Prairie Life",bird robert montgomery,Western,F,T,0.031535589016321
+13993,Dere Mable: Love Letters of a Rookie,streeter edward,Humor / Satire,F,T,0.1526803528416168
+14016,John Knox and the Reformation,lang andrew,History,F,F,-0.17976737855492478
+14026,Spiritual Life and the Word of God,swedenborg emanuel,Religion / Spirituality / Theology,F,T,0.17443652966112227
+14029,Chateau and Country Life in France,waddington mary king,Social Sciences / Society / Politics,F,T,0.03431112324985598
+14031,"The Colloquies of Erasmus, Volume I.",erasmus desiderius,Regional / Cultural Studies,F,F,-0.15377085564981866
+14044,The Angels of Mons: The Bowmen and Other Legends of the War,machen arthur,Horror / Gothic / Supernatural,F,T,0.0347765571378655
+14080,Custom and Myth,lang andrew,Folklore / Mythology / Fairy Tales,F,F,-0.005836063437578616
+14108,In the Catskills: Selections from the Writings of John Burroughs,burroughs john,History,T,T,0.03984326784075895
+14136,"The Outdoor Girls at the Hostess House; Or, Doing Their Best for the Soldiers",hope laura lee,Adventure / Action,F,T,0.030482674983097632
+14150,The Light in the Clearing: A Tale of the North Country in the Time of Silas Wright,bacheller irving,Fiction,T,T,0.24900042634646535
+14196,The Nervous Housewife,myerson abraham,Social Sciences / Society / Politics,F,T,0.04837759483681957
+14228,Bracebridge Hall,irving washington,Historical Fiction,F,T,0.0059918819503206235
+14263,Katrine: A Novel,lane elinor macartney,Romance,F,T,0.033281433836712934
+14289,The Life of Napoleon I (Volume 1 of 2),rose j holland,History,F,T,0.042767723508106856
+14291,The Story of Geographical Discovery: How the World Became Known,jacobs joseph,Adventure / Action,F,F,-0.14516122543962298
+14323,Là-bas,huysmans j k,Horror / Gothic / Supernatural,T,T,0.136540857540272
+14363,"The Worst Journey in the World: Antarctic, 1910-1913",cherry garrard apsley,Travel / Geography / Places,T,T,0.08571217279616511
+14448,"Cromwell: A Drama, in Five Acts",richards alfred bate,Drama / Plays,F,F,-0.05224093132572709
+14451,African Camp Fires,white stewart edward,Sports / Recreation / Games,F,F,-0.1620928792197264
+14461,Letters on Demonology and Witchcraft,scott walter,Horror / Gothic / Supernatural,T,T,0.05209850984205124
+14469,The English Novel,saintsbury george,Literature / Criticism / Writing,F,F,-0.11426926293600857
+14545,Copper Streak Trail,rhodes eugene manlove,Western,F,F,-0.10249625802294643
+14562,The Land-War in Ireland: A History for the Times,godkin james,Social Sciences / Society / Politics,F,F,-0.09614352576434768
+14565,"Cosmos: A Sketch of the Physical Description of the Universe, Vol. 1",humboldt alexander von,Literature / Criticism / Writing,T,F,-0.1395491221780138
+14571,Life and Gabriella: The Story of a Woman's Courage,glasgow ellen anderson gholson,Fiction,T,T,0.11843233192542063
+14594,Cassell's Vegetarian Cookery: A Manual of Cheap and Wholesome Diet,payne a g,Cooking / Food / Home,F,F,-0.3571452067750038
+14625,Military Instructors Manual,cole j p,Transportation / Military / War,F,F,-0.32726293685260266
+14646,Christopher and Columbus,von arnim elizabeth,Historical Fiction,T,T,0.06136766113742188
+14658,The Road,london jack,Travel / Geography / Places,T,T,0.02263573572092599
+14668,McGuffey's Second Eclectic Reader,mcguffey william holmes,Social Sciences / Society / Politics,T,F,-0.07811247102895195
+14696,The Wheel of Life,glasgow ellen anderson gholson,Religion / Spirituality / Theology,T,T,0.2304982295196912
+14726,The Elder Eddas of Saemund Sigfusson; and the Younger Eddas of Snorre Sturleson,smundur froi,Folklore / Mythology / Fairy Tales,T,T,0.04995017835485359
+14762,"Now or Never; Or, The Adventures of Bobby Bright: A Story for Young Folks",optic oliver,Children's / Juvenile / Young Adult,F,F,-0.03545505093951135
+14766,McGuffey's Third Eclectic Reader,mcguffey william holmes,Historical Fiction,T,F,-0.06917891248420215
+14960,The silent places,white stewart edward,Western,F,F,-0.16424958651637292
+14971,History of Holland,edmundson george,History,F,T,0.12101132805336905
+14975,Southern Horrors: Lynch Law in All Its Phases,wells barnett ida b,History,T,F,-0.049273982641942785
+15119,Handy Dictionary of Poetical Quotations,powers george whitefield,Regional / Cultural Studies,T,F,-0.004958643281227486
+15128,"Narrative of the Life of J.D. Green, a Runaway Slave, from Kentucky
+Containing an Account of His Three Escapes, in 1839, 1846, and 1848",green j d,Historical Fiction,F,T,0.10955708251723445
+15130,"The Fugitive Blacksmith
+or, Events in the History of James W. C. Pennington, Pastor of a Presbyterian Church, New York, Formerly a Slave in the State of Maryland, United States",pennington james w c,Biography / Memoir / Autobiography,F,F,-0.054462216107422246
+15173,Pictures of Jewish Home-Life Fifty Years Ago,trager hannah,Social Sciences / Society / Politics,F,F,-0.11693921085026666
+15192,Salomy Jane,harte bret,Western,F,F,-0.04470734444068995
+15255,"Hinduism and Buddhism, An Historical Sketch, Vol. 1",eliot charles,Religion / Spirituality / Theology,F,T,0.038221267250056964
+15356,Red Money,hume fergus,Mystery / Detective / Crime,F,F,-0.11187455093965985
+15411,"A voyage to the South Sea : $b Undertaken by command of His Majesty for the purpose of conveying the bread-fruit tree to the West Indies in His Majesty's ship the Bounty commanded by Lieutenant William Bligh; including an account of the mutiny on board the said ship and the subsequent voyage of part of the crew in the ship's boat from Tofoa, one of the Friendly Islands, to Timor, a Dutch settlement in the East Indies",bligh william,Transportation / Military / War,T,T,0.1558014505238374
+15455,"Life's Progress Through the Passions; Or, The Adventures of Natura",haywood eliza fowler,Historical Fiction,F,T,0.1873429431121874
+15461,The Lives of the Most Famous English Poets (1687),winstanley william,Biography / Memoir / Autobiography,F,F,-0.3237150006857435
+15470,Inez: A Tale of the Alamo,evans augusta j,Historical Fiction,F,T,0.044859916475520664
+15475,"The Mahabharata of Krishna-Dwaipayana Vyasa, Volume 2
+Books 4, 5, 6 and 7",ganguli kisari mohan,Literature / Criticism / Writing,F,T,0.2332639898783847
+15488,Woman's Life in Colonial Days,holliday carl,History,T,F,-0.11104009505670424
+15503,"The underworld: The story of Robert Sinclair, miner",welsh james c,Fiction,F,F,-0.04015467261921056
+15603,One Man in His Time,glasgow ellen anderson gholson,Fiction,F,T,0.18268707477349766
+15706,Winchester,heath sidney,Travel / Geography / Places,F,F,-0.3548879376596338
+15715,My adventures as a spy,baden powell of gilwell robert stephenson smyth baden powell baron,Biography / Memoir / Autobiography,T,F,-0.028524183795538435
+15727,Gritli's Children,spyri johanna,Children's / Juvenile / Young Adult,F,F,-0.033380574834959875
+15749,"The Interest of America in Sea Power, Present and Future",mahan a t,History,F,F,-0.20825953221071558
+15768,The Gist of Swedenborg,swedenborg emanuel,Religion / Spirituality / Theology,F,F,-0.07674314315072807
+15830,Three Years in Europe: Places I Have Seen and People I Have Met,brown william wells,Travel / Geography / Places,F,F,-0.17001426327981756
+15837,Jerusalem,lagerlof selma,History,F,T,0.14252874563787662
+15955,A Short History of Scotland,lang andrew,History,T,F,-0.1513392743378399
+16054,The Palace of Darkened Windows,bradley mary hastings,Fiction,F,F,-0.04776901656623264
+16076,Preaching and Paganism,fitch albert parker,Religion / Spirituality / Theology,F,F,-0.001897113233280347
+16101,Diane of the Green Van,dalrymple leona,Adventure / Action,F,F,-0.011099649364692156
+16125,The Judge,west rebecca,Romance,F,T,0.4819855174135942
+16284,Matthew Arnold,saintsbury george,Poetry,F,F,-0.1682485268113466
+16294,"England in America, 1580-1652",tyler lyon gardiner,History,F,F,-0.3133990279630824
+16303,Guy Rivers: A Tale of Georgia,simms william gilmore,Historical Fiction,F,T,0.03539905155070584
+16306,Jacob Behmen: An Appreciation,whyte alexander,Biography / Memoir / Autobiography,F,F,-0.20216279349322863
+16329,The Other Girls,whitney a d t,Fiction,F,T,0.07369219040421215
+16349,"The Book of the Bush
+Containing Many Truthful Sketches of the Early Colonial Life of Squatters, Whalers, Convicts, Diggers, and Others Who Left Their Native Land and Never Returned",dunderdale george,History,F,T,0.1071914403459982
+16389,The Enchanted April,von arnim elizabeth,Romance,T,T,0.10759200964481332
+16505,The Voice of the People,glasgow ellen anderson gholson,Fiction,F,T,0.16525194865421788
+16526,Morocco,bensusan s l,Travel / Geography / Places,F,T,0.019527955608423866
+16546,"Hinduism and Buddhism, An Historical Sketch, Vol. 2",eliot charles,Religion / Spirituality / Theology,F,F,-0.036579128723367604
+16572,"Indians of the Yosemite valley and vicinity
+Their history, customs and traditions",clark galen,Regional / Cultural Studies,F,F,-0.19909025896669408
+16578,"The Kipling Reader
+Selections from the Books of Rudyard Kipling",kipling rudyard,Poetry,T,T,0.038569642382581606
+16600,"Cecil Rhodes, Man and Empire-Maker",radziwill catherine princess,Social Sciences / Society / Politics,F,T,0.12398276952115038
+16602,The Major Operations of the Navies in the War of American Independence,mahan a t,History,F,F,-0.2367567353413137
+16603,Ladysmith: The Diary of a Siege,nevinson henry woodd,Literature / Criticism / Writing,F,F,-0.25044485710040537
+16606,Elizabeth Fry,pitman emma raymond,Mystery / Detective / Crime,F,F,-0.18675787144118972
+16756,The Bobbsey Twins at the County Fair,hope laura lee,Children's / Juvenile / Young Adult,T,F,-0.011879968947775406
+16765,"History of the Wars, Books III and IV: The Vandalic War",procopius,History,T,T,0.18252919444383742
+16847,"Hinduism and Buddhism, An Historical Sketch, Vol. 3",eliot charles,Religion / Spirituality / Theology,F,F,-0.04376854730161504
+16858,"Wit, humor, reason, rhetoric, prose, poetry and story woven into eight popular lectures",bain george w,General / Misc / Unclassified,F,T,0.19958166876032812
+16878,"Observations upon the Prophecies of Daniel, and the Apocalypse of St. John",newton isaac,Religion / Spirituality / Theology,T,T,0.457376241198275
+16892,Samuel Rutherford and Some of His Correspondents,whyte alexander,Biography / Memoir / Autobiography,F,F,-0.18502528792672351
+16900,The First Book of Farming,goodrich c l,Nature / Environment / Science,F,F,-0.08699729285008166
+16910,A Short History of France,parmele mary platt,History,F,F,-0.04659721751475905
+16930,A Short History of Russia,parmele mary platt,History,F,T,0.011132062868375687
+16990,The Story of Troy,clarke michael,Children's / Juvenile / Young Adult,F,F,-0.053391950369129686
+17090,Random Reminiscences of Men and Events,rockefeller john d,Biography / Memoir / Autobiography,T,T,0.055547291025762974
+17096,Bunny Brown and His Sister Sue at Camp Rest-A-While,hope laura lee,Fiction,F,T,0.026006980802749366
+17097,Bunny Brown and His Sister Sue in the Big Woods,hope laura lee,Fiction,F,F,-0.06965556625303378
+17180,The Riddle of the Frozen Flame,hanshew mary e,Mystery / Detective / Crime,F,F,-0.04711385471505303
+17188,Buccaneers and pirates of our coasts,stockton frank r,Adventure / Action,T,F,-0.015872562582452343
+17200,"Angel Agnes
+The Heroine of the Yellow Fever Plague in Shreveport",alexander charles wesley,Fiction,F,F,-0.0765292804278619
+17213,The Future of Islam,blunt wilfrid scawen,Religion / Spirituality / Theology,F,F,-0.2143471304739729
+17395,The Book of Art for Young People,conway agnes ethel,Arts / Music / Architecture / Photography,F,F,-0.10762651569414179
+17408,"The Florentine Painters of the Renaissance
+With An Index To Their Works",berenson bernard,Arts / Music / Architecture / Photography,F,F,-0.1972344651988827
+17417,What Prohibition Has Done to America,franklin fabian,General / Misc / Unclassified,F,F,-0.016809299659480317
+17508,Certain Personal Matters,wells h g,Biography / Memoir / Autobiography,F,F,-0.03240833791037266
+17636,The Mystery at Putnam Hall: The School Chums' Strange Discovery,stratemeyer edward,Fiction,F,F,-0.03771751728252538
+17650,"The sonnets, triumphs, and other poems of Petrarch",petrarca francesco,Poetry,T,T,0.07200794093962563
+17689,Sea Warfare,kipling rudyard,History,F,T,0.05172928363620691
+17718,Infelice,evans augusta j,Historical Fiction,F,F,-0.040234690350957454
+17744,"The moving picture boys on the war front : $b or, The hunt for the stolen army films",appleton victor,Fiction,F,F,-0.023111455345483645
+17771,Winds Of Doctrine: Studies in Contemporary Opinion,santayana george,Philosophy / Psychology / Ethics,F,T,0.07621136827315546
+17807,Uncle Wiggily in the Woods,garis howard roger,Children's / Juvenile / Young Adult,F,F,-0.14062084203876868
+17969,Mound-Builders,smyth william j,History,F,F,-0.17170838261371324
+18021,China and the Chinese,giles herbert allen,Literature / Criticism / Writing,F,F,-0.15287029424652326
+18062,Stories of Ships and the Sea,london jack,Adventure / Action,F,T,0.011049985039348445
+18119,How to Teach Phonics,williams lida myrtle,Social Sciences / Society / Politics,F,F,-0.06629452338970805
+18138,The Loves of Great Composers,kobbe gustav,Arts / Music / Architecture / Photography,F,F,-0.1697951455896511
+18190,Raggedy Ann stories,gruelle johnny,Children's / Juvenile / Young Adult,T,F,-0.049380182166703784
+18212,"Arts and crafts in the Middle Ages : $b a description of mediaeval workmanship in several of the departments of applied art, together with some account of special artisans in the early Renaissance",addison julia de wolf,History,F,T,0.08028338404841796
+18314,"Types of Naval Officers, Drawn from the History of the British Navy",mahan a t,Biography / Memoir / Autobiography,F,F,-0.1125632797403947
+18335,The Breath of Life,burroughs john,Nature / Environment / Science,F,T,0.09285506363289765
+18413,Prudence of the Parsonage,hueston ethel,Romance,F,F,-0.0731881985700777
+18430,Our Elizabeth: A Humour Novel,kilpatrick florence a,Humor / Satire,F,T,0.01107873374430393
+18450,Hawaiian folk tales : $b a collection of native legends,thrum thomas g,Folklore / Mythology / Fairy Tales,F,F,-0.04315905550005261
+18492,Star Surgeon,nourse alan edward,Science Fiction,T,F,-0.0921787512130652
+18555,A Chance Acquaintance,howells william dean,Fiction,T,T,0.14130366887882967
+18565,A Little Swiss Sojourn,howells william dean,Travel / Geography / Places,F,T,0.12467210384876361
+18566,"Hawthorne
+(English Men of Letters Series)",james henry,Historical Fiction,F,F,-0.10034035279397159
+18579,Taken by the Enemy,optic oliver,Historical Fiction,F,F,-0.10212753195901642
+18591,"The Life of George Washington, Vol. 1
+Commander in Chief of the American Forces During the War
+which Established the Independence of his Country and First
+President of the United States",marshall john,Biography / Memoir / Autobiography,F,F,-0.1511957306232758
+18594,"The Life of George Washington, Vol. 4
+Commander in Chief of the American Forces During the War
+which Established the Independence of his Country and First
+President of the United States",marshall john,Biography / Memoir / Autobiography,F,F,-0.11390115262763721
+18595,"The Life of George Washington, Vol. 5
+Commander in Chief of the American Forces During the War
+which Established the Independence of his Country and First
+President of the United States",marshall john,Biography / Memoir / Autobiography,F,F,-0.09535942892986031
+18602,"The Fourth ""R""",smith george o,Science Fiction,T,T,0.12502802000279975
+18606,"The Camp Fire Girls in the Maine Woods; Or, The Winnebagos Go Camping",frey hildegard g,Children's / Juvenile / Young Adult,F,T,0.027713966943529122
+18768,The Sky Is Falling,del rey lester,Fantasy,F,F,-0.0018542653849494706
+18787,Life of St. Francis of Assisi,sabatier paul,Religion / Spirituality / Theology,T,F,-0.005662120285956732
+18790,The Insect Folk,morley margaret warner,Children's / Juvenile / Young Adult,F,T,0.09141355116604374
+18847,The White Sister,crawford f marion,Fiction,F,T,0.10829419886124866
+18911,"Biology : $b A lecture delivered at Columbia University in the series on Science, Philosophy and Art November 20, 1907",wilson edmund b,Nature / Environment / Science,T,F,-0.09044304328934998
+18975,The North Pole: Its Discovery in 1909 under the auspices of the Peary Arctic Club,peary robert e,Travel / Geography / Places,T,F,-0.15643463130666896
+19001,All Aboard: A Story for Girls,newberry fannie e,Romance,T,T,0.006772957423596118
+19022,The Science of Fingerprints: Classification and Uses,united states federal bureau of investigation,General / Misc / Unclassified,T,F,-0.4583134842168395
+19049,The Builders: A Story and Study of Masonry,newton joseph fort,General / Misc / Unclassified,F,F,-0.020338109629437037
+19069,The Silent House,hume fergus,Mystery / Detective / Crime,F,F,-0.0887613638959254
+19071,The Way of the Wind,norris zoe anderson,Western,F,T,0.16057755084120884
+19162,The Lost Valley,walsh j m,Western,F,T,0.19214706025101091
+19167,Billy Whiskers: The Autobiography of a Goat,montgomery frances trego,Nature / Environment / Science,T,T,0.1428986819294571
+19171,"The Moving Picture Girls; Or, First Appearances in Photo Dramas",hope laura lee,Historical Fiction,F,F,-0.05944476260274069
+19172,An Australian in China : $b Being the narrative of a quiet journey across China to Burma,morrison george ernest,Travel / Geography / Places,T,F,-0.1622506223784984
+19229,Anticipations of the reaction of mechanical and scientific progress upon human life and thought,wells h g,Social Sciences / Society / Politics,F,F,-0.1337628347832178
+19241,Bahá'u'lláh and the New Era,esslemont j e,Religion / Spirituality / Theology,T,F,-0.05590743766101437
+19294,"The Outdoor Girls on Pine Island; Or, A Cave and What It Contained",hope laura lee,Adventure / Action,F,F,-0.08223588686432287
+19295,"The Outdoor Girls at Ocean View; Or, The Box That Was Found in the Sand",hope laura lee,Mystery / Detective / Crime,F,T,0.03147410466525946
+19302,"Dinosaurs, with Special Reference to the American Museum Collections",matthew william diller,General / Misc / Unclassified,T,F,-0.3687676360673191
+19311,"The Outdoor Girls in Florida; Or, Wintering in the Sunny South",hope laura lee,Adventure / Action,F,F,-0.059855241916788274
+19322,The Antichrist,nietzsche friedrich wilhelm,Religion / Spirituality / Theology,T,T,0.5749512798683973
+19425,The Story of a Stuffed Elephant,hope laura lee,Children's / Juvenile / Young Adult,F,F,-0.13520089941646773
+19436,The Fifth Wheel: A Novel,prouty olive higgins,Fiction,T,T,0.11164084879824553
+19458,"The loyalists : $b an historical novel, Vol. 1-3",west jane,Historical Fiction,F,F,-0.014096855530921599
+19565,Bunny Brown and His Sister Sue and Their Shetland Pony,hope laura lee,Fiction,F,F,-0.11405231226937053
+19598,How to Live: Rules for Healthful Living Based on Modern Science,fisher irving,Religion / Spirituality / Theology,T,F,-0.2712685787414794
+19676,Shakespeare and music : $b with illustrations from the music of the 16th and 17th centuries,naylor edward w,Arts / Music / Architecture / Photography,F,F,-0.19043657691670857
+19870,Illuminated Manuscripts,bradley john william,Literature / Criticism / Writing,F,F,-0.31433813948528133
+19914,"Arabic Authors
+A Manual of Arabian History and Literature",arbuthnot f f,History,F,F,-0.30229818752842064
+19942,Candide,voltaire,Humor / Satire,T,F,-0.026198544768519905
+19963,Stop Look and Dig,smith george o,Science Fiction,F,T,0.1394560591955274
+20053,"The Rover Boys in the Air; Or, From College Campus to the Clouds",stratemeyer edward,Mystery / Detective / Crime,F,F,-0.0707063435728071
+20085,The Tragic Muse,james henry,Historical Fiction,T,T,0.16070829754927426
+20096,"Welsh Folk-Lore
+a Collection of the Folk-Tales and Legends of North Wales",owen elias,Folklore / Mythology / Fairy Tales,F,F,-0.031715079471266686
+20131,The Mask: A Story of Love and Adventure,hornblow arthur,Adventure / Action,F,T,0.10137559987173282
+20134,Bunny Brown and His Sister Sue at Christmas Tree Cove,hope laura lee,Fiction,F,F,-0.0933010624761585
+20137,A Comparative View of Religions,scholten johannes henricus,Religion / Spirituality / Theology,F,F,-0.04887334486159406
+20195,"Wood-Block Printing
+A Description of the Craft of Woodcutting and Colour Printing Based on the Japanese Practice",fletcher f morley,Arts / Music / Architecture / Photography,F,F,-0.34830558473013673
+20206,The Agony of the Church (1917),velimirovic nikolaj,Historical Fiction,F,F,-0.2703928418156678
+20220,The Mind and Its Education,betts george herbert,Philosophy / Psychology / Ethics,F,T,0.172538828834672
+20279,The Veterinarian,korinek charles james,Nature / Environment / Science,F,F,-0.07297439125589796
+20282,"The Working of Steel
+Annealing, Heat Treating and Hardening of Carbon and Alloy Steel",colvin fred h,General / Misc / Unclassified,F,F,-0.31925212951216203
+20297,Ten American Girls from History,sweetser kate dickinson,Biography / Memoir / Autobiography,F,F,-0.027444145282399156
+20300,Henry VIII.,pollard a f,History,F,F,-0.3095845729120799
+20311,The Bobbsey Twins on Blueberry Island,hope laura lee,Children's / Juvenile / Young Adult,T,F,-0.0003611860159180736
+20351,Jackanapes,ewing juliana horatia,Historical Fiction,F,F,-0.10520453781562569
+20406,Epic and Romance: Essays on Medieval Literature,ker w p,History,F,F,-0.14954505719884997
+20461,German Culture Past and Present,bax ernest belfort,Social Sciences / Society / Politics,F,F,-0.11689877351972607
+20496,Legends of the Rhine,ruland wilhelm,Folklore / Mythology / Fairy Tales,F,F,-0.047389101727553104
+20509,Daring and Suffering: A History of the Great Railroad Adventure,pittenger william,Historical Fiction,F,F,-0.036925702276344605
+20578,Sermons on Biblical Characters,chappell clovis gillham,Biography / Memoir / Autobiography,F,T,0.21297690716856268
+20636,"The military journals of two private soldiers, 1758-1775",tomlinson abraham,History,F,F,-0.13079586497296516
+20654,Fantasia of the Unconscious,lawrence d h,Philosophy / Psychology / Ethics,F,T,0.05528124107605602
+20667,"A Canyon Voyage : $b The Narrative of the Second Powell Expedition down the Green-Colorado River from Wyoming, and the Explorations on Land, in the Years 1871 and 1872",dellenbaugh frederick samuel,History,T,F,-0.045857501683225055
+20749,St. Ronan's Well,scott walter,Humor / Satire,T,F,-0.07473924123802905
+20769,A Field Book of the Stars,olcott william tyler,Nature / Environment / Science,F,F,-0.5607915078666889
+20848,An Elementary Study of Chemistry,mcpherson william,Nature / Environment / Science,T,F,-0.43578028175564854
+20880,The Story of Russia,van bergen r,History,T,F,-0.1499862186777671
+20923,A Negro Explorer at the North Pole,henson matthew alexander,Biography / Memoir / Autobiography,T,F,-0.09730264167941405
+21048,Just Patty,webster jean,Children's / Juvenile / Young Adult,T,F,-0.05446442189890128
+21094,The Girl in the Golden Atom,cummings ray,Science Fiction,T,F,-0.2390133493542902
+21113,Wild Bill's Last Trail,buntline ned,Western,F,F,-0.1363084043394859
+21188,Tom Swift and His Giant Telescope,appleton victor,Adventure / Action,T,F,-0.15928378497015594
+21197,Diego Collado's Grammar of the Japanese Language,collado diego,Regional / Cultural Studies,F,F,-0.20666416914684457
+21256,Travels through the South of France and the Interior of Provinces of Provence and Languedoc in the Years 1807 and 1808,pinkney lieutenant colonel,Travel / Geography / Places,F,F,-0.03357596915937315
+21328,The Parables of Our Lord,arnot william,General / Misc / Unclassified,T,F,-0.03591594523888324
+21360,"Old Gold: The Cruise of the ""Jason"" Brig",fenn george manville,Mystery / Detective / Crime,T,T,0.0017266860731425093
+21363,Quicksilver: The Boy With No Skid to His Wheel,fenn george manville,Science Fiction,T,F,-0.03077404160281784
+21368,The Silver Canyon: A Tale of the Western Plains,fenn george manville,Western,T,F,-0.03568547808156748
+21379,Marcus: the Young Centurion,fenn george manville,Fiction,T,T,0.03854950086776246
+21381,Stories Of Ohio,howells william dean,History,F,T,0.10537559101291392
+21549,Jacob Faithful,marryat frederick,Literature / Criticism / Writing,F,F,-0.014253694866799551
+21550,The King's Own,marryat frederick,Historical Fiction,F,F,-0.04309984957839763
+21559,The Three Cutters,marryat frederick,Fiction,F,F,-0.12941144914198344
+21562,"The Gulf and Inland Waters
+The Navy in the Civil War. Volume 3.",mahan a t,Historical Fiction,F,F,-0.15431075816313422
+21572,Percival Keene,marryat frederick,Historical Fiction,T,F,-0.03268218929163376
+21574,"The Poacher; Or, Joseph Rushbrook",marryat frederick,Historical Fiction,F,F,-0.04267018616900579
+21576,The Privateersman,marryat frederick,Historical Fiction,T,T,0.0967129758253571
+21635,Prudence Says So,hueston ethel,Romance,F,F,-0.13815882670414867
+21648,Westminster,besant walter,Travel / Geography / Places,F,F,-0.3511714650908516
+21653,The Eurhythmics of Jaques-Dalcroze,jaques dalcroze emile,Arts / Music / Architecture / Photography,F,F,-0.1407108895458799
+21672,Westminster Abbey,smith a murray mrs,History,F,F,-0.38733205017653627
+21771,Georgina's Reasons,james henry,Fiction,T,T,0.14116640877094738
+21772,The Path Of Duty,james henry,Fiction,F,T,0.19385594506608103
+21781,"Text Book of Biology, Part 1: Vertebrata",wells h g,Nature / Environment / Science,F,F,-0.11690983382121407
+21806,Coming of Age: 1939-1946,cox john,Social Sciences / Society / Politics,T,F,-0.00961491168062577
+21852,Folklore as an Historical Science,gomme george laurence,Folklore / Mythology / Fairy Tales,F,F,-0.0517389788636837
+21854,The Woman in Black,bentley e c,Mystery / Detective / Crime,F,T,0.23532802306431497
+21894,"The Rover Boys at Colby Hall; or, The Struggles of the Young Cadets",stratemeyer edward,Children's / Juvenile / Young Adult,F,F,-0.15673760979312812
+21901,The Birthday Party: A Story for Little Folks,optic oliver,Children's / Juvenile / Young Adult,F,F,-0.19867212166688678
+21965,Preventable Diseases,hutchinson woods,Nature / Environment / Science,F,F,-0.2538849467717852
+21968,The Finer Grain,james henry,Historical Fiction,F,T,0.23572114027858512
+21969,The Outcry,james henry,Historical Fiction,T,T,0.059180135103648654
+21971,A Son of the Sun,london jack,Humor / Satire,F,F,-0.130047818330521
+21997,"Christie's old organ : $b or, Home, sweet home",walton o f mrs,Religion / Spirituality / Theology,T,F,-0.021724728320567196
+22004,The Genius,potter margaret horton,Mystery / Detective / Crime,T,T,0.021340820411284427
+22012,"The Rover Boys on a Hunt; or, The Mysterious House in the Woods",stratemeyer edward,Fiction,T,F,-0.08039038944378994
+22038,The Evolution of the Dragon,smith grafton elliot,Folklore / Mythology / Fairy Tales,F,F,-0.212812950074718
+22106,John Knox,innes a taylor,History,T,F,-0.08826279390314996
+22109,The Black Wolf Pack,beard daniel carter,Mystery / Detective / Crime,F,T,0.13115105961452717
+22163,"The Rover Boys on the Farm; or, Last Days at Putnam Hall",stratemeyer edward,Fiction,T,F,-0.05864012190859533
+22169,The Story of the Barbary Corsairs,lane poole stanley,History,T,F,-0.10957736199691571
+22243,"Dwell Deep; or, Hilda Thorn's Life Story",le feuvre amy,Fiction,T,T,0.11954188797267175
+22290,'Me and Nobbles',le feuvre amy,Religion / Spirituality / Theology,F,T,0.02044154128253646
+22291,Odd,le feuvre amy,Science Fiction,F,F,-0.005175448150601005
+22297,The Coast of Bohemia,howells william dean,History,F,T,0.2628102204138209
+22305,The Naval History of the United States. Volume 1,abbot willis j,History,F,F,-0.24749028516711416
+22352,American Boy's Life of Theodore Roosevelt,stratemeyer edward,Children's / Juvenile / Young Adult,F,F,-0.2908408341863818
+22365,"Little By Little; or, The Cruise of the Flyaway",optic oliver,Children's / Juvenile / Young Adult,T,F,-0.006289636643440651
+22373,Russian Fairy Tales: A Choice Collection of Muscovite Folk-lore,ralston william ralston shedden,Folklore / Mythology / Fairy Tales,T,T,0.03019523634811471
+22410,The Crofton Boys,martineau harriet,Fiction,T,T,0.11284190136936402
+22420,The Book of Nature Myths,holbrook florence,Nature / Environment / Science,T,F,-0.005286251674327379
+22433,"Breaking Away; or, The Fortunes of a Student",optic oliver,Fiction,T,F,-0.08016493874769273
+22496,The Settlers in Canada,marryat frederick,Historical Fiction,F,F,-0.06315496101384485
+22541,The Misplaced Battleship,harrison harry,Mystery / Detective / Crime,T,T,0.04966941670947586
+22577,Practical Grammar and Composition,wood thomas,Regional / Cultural Studies,T,F,-0.06827342930270194
+22599,The Hindu-Arabic Numerals,smith david eugene,History,T,F,-0.20627465569328043
+22682,Secret armies : $b the new technique of Nazi warfare,spivak john l,Transportation / Military / War,T,F,-0.23761899802677572
+22867,Meeting of the Board,nourse alan edward,Science Fiction,F,F,-0.1483810069701328
+22884,The Dragon Painter,mccall sidney,Children's / Juvenile / Young Adult,F,F,-0.09663048924883282
+22910,Ancient law : $b its connection to the history of early society,maine henry sumner sir,Social Sciences / Society / Politics,T,T,0.06093073436510858
+23024,Grimm Tales Made Gay,carryl guy wetmore,Humor / Satire,F,T,0.014873341692952386
+23092,The Simple Life,wagner charles,Philosophy / Psychology / Ethics,F,T,0.21956195168191767
+23213,"Uncle Wiggily and Old Mother Hubbard
+Adventures of the Rabbit Gentleman with the Mother Goose Characters",garis howard roger,Children's / Juvenile / Young Adult,F,F,-0.22631852464109137
+23299,Stradella,crawford f marion,Historical Fiction,F,T,0.030586512435971866
+23386,"In the King's Name: The Cruise of the ""Kestrel""",fenn george manville,Adventure / Action,T,F,-0.08824191521599609
+23408,Far from Home,taylor j a,Science Fiction,F,T,0.12238862595342238
+23460,Abroad,crane thomas,Children's / Juvenile / Young Adult,F,F,-0.062187098923080275
+23599,The Big Fix,smith george o,Mystery / Detective / Crime,F,T,0.10272809748602145
+23625,The Magic Pudding,lindsay norman,Children's / Juvenile / Young Adult,T,F,-0.08469950383239842
+23634,Italian Popular Tales,crane thomas frederick,Folklore / Mythology / Fairy Tales,T,T,0.12488919248707726
+23680,Sex: Avoided subjects Discussed in Plain English,stanton henry,General / Misc / Unclassified,T,F,-0.30566492756114594
+23727,The Lost Girl,lawrence d h,Horror / Gothic / Supernatural,T,F,-0.05820464804432725
+23944,Bulbs and Blossoms,le feuvre amy,Fiction,F,T,0.014323151480766001
+23958,The Romance of Words (4th ed.),weekley ernest,Regional / Cultural Studies,T,F,-0.03415087760075983
+23984,Esperanto Self-Taught with Phonetic Pronunciation,mann william w,Literature / Criticism / Writing,F,F,-0.1797564246669372
+23988,The Man Who Lost Himself,stacpoole h de vere,Biography / Memoir / Autobiography,F,T,0.15401875264912065
+24062,A History of the United States,chesterton cecil,History,F,F,-0.1442237768766473
+24096,En Route,huysmans j k,Fiction,T,T,0.20593980400809458
+24165,The Development of Embroidery in America,wheeler candace,Cooking / Food / Home,F,T,0.039156926929454425
+24210,Deerbrook,martineau harriet,Historical Fiction,T,T,0.11169598412798022
+24236,Time and Tide: A Romance of the Moon,ball robert s,Historical Fiction,T,F,-0.10399616442399368
+24248,The Girl Scouts' Good Turn,lavell edith,Fiction,T,F,-0.17164735970438544
+24281,The Creed of the Old South 1865-1915,gildersleeve basil l,History,F,T,0.06333149051062471
+24283,"Down the River; Or, Buck Bradford and His Tyrants",optic oliver,Fiction,T,T,0.06793882483591902
+24374,The Romance of Names,weekley ernest,Regional / Cultural Studies,F,F,-0.16585399078723398
+24395,The Winds of Time,schmitz james h,Science Fiction,F,F,-0.09036420680931295
+24440,Surgical Anatomy,maclise joseph,Nature / Environment / Science,T,F,-0.26216953878898175
+24554,"Down South; or, Yacht Adventure in Florida",optic oliver,Travel / Geography / Places,F,F,-0.0028640624218177514
+24557,"The Boat Club; or, The Bunkers of Rippleton",optic oliver,Fiction,F,F,-0.1969796954336757
+24558,Watch the Sky,schmitz james h,Children's / Juvenile / Young Adult,T,F,-0.1539520783208313
+24584,Man Overboard!,crawford f marion,Horror / Gothic / Supernatural,F,T,0.2407979270875047
+24631,"Freaks of Fortune; or, Half Round the World",optic oliver,History,T,F,-0.11859103808646008
+24660,"Hope and Have; or, Fanny Grant Among the Indians: A Story for Young People",optic oliver,Fiction,F,T,0.010281937442131605
+24671,Making a garden of perennials,egan w c,Nature / Environment / Science,F,F,-0.2865241939271749
+24696,The Daughter of a Magnate,spearman frank h,Transportation / Military / War,F,T,0.040559232608359155
+24713,Stories of New Jersey,stockton frank r,History,T,F,-0.04058381439489219
+24827,Rita,richards laura elizabeth howe,Adventure / Action,F,F,-0.10801772177035578
+24883,New and Original Theories of the Great Physical Forces,rogers henry raymond,Nature / Environment / Science,F,F,-0.31059157216262323
+24921,"It's like this, cat",neville emily,Children's / Juvenile / Young Adult,T,T,0.0963985752143229
+25050,A Study of American Beers and Ales,riley james garfield,Cooking / Food / Home,F,F,-0.1063004011886081
+25122,"From Sail to Steam, Recollections of Naval Life",mahan a t,History,F,T,0.049138391421685274
+25221,"Philippian Studies
+Lessons in Faith and Love from St. Paul's Epistle to the Philippians",moule h c g,Religion / Spirituality / Theology,F,F,-0.1440505752080326
+25244,Aviation in Peace and War,sykes frederick hugh sir,Nature / Environment / Science,F,F,-0.2417688916810022
+25291,Theism or Atheism: The Great Alternative,cohen chapman,Religion / Spirituality / Theology,F,T,0.19272923639341982
+25345,The Goose Man,wassermann jakob,Nature / Environment / Science,T,T,0.24834566817244874
+25420,The Early History of the Airplane,wright orville,Transportation / Military / War,T,T,0.011355354267229485
+25439,Looking Backward: 2000-1887,bellamy edward,Science Fiction,F,T,0.041377322989708386
+25446,Fernley House,richards laura elizabeth howe,Romance,F,F,-0.08480237276687169
+25577,"All Adrift; Or, The Goldwing Club",optic oliver,Adventure / Action,T,F,-0.032875232013388773
+25578,The Sunbridge Girls at Six Star Ranch,porter eleanor h,Children's / Juvenile / Young Adult,F,F,-0.07483616542828439
+25589,He,lang andrew,Humor / Satire,F,T,0.1244425755435508
+25619,"Mystic London; or, Phases of occult life in the metropolis",davies charles maurice,Historical Fiction,F,F,-0.0700078331422216
+25686,The Iraq Study Group Report,iraq study group,Social Sciences / Society / Politics,T,F,-0.6726219812063042
+25706,Federal Bureau of Investigation FOIA Documents - Unidentified Flying Objects,united states federal bureau of investigation,General / Misc / Unclassified,F,F,-0.06140663017363608
+25732,The Faust-Legend and Goethe's 'Faust',cotterill h b,Folklore / Mythology / Fairy Tales,F,T,0.13178928176894203
+25760,The Comedienne,reymont wadysaw stanisaw,General / Misc / Unclassified,T,T,0.11586370904034075
+25764,Reminiscences of Two Years in the United States Navy,batten john m,Historical Fiction,F,F,-0.07992201195128365
+25780,The Fire People,cummings ray,Science Fiction,F,F,-0.17361110784402684
+25901,"The New Testament
+Translated From the Original Greek, With Chronological Arrangement of the Sacred Books, and Improved Divisions of Chapters and Verses.",sawyer leicester a,Religion / Spirituality / Theology,T,T,0.1488660806489338
+25911,Sea Power in its Relations to the War of 1812. Volume 1,mahan a t,History,F,F,-0.23653521568832225
+25919,Miss Mapp,benson e f,Literature / Criticism / Writing,T,T,0.12164492231757341
+25992,"The Martyrs of Science, or, The lives of Galileo, Tycho Brahe, and Kepler",brewster david,Biography / Memoir / Autobiography,F,T,0.003316207713659888
+26019,Europa's Fairy Book,jacobs joseph,Folklore / Mythology / Fairy Tales,F,T,0.011825354842246566
+26042,An Introduction to the History of Western Europe,robinson james harvey,History,T,F,-0.07947924886185198
+26070,Chinese Folk-Lore Tales,macgowan j,General / Misc / Unclassified,T,T,0.004870498093638832
+26093,The Memory of Mars,jones raymond f,Science Fiction,F,F,-0.038773447135201394
+26115,A Small Boy and Others,james henry,Biography / Memoir / Autobiography,F,T,0.13311054840302253
+26172,"Union and Communion; or, Thoughts on the Song of Solomon",taylor james hudson,Religion / Spirituality / Theology,T,F,-0.06223273501402404
+26217,"The Loyalist
+A Story of the American Revolution",barrett james francis,Historical Fiction,F,T,0.0009655031705854532
+26316,Virginia,glasgow ellen anderson gholson,History,F,T,0.19874360598986002
+26348,Lisbeth Longfrock,aanrud hans,Children's / Juvenile / Young Adult,F,F,-0.0824409575539331
+26380,Complete Story of the San Francisco Horror,linthicum richard,Nature / Environment / Science,T,T,0.033890400085016745
+26384,"Separation and Service; or, Thoughts on Numbers VI, VII.",taylor james hudson,Religion / Spirituality / Theology,F,F,-0.23071983109878658
+26416,The Naval History of the United States. Volume 2,abbot willis j,History,T,F,-0.20545376301586388
+26475,The Boy Scouts Book of Campfire Stories,mathiews franklin k,Fiction,T,T,0.015607119838149485
+26492,"Studies of American Fungi. Mushrooms, Edible, Poisonous, etc.",atkinson george francis,Cooking / Food / Home,F,F,-0.4119500528441812
+26513,A Spelling-Book for Advanced Classes,optic oliver,General / Misc / Unclassified,F,F,-0.7575729791784941
+26532,Over the Line,sherman harold m,Sports / Recreation / Games,F,T,0.014682493185042543
+26691,Sanctification,byers j w,Religion / Spirituality / Theology,F,F,-0.08894802995052076
+26695,"Make or Break; or, The Rich Man's Daughter",optic oliver,Fiction,F,F,-0.11551247121980975
+26725,Two Little Confederates,page thomas nelson,Historical Fiction,F,F,-0.12331795647834921
+26744,A Retrospect,taylor james hudson,Religion / Spirituality / Theology,T,T,0.39323491069389443
+26880,The Bronze Age in Ireland,coffey george,History,F,F,-0.3413036287366763
+26966,A place in the sun,marlowe stephen,Science Fiction,F,F,-0.19658452312011748
+26986,The Ghost Girl,stacpoole h de vere,Biography / Memoir / Autobiography,T,T,0.19805164580023243
+27079,Jonah and Co.,yates dornford,Literature / Criticism / Writing,F,T,0.04348127493499228
+27351,Jeremiah : Being The Baird Lecture for 1922,smith george adam,Humor / Satire,F,T,0.08051429258881045
+27366,A Journey in Russia in 1858,heywood robert,Travel / Geography / Places,F,F,-0.3885526730998804
+27386,"House of John Procter, Witchcraft Martyr, 1692",upham william p,History,F,F,-0.07526206780250308
+27435,The Faith of Our Fathers,gibbons james,Religion / Spirituality / Theology,T,F,-0.09038419307542699
+27488,Lectures on the French Revolution,acton john emerich edward dalberg acton baron,History,F,F,-0.1997841648069613
+27513,The Book of the National Parks,yard robert sterling,Travel / Geography / Places,F,F,-0.2349357648021247
+27514,A Handful of Stars: Texts That Have Moved Great Minds,boreham frank,Biography / Memoir / Autobiography,F,T,0.08540698072258489
+27587,A Victor of Salamis,davis william stearns,Historical Fiction,F,T,0.009712676230158595
+27616,The Vanishing Race: The Last Great Indian Council,dixon joseph k,Regional / Cultural Studies,T,T,0.08837622601472032
+27645,The Beginning,hasse henry,Fiction,F,F,-0.054943105329308906
+27750,Admiral Farragut,mahan a t,History,F,F,-0.09311385417794689
+27811,Macaria,evans augusta j,Historical Fiction,F,F,-0.02866707989899455
+27870,The Seven Seas,kipling rudyard,Poetry,F,T,0.20520077433529782
+27897,The Kopje Garrison: A Story of the Boer War,fenn george manville,Fiction,F,F,-0.046717748236713416
+27916,Gabriel and the Hour Book,stein evaleen,Historical Fiction,T,F,-0.011569610070091595
+27953,The New Nation,paxson frederic l,History,T,F,-0.08318539020693559
+27963,History of Education,seeley levi,History,F,F,-0.3431964760598866
+27995,The History of London,besant walter,History,T,T,0.07465211165684005
+28038,"Watch and Wait; or, The Young Fugitives",optic oliver,Philosophy / Psychology / Ethics,F,F,-0.058493450878198704
+28074,The Buccaneer: A Tale,hall s c mrs,Romance,T,F,-0.004110365651030562
+28109,How to make rugs,wheeler candace,General / Misc / Unclassified,F,F,-0.30200308043876545
+28209,Famous Women: George Sand,thomas bertha,Biography / Memoir / Autobiography,F,T,0.05212153422651831
+28255,"Shelters, Shacks and Shanties",beard daniel carter,Arts / Music / Architecture / Photography,T,F,-0.05217425033445554
+28282,"Egyptian Literature
+Comprising Egyptian tales, hymns, litanies, invocations, the Book of the Dead, and cuneiform writings",wilson epiphanius,Literature / Criticism / Writing,F,T,0.035585943169626794
+28302,The Arkansaw Bear: A Tale of Fanciful Adventure,paine albert bigelow,Drama / Plays,F,T,0.004992043952192561
+28305,A Likely Story,howells william dean,Biography / Memoir / Autobiography,F,T,0.2112510434712302
+28307,A Christmas Accident and Other Stories,trumbull annie eliot,Historical Fiction,F,T,0.07887365736035265
+28338,The Education of Children,erasmus desiderius,Social Sciences / Society / Politics,F,T,0.18502529812076024
+28387,Hurricane Island,watson h b marriott,Romance,F,T,0.16418110846851766
+28416,Days of Heaven Upon Earth,simpson a b,Religion / Spirituality / Theology,T,F,-0.03485536897605917
+28558,"The Ancient History of the Egyptians, Carthaginians, Assyrians, Babylonians, Medes and Persians, Macedonians and Grecians (Vol. 1 of 6)",rollin charles,History,T,F,-0.11972387003359718
+28708,"Practical Education, Volume I",edgeworth maria,Social Sciences / Society / Politics,F,F,-0.17212840166895732
+28813,The Electronic Mind Reader: A Rick Brant Science-Adventure Story,goodwin harold l,Children's / Juvenile / Young Adult,F,F,-0.10497044650939316
+28849,Smugglers' Reef: A Rick Brant Science-Adventure Story,goodwin harold l,Mystery / Detective / Crime,F,T,0.008258435337110107
+28932,Eskimo Folk-Tales,rasmussen knud,Folklore / Mythology / Fairy Tales,T,F,-0.061081462569886336
+28948,The Rainbow,lawrence d h,Literature / Criticism / Writing,T,F,-0.04696054496832691
+28961,Cuore (Heart): An Italian Schoolboy's Journal,de amicis edmondo,Fiction,T,T,0.13515633858365642
+28976,Shaman,shea robert,Fiction,T,F,-0.11971793213601016
+28999,Daisy's Aunt,benson e f,Historical Fiction,F,T,0.10343951921886775
+29135,"With the Night Mail: A Story of 2000 A.D.
+(Together with extracts from the comtemporary magazine in which it appeared)",kipling rudyard,Science Fiction,F,F,-0.11763313337071814
+29197,A Short History of Spain,parmele mary platt,History,F,F,-0.05044775939227074
+29199,The Siege of Boston,french allen,History,F,F,-0.1913947516145225
+29229,André,dunlap william,Drama / Plays,T,F,-0.07082259579517679
+29231,"She Would Be a Soldier; Or, The Plains of Chippewa",noah m m,Drama / Plays,F,T,0.11659993936151546
+29257,The Book of Khalid,rihani ameen fares,Literature / Criticism / Writing,F,T,0.22215229175995418
+29291,"The Pirate, and The Three Cutters",marryat frederick,Adventure / Action,F,T,0.0836203534142086
+29452,"The Wings of the Dove, Volume 1 of 2",james henry,Romance,F,T,0.2194496092803925
+29489,Herbert Hoover: The Man and His Work,kellogg vernon l,History,F,F,-0.08557589878525215
+29572,Whispering Smith,spearman frank h,Mystery / Detective / Crime,F,F,-0.02528038998333837
+29577,Mayflower (Flor de mayo): A Tale of the Valencian Seashore,blasco ibanez vicente,History,T,T,0.14744306690242112
+29608,"Personal Recollections of a Cavalryman
+With Custer's Michigan Cavalry Brigade in the Civil War",kidd james harvey,Historical Fiction,F,F,-0.19835597069043617
+29666,Hymns and Hymnwriters of Denmark,aaberg j c,History,F,F,-0.21600795259860364
+29723,"The Mayas, the Sources of Their History
+Dr. Le Plongeon in Yucatan, His Account of Discoveries",salisbury stephen,History,F,F,-0.01901020220790821
+29971,"Old Groans and New Songs
+Being Meditations on the Book of Ecclesiastes",jennings frederick charles,Religion / Spirituality / Theology,F,F,-0.004124668951305243
+30047,"Aircraft and Submarines
+The Story of the Invention, Development, and Present-Day Uses of War's Newest Weapons",abbot willis j,Nature / Environment / Science,F,F,-0.03581115475380757
+30059,"The Wings of the Dove, Volume II",james henry,Romance,F,T,0.15998850902812148
+30118,"Masonic Monitor of the Degrees of Entered Apprentice, Fellow Craft and Master Mason
+together with the Ceremony of Installation, Laying Corner Stones, Dedications, Masonic Burial, Etc.",thornburgh george,General / Misc / Unclassified,T,F,-0.29903314800799774
+30123,Micromegas,voltaire,Literature / Criticism / Writing,T,T,0.17032203876510313
+30216,The Buddhist Catechism,olcott henry steel,Religion / Spirituality / Theology,T,F,-0.04560546943663636
+30249,Ways of Nature,burroughs john,Philosophy / Psychology / Ethics,F,T,0.1712807293470467
+30274,The History of Sandford and Merton,day thomas,Fiction,F,F,-0.019130872922062225
+30293,"The Candy Maker's Guide
+A Collection of Choice Recipes for Sugar Boiling",fletcher manufacturing company,Cooking / Food / Home,F,F,-0.26600036343746625
+30299,The Romance of a Plain Man,glasgow ellen anderson gholson,Romance,F,T,0.04210523230168857
+30306,Religion & Sex: Studies in the Pathology of Religious Development,cohen chapman,Religion / Spirituality / Theology,F,F,-0.10261328414180985
+30316,Velazquez,bensusan s l,Arts / Music / Architecture / Photography,T,F,-0.15826132795506997
+30342,Whitman: A Study,burroughs john,Literature / Criticism / Writing,F,T,0.01642697944108449
+30390,Dickens' London,mansfield m f,Literature / Criticism / Writing,F,F,-0.3296630306920685
+30401,The Flying Stingaree: A Rick Brant Science-Adventure Story,goodwin harold l,Adventure / Action,F,T,0.0028527143691160608
+30410,"Christology of the Old Testament: And a Commentary on the Messianic Predictions, Vol. 1",hengstenberg ernst wilhelm,Religion / Spirituality / Theology,F,F,-0.10625167672568177
+30411,"English as she is spoke; or, a jest in sober earnest",fonseca jose da,Literature / Criticism / Writing,T,F,-0.09138430192355892
+30798,Sonny,raphael rick,Science Fiction,F,F,-0.1140008303609798
+30826,Gold,white stewart edward,Western,T,F,-0.034015018716159806
+30855,The Wife of Sir Isaac Harman,wells h g,Literature / Criticism / Writing,F,T,0.08238680201125594
+30963,A Knyght Ther Was,young robert f,Science Fiction,F,T,0.09737559324570146
+31135,"The adventure of the eleven cuff-buttons : $b being one of the exciting episodes in the career of the famous detective Hemlock Holmes, as recorded by his friend Dr. Watson",thierry james francis,Humor / Satire,F,F,-0.02526243652215053
+31236,Martyr,nourse alan edward,Drama / Plays,F,F,-0.1329279763748033
+31278,"The History of Freedom, and Other Essays",acton john emerich edward dalberg acton baron,History,F,T,0.08419947107173971
+31286,Let 'Em Breathe Space!,del rey lester,Science Fiction,F,F,-0.058120777256194876
+31341,"Apparitions; Or, The Mystery of Ghosts, Hobgoblins, and Haunted Houses Developed",taylor joseph,Horror / Gothic / Supernatural,F,F,-0.03170317135645984
+31382,Psychology : $b A study of mental life,woodworth robert sessions,Philosophy / Psychology / Ethics,F,F,-0.07730213493656887
+31423,"In-Door Gardening for Every Week in the Year
+Showing the Most Successful Treatment for all Plants Cultivated in the Greenhouse, Conservatory, Stove, Pit, Orchid, and Forcing-house",keane william gardener,Nature / Environment / Science,F,F,-0.6310724786346463
+31495,The Wailing Octopus: A Rick Brant Science-Adventure Story,goodwin harold l,Children's / Juvenile / Young Adult,F,T,0.03315712627311537
+31510,Mary Magdalen: A Chronicle,saltus edgar,Religion / Spirituality / Theology,F,T,0.3178453953551519
+31522,The Pearl of Orr's Island: A Story of the Coast of Maine,stowe harriet beecher,Historical Fiction,T,T,0.03459190030222391
+31581,The Scarlet Lake Mystery: A Rick Brant Science-Adventure Story,goodwin harold l,Mystery / Detective / Crime,F,T,0.04207964041699737
+31587,Pursuit,del rey lester,Science Fiction,T,T,0.15155209979715298
+31589,The Blue Ghost Mystery: A Rick Brant Science-Adventure Story,goodwin harold l,Mystery / Detective / Crime,F,T,0.06191716650344792
+31592,"Cato: A Tragedy, in Five Acts",addison joseph,Drama / Plays,T,T,0.13152595488034907
+31598,The Egyptian Cat Mystery: A Rick Brant Science-Adventure Story,goodwin harold l,Mystery / Detective / Crime,F,F,-0.08769945421969037
+31608,The Lords of the Ghostland: A History of the Ideal,saltus edgar,General / Misc / Unclassified,F,T,0.255860568969817
+31629,Scotland Yard: The methods and organisation of the Metropolitan Police,dilnot george,Mystery / Detective / Crime,F,F,-0.24143859029059983
+31821,Sónnica,blasco ibanez vicente,Historical Fiction,F,T,0.22580544840533265
+31914,The Story of General Pershing,tomlinson everett t,Biography / Memoir / Autobiography,F,F,-0.06923961010467537
+31930,The Song of the Wolf,mayer frank,Horror / Gothic / Supernatural,T,F,-0.05476167149755201
+32038,The Flaming Mountain: A Rick Brant Science-Adventure Story,goodwin harold l,Fiction,T,F,-0.16263755227004148
+32059,The Pirates of Shan: A Rick Brant Science-Adventure Story,goodwin harold l,Mystery / Detective / Crime,F,F,-0.13231088200081154
+32091,Down-adown-derry : $b a book of fairy poems,de la mare walter,Children's / Juvenile / Young Adult,F,T,0.018545250441655836
+32154,The Variable Man,dick philip k,Science Fiction,T,F,-0.22416370542578962
+32195,The Battle of Blenheim,belloc hilaire,Transportation / Military / War,F,F,-0.12807070619853278
+32196,Crécy,belloc hilaire,History,F,T,0.012761064919470396
+32219,"The Marvellous History of the Shadowless Man, and The Cold Heart",chamisso adelbert von,Folklore / Mythology / Fairy Tales,F,T,0.02082518870892798
+32269,The Caves of Fear: A Rick Brant Science-Adventure Story,goodwin harold l,Mystery / Detective / Crime,F,T,0.03798681172269508
+32270,The Golden Skull: A Rick Brant Science-Adventure Story,goodwin harold l,Adventure / Action,T,F,-0.044370050852788265
+32326,Tales of Troy and Greece,lang andrew,Folklore / Mythology / Fairy Tales,T,T,0.07008596758217464
+32415,The Nursery Rhymes of England,halliwell phillipps j o,Regional / Cultural Studies,F,F,-0.10814179632627988
+32438,The Book of Courage,faris john t,Philosophy / Psychology / Ethics,F,F,-0.004274744746520764
+32483,"Sketches of Church History, from A.D. 33 to the Reformation",robertson james craigie,History,T,F,-0.11298201029847428
+32540,My First Summer in the Sierra,muir john,Biography / Memoir / Autobiography,T,F,-0.16881638929726495
+32570,Zeppelin: The Story of a Great Achievement,vissering harry,Nature / Environment / Science,F,F,-0.21892165254271337
+32596,The Revolt of the Angels,france anatole,Literature / Criticism / Writing,T,T,0.16284139363597286
+32620,The Three Mulla-mulgars,de la mare walter,Folklore / Mythology / Fairy Tales,F,F,-0.20104803003088653
+32649,The Middle Years,james henry,Biography / Memoir / Autobiography,T,T,0.1808634264376961
+32669,"The Story of John Wesley, Told to Boys and Girls",kirlew marianne,Children's / Juvenile / Young Adult,F,F,-0.1883871478806795
+32677,The Invention of the Sewing Machine,cooper grace rogers,History,F,F,-0.49097716488742726
+32686,Day of the Druid,enferd knut,Fantasy,F,T,0.09789546954322326
+32827,Think Yourself to Death,marlowe stephen,Science Fiction,F,F,-0.1558291501557241
+32930,A Gallant Grenadier: A Tale of the Crimean War,brereton f s,Fiction,F,F,-0.04751753675012326
+32939,The Sacred Fount,james henry,Literature / Criticism / Writing,F,T,0.3093235357193526
+32966,"Revolution and Counter-Revolution; Or, Germany in 1848",engels friedrich,Religion / Spirituality / Theology,T,F,-0.25932960264875543
+32977,From Sea to Sea; Letters of Travel,kipling rudyard,Travel / Geography / Places,T,T,0.08032935823540872
+32982,"Student's Hand-book of Mushrooms of America, Edible and Poisonous",taylor thomas,General / Misc / Unclassified,F,F,-0.38262682891048017
+32991,How Shakspere Came to Write the Tempest,kipling rudyard,General / Misc / Unclassified,F,F,-0.12236027679298228
+33018,Legends of the Skyline Drive and the Great Valley of Virginia,willis carrie hunter,History,F,F,-0.19830480140606105
+33059,The Towns of Roman Britain,bevan j o,History,F,F,-0.3122363217343007
+33062,A Short History of French Literature,saintsbury george,History,F,F,-0.23455776312790327
+33111,"The origin of the family, private property, and the state",engels friedrich,Social Sciences / Society / Politics,T,T,0.2217724852038277
+33178,The Holy Earth,bailey l h,Nature / Environment / Science,F,T,0.018472701842729235
+33237,"The Call of the World; or, Every Man's Supreme Opportunity",doughty william e,Social Sciences / Society / Politics,F,F,-0.34083139236049886
+33278,The Black Watch: A Record in Action,cassells joe,Travel / Geography / Places,F,T,0.013820297020760692
+33279,The Riddle of the Spinning Wheel,hanshew mary e,Mystery / Detective / Crime,F,F,-0.04335487204433301
+33280,"Civil War Experiences
+under Bayard, Gregg, Kilpatrick, Custer, Raulston, and Newberry, 1862, 1863, 1864",meyer henry c,Transportation / Military / War,F,F,-0.15401115014131334
+33384,The Story of a Red Deer,fortescue j w sir,Fiction,F,F,-0.007693168238631825
+33402,Henry Wadsworth Longfellow,higginson thomas wentworth,General / Misc / Unclassified,F,F,-0.19666209890874065
+33502,My Knitting Book,lambert miss,Cooking / Food / Home,F,F,-0.04458783175035094
+33504,"Opticks : $b or, A treatise of the reflections, refractions, inflections and colours of light",newton isaac,Nature / Environment / Science,T,T,0.17854740363555277
+33549,Underground Man,tarde gabriel de,Science Fiction,F,T,0.04322068256175213
+33612,The Land of Strong Men,chisholm a m,Western,T,T,0.11520878963122293
+33642,Earth Alert!,neville kris,Science Fiction,F,F,-0.04439693683288696
+33667,Two Prisoners,page thomas nelson,Literature / Criticism / Writing,T,F,-0.009087971584999287
+33678,Reasonableness of Catholic Ceremonies and Practices,burke john j,Religion / Spirituality / Theology,F,F,-0.15081417474213116
+33725,Unexplored!,chaffee allen,Romance,T,T,0.14162967475997867
+33739,"Cuba: Its Past, Present, and Future",hall a d,History,F,F,-0.19277339633167986
+33757,"The Elements of Botany, For Beginners and For Schools",gray asa,Nature / Environment / Science,F,F,-0.2605860815011328
+33762,The Adventures of Elizabeth in Rügen,von arnim elizabeth,Literature / Criticism / Writing,T,T,0.09272901786717377
+33790,Delayed Action,de vet charles v,Science Fiction,F,F,-0.09945932282148455
+33846,The Tent Dwellers,paine albert bigelow,Children's / Juvenile / Young Adult,T,T,0.1834456065876669
+33847,"The History of Cuba, vol. 1",johnson willis fletcher,History,F,F,-0.1401672200887534
+33877,The Voice of the Pack,marshall edison,Fiction,F,F,-0.016414440650336017
+33907,One-Act Plays by Modern Authors,cohen helen louise,Drama / Plays,F,T,0.20299285900488515
+33913,The Wonderful Visit,wells h g,Historical Fiction,T,F,-0.20679547230045806
+33917,The Science of Being Well,wattles w d,Nature / Environment / Science,T,F,-0.0028377465347159004
+33944,How to Observe: Morals and Manners,martineau harriet,Social Sciences / Society / Politics,T,F,-0.05292845388136851
+33952,What you can do with your will power,conwell russell h,General / Misc / Unclassified,T,T,0.02931676859475167
+34098,"Science of Trapping
+Describes the Fur Bearing Animals, Their Nature, Habits and Distribution, with Practical Methods for Their Capture",kreps elmer harry,General / Misc / Unclassified,T,F,-0.36415085978938777
+34198,The will to doubt : $b An essay in philosophy for the general thinker,lloyd alfred h,Philosophy / Psychology / Ethics,F,F,-0.08854297614439717
+34218,Hildegarde's Home,richards laura elizabeth howe,Fiction,T,F,-0.13760207748255843
+34221,Electricity and Magnetism,gray elisha,Nature / Environment / Science,F,F,-0.1513594970463838
+34238,Rural Rides,cobbett william,Travel / Geography / Places,T,T,0.0056910416777045374
+34259,"Hunting Dogs
+Describes in a Practical Manner the Training, Handling, Treatment, Breeds, Etc., Best Adapted for Night Hunting as Well as Gun Dogs for Daylight Sport",hartley oliver,Sports / Recreation / Games,F,T,0.04858474823347805
+34362,Joseph Smith as Scientist: A Contribution to Mormon Philosophy,widtsoe john andreas,Religion / Spirituality / Theology,T,F,-0.10027267817424103
+34377,The Preaching Tours and Missionary Labours of George Müller (of Bristol),muller susannah grace sanger,General / Misc / Unclassified,F,F,-0.1662972761205292
+34397,A Short History of Germany,parmele mary platt,History,F,F,-0.067961428502484
+34399,The Westerners,white stewart edward,Western,T,F,-0.025576203256539136
+34444,"The Story of the Great War, Volume 8
+Victory with the Allies; Armistice; Peace Congress; Canada's War Organizations and vast War Industries; Canadian Battles Overseas",reynolds francis j,Travel / Geography / Places,F,F,-0.22164117603684064
+34473,Robert E. Lee: A Story and a Play,hill ruth,Children's / Juvenile / Young Adult,F,F,-0.03309662532329553
+34529,"The Infidel; or, the Fall of Mexico. Vol. I.",bird robert montgomery,Historical Fiction,F,F,-0.09588164045535269
+34538,The Hole in the Wall,morrison arthur,Adventure / Action,F,T,0.017707824384802104
+34610,How to Appreciate Music,kobbe gustav,Arts / Music / Architecture / Photography,F,F,-0.26003882761742886
+34632,Selected Sermons of Jonathan Edwards,edwards jonathan,Religion / Spirituality / Theology,T,F,-0.06769979139541658
+34858,The Ordeal of Richard Feverel: A History of a Father and Son,meredith george,Literature / Criticism / Writing,F,T,0.10064019600560549
+34994,"Morning and Evening Prayers for All Days of the Week
+Together With Confessional, Communion, and Other Prayers and Hymns for Mornings and Evenings, and Other Occasions",habermann johann,Religion / Spirituality / Theology,T,T,0.10335482928472295
+35072,In the Mountains,von arnim elizabeth,Historical Fiction,T,T,0.2508717072323251
+35099,The Color Line: A Brief in Behalf of the Unborn,smith william benjamin,Regional / Cultural Studies,F,F,-0.26322732937346754
+35153,Far off things,machen arthur,Biography / Memoir / Autobiography,T,T,0.0059492038987859885
+35351,Fishing and Shooting Sketches,cleveland grover,Sports / Recreation / Games,F,F,-0.1284024441998295
+35367,Mad: A Story of Dust and Ashes,fenn george manville,Fiction,F,T,0.05759619233929077
+35388,The Master of the Inn,herrick robert,Fiction,T,T,0.14396739977225045
+35409,Beauty: Illustrated Chiefly by an Analysis and Classification of Beauty in Woman,walker alexander,Social Sciences / Society / Politics,F,T,0.28505238295868496
+35426,Polaris of the Snows,stilson charles b,Science Fiction,F,T,0.13781091844286783
+35459,"The Strange Story of Harper's Ferry, with Legends of the Surrounding Country",barry joseph,History,F,F,-0.23165920724561198
+35461,A Short History of the World,wells h g,History,T,F,-0.030623371863523638
+35488,The Road to Paris: A Story of Adventure,stephens robert neilson,Children's / Juvenile / Young Adult,T,F,-0.010454797259828204
+35534,How to be Happy Though Married: Being a Handbook to Marriage,hardy e j,Religion / Spirituality / Theology,F,F,-0.08842439424955176
+35570,The casting away of Mrs. Lecks and Mrs. Aleshine,stockton frank r,Adventure / Action,T,T,0.010087738811806564
+35573,Vermont: A Study of Independence,robinson rowland evans,History,F,F,-0.14484297924262468
+35580,On the Laws of Japanese Painting: An Introduction to the Study of the Art of Japan,bowie henry p,Arts / Music / Architecture / Photography,F,F,-0.29793438989645443
+35611,The Great Return,machen arthur,Horror / Gothic / Supernatural,F,T,0.2153519343419415
+35617,The Terror: A Mystery,machen arthur,Mystery / Detective / Crime,F,T,0.14072590024514012
+35637,The Secret Glory,machen arthur,Horror / Gothic / Supernatural,F,F,-0.0058765944896465045
+35678,France,home gordon,Travel / Geography / Places,F,F,-0.10973077859670678
+35694,Voices; Birth-Marks; The Man and the Elephant,holt mathew joseph,Children's / Juvenile / Young Adult,T,F,-0.03992164477405129
+35828,By Wit of Woman,marchmont arthur w,Romance,F,T,0.03487074320118012
+35920,The Sea Lady,wells h g,Fantasy,F,F,-0.023796122491789473
+35949,The Girl in Her Teens,slattery margaret,General / Misc / Unclassified,F,T,0.016853294046978065
+36048,"Martine's Hand-book of Etiquette, and Guide to True Politeness",martine arthur,Philosophy / Psychology / Ethics,F,T,0.039232185131313276
+36074,Life of Robert Burns,carlyle thomas,General / Misc / Unclassified,F,F,-0.08543928770378324
+36111,"Prophets of Dissent : Essays on Maeterlinck, Strindberg, Nietzsche and Tolstoy",heller otto,General / Misc / Unclassified,F,F,-0.15200819936321486
+36119,The Cinder Pond,rankin carroll watson,Children's / Juvenile / Young Adult,F,F,-0.1472870062702069
+36179,"The Rover Boys on a Tour; or, Last Days at Brill College",stratemeyer edward,Fiction,F,F,-0.12164655686696238
+36237,The Mystery of the Locks,howe e w,Mystery / Detective / Crime,F,T,0.11797687668267202
+36295,The Pastor's Wife,von arnim elizabeth,Fiction,T,T,0.06167760809853147
+36307,The Ghetto: A Drama in Four Acts,heijermans herman,Drama / Plays,F,T,0.41394973350023806
+36336,Gabriel Conroy,harte bret,Western,F,T,0.11939062141046601
+36346,The Mandarin's Fan,hume fergus,Mystery / Detective / Crime,F,F,-0.05214281678927912
+36485,"The Camp Fire Girls on the Open Road; Or, Glorify Work",frey hildegard g,Fiction,F,T,0.17874590528002793
+36499,Rounding up the Raider: A Naval Story of the Great War,westerman percy f,Transportation / Military / War,F,F,-0.013361560430375433
+36535,Antonio Stradivari,petherick horace,Arts / Music / Architecture / Photography,F,F,-0.04569812545071661
+36570,"The Heiress; a comedy, in five acts",burgoyne john,Historical Fiction,T,F,-0.07333925828435359
+36595,Stranger Than Fiction: Being Tales from the Byways of Ghosts and Folk-lore,lewes mary l,Horror / Gothic / Supernatural,F,F,-0.07745705232135577
+36641,Women Novelists of Queen Victoria's Reign: A Book of Appreciations,oliphant mrs,Historical Fiction,F,F,-0.14864068182081602
+36794,"Myth, Ritual And Religion, Vol. 2 (of 2)",lang andrew,Folklore / Mythology / Fairy Tales,F,F,-0.19731823347994062
+36833,"The Camp Fire Girls at Onoway House; Or, The Magic Garden",frey hildegard g,Adventure / Action,F,T,0.022190381583783447
+36898,Increasing Personal Efficiency,conwell russell h,Philosophy / Psychology / Ethics,F,T,0.006448029347550387
+36958,A Child of the Jago,morrison arthur,Historical Fiction,T,T,0.06460710159753631
+37031,"English and Scottish Ballads, Volume I",child francis james,Poetry,F,F,-0.16855904312380435
+37036,The Key to Success,conwell russell h,Social Sciences / Society / Politics,F,T,0.16074119116095784
+37043,Jill's Red Bag,le feuvre amy,Children's / Juvenile / Young Adult,T,F,-0.10058620025965197
+37115,"The Moral and Intellectual Diversity of Races
+With Particular Reference to Their Respective Influence in the Civil and Political History of Mankind",gobineau arthur comte de,Social Sciences / Society / Politics,F,F,-0.20249933853923688
+37189,The Return of the Soldier,west rebecca,Historical Fiction,T,T,0.2725415787002638
+37206,Sea and Sardinia,lawrence d h,Travel / Geography / Places,T,T,0.01742854322458496
+37222,Insanity: Its Causes and Prevention,stearns henry putnam,Fantasy,T,F,-0.07354047701344996
+37261,The Bigamist,young f e mills,Biography / Memoir / Autobiography,T,T,0.10276654421924315
+37300,Henry James,west rebecca,Historical Fiction,F,F,-0.04748136244913947
+37342,Medieval English Literature,ker w p,History,F,F,-0.15640121097227028
+37358,Determinism or Free-Will?,cohen chapman,Philosophy / Psychology / Ethics,F,T,0.07564099966369194
+37507,"The Spaniards in Florida
+Comprising the Notable Settlement of the Huguenots in 1564, and the History and Antiquities of St. Augustine, Founded A.D. 1565",fairbanks george r,History,F,F,-0.0108410042208148
+37544,Cupid in Africa,wren percival christopher,Historical Fiction,F,T,0.08110321544336944
+37561,"""That's me all over, Mable""",streeter edward,Humor / Satire,F,T,0.2424559841389016
+37841,"Human, All-Too-Human: A Book for Free Spirits, Part 2",nietzsche friedrich wilhelm,Philosophy / Psychology / Ethics,T,T,0.028028104175917994
+37871,Dandelion Cottage,rankin carroll watson,Children's / Juvenile / Young Adult,T,F,-0.1526577870979905
+37888,Charlotte Brontë: A Monograph,reid t wemyss,Historical Fiction,T,F,-0.09622536765669015
+37890,The Brothers' War,reed john c,Fantasy,T,T,0.008720659327265986
+37917,Across the Stream,benson e f,Children's / Juvenile / Young Adult,F,T,0.2716140606769637
+38039,"History of ""Billy the Kid""",siringo charles a,Western,T,F,-0.35590704470174306
+38048,"Mary Queen of Scots, 1542-1587",rait robert s,General / Misc / Unclassified,F,F,-0.06562251616794783
+38131,"On Secret Service
+Detective-Mystery Stories Based on Real Cases Solved by Government Agents",taft william nelson,Mystery / Detective / Crime,F,T,0.042784824941470026
+38208,The Animal Story Book,lang andrew,Humor / Satire,F,T,0.024428089413180906
+38255,"Autumn Glory; Or, The Toilers of the Field",bazin rene,Sports / Recreation / Games,T,T,0.07062201984167821
+38279,How John Norton the Trapper Kept His Christmas,murray w h h,Fiction,T,F,-0.00904622751445236
+38411,Froth: A Novel,palacio valdes armando,Humor / Satire,F,F,-0.014356233238209325
+38512,Lola Montez : $b An adventuress of the 'forties,d auvergne edmund b,History,T,F,-0.18074855269782042
+38561,The White Peacock,lawrence d h,Romance,F,T,0.0684928745638613
+38593,"The History of the Knights Templars, the Temple Church, and the Temple",addison c g,History,T,F,-0.27381763901536665
+38781,A Russian Gentleman,aksakov s t,Social Sciences / Society / Politics,T,T,0.07505104774611347
+38934,"The Camp Fire Girls' Larks and Pranks; Or, The House of the Open Door",frey hildegard g,Fiction,F,T,0.07264476311083842
+38983,"The Camp Fire Girls Solve a Mystery; Or, The Christmas Adventure at Carver House",frey hildegard g,Mystery / Detective / Crime,T,T,0.011040888384049983
+39050,"Ralph of the Roundhouse; Or, Bound to Become a Railroad Man",chapman allen,Fiction,T,F,-0.03615851901595039
+39124,Voltaire: A Sketch of His Life and Works,wheeler j m,Biography / Memoir / Autobiography,F,T,0.028555648973157377
+39176,"Delusion; or, The Witch of New England",lee eliza buckminster,Horror / Gothic / Supernatural,F,F,-0.0017407255070392858
+39253,The Conspiracy of Pontiac and the Indian War after the Conquest of Canada,parkman francis,General / Misc / Unclassified,F,F,-0.15206670715039253
+39323,A Pilgrim Maid: A Story of Plymouth Colony in 1620,taggart marion ames,Fiction,F,T,0.12719180116804718
+39378,Mortal Coils,huxley aldous,Historical Fiction,F,T,0.0694718322163088
+39416,Gainsborough,rothschild max,History,F,F,-0.36733282021239944
+39485,Ghosts and Family Legends: A Volume for Christmas,crowe catherine,Folklore / Mythology / Fairy Tales,F,T,0.038754552656395935
+39498,Mariquita: A Novel,ayscough john,Fiction,T,T,0.03342145622457633
+39537,Medieval English Nunneries c. 1275 to 1535,power eileen,History,T,F,-0.09874441834833775
+39542,The Alps,conway william martin sir,Travel / Geography / Places,F,F,-0.07901056126906049
+39585,The journal of a disappointed man,barbellion w n p,Biography / Memoir / Autobiography,T,T,0.0010037755966211693
+39725,"William Morris: Poet, Craftsman, Socialist",cary elisabeth luther,Biography / Memoir / Autobiography,T,F,-0.05017866757150896
+39853,The Lance of Kanana: A Story of Arabia,french harry w,Fiction,T,F,-0.2089961555850375
+39907,Wilderness of Spring,pangborn edgar,Historical Fiction,F,T,0.019438303333369794
+39943,Delacroix,konody paul g,Arts / Music / Architecture / Photography,F,F,-0.15363419208379595
+39954,With Americans of Past and Present Days,jusserand j j,History,F,F,-0.06056290280874019
+39994,Mountain: A Novel,wood clement,Travel / Geography / Places,F,F,-0.07074893094701397
+40032,Mexico,hale susan,History,T,F,-0.09081455120549395
+40038,The Lone Ranger Rides,striker fran,Western,T,T,0.06193225578963893
+40079,The Philosophy of Disenchantment,saltus edgar,Philosophy / Psychology / Ethics,F,T,0.01936719279754743
+40082,"The Thirty Years' War, 1618-1648",gardiner samuel rawson,History,T,F,-0.14528052273207193
+40083,Mollie's Prince: A Novel,carey rosa nouchette,Historical Fiction,F,F,-0.12606205530059397
+40154,Sing a Song of Sixpence,holdsworth mary,Children's / Juvenile / Young Adult,F,F,-0.11216855395941978
+40176,Pippin; A Wandering Flame,richards laura elizabeth howe,Drama / Plays,F,T,0.10696255773884121
+40187,Modern Geography,newbigin marion i,Travel / Geography / Places,F,F,-0.08155019940219582
+40200,Exultations,pound ezra,Historical Fiction,F,T,0.10845458344994295
+40207,The Christian Doctrine of Hell,wheeler j m,Religion / Spirituality / Theology,F,F,-0.2040807426794381
+40241,Hieroglyphics,machen arthur,History,F,T,0.1272868284253073
+40403,Girls of Highland Hall: Further Adventures of the Dandelion Cottagers,rankin carroll watson,Fiction,T,F,-0.020427584948797234
+40425,Chinese Mother Goose Rhymes,headland isaac taylor,Poetry,F,F,-0.27492688055225745
+40467,Indian and Scout: A Tale of the Gold Rush to California,brereton f s,Western,F,T,0.017938651541526185
+40471,Alamo Ranch: A Story of New Mexico,brooks sarah warner,Fiction,F,F,-0.10184049464756524
+40517,A Bottle in the Smoke: A Tale of Anglo-Indian Life,rae janet milne,Historical Fiction,F,F,-0.022448111532462872
+40550,Plain English,wharton marian,Social Sciences / Society / Politics,F,T,0.06460015381904329
+40567,The Mercenary: A Tale of The Thirty Years' War,eccott w j,Science Fiction,T,T,0.017441767227292772
+40569,Tales of Mean Streets,morrison arthur,Historical Fiction,F,T,0.026251221500254912
+40686,Demonology and Devil-lore,conway moncure daniel,Horror / Gothic / Supernatural,T,F,-0.03188621134729967
+40719,Dodo Wonders--,benson e f,Historical Fiction,F,T,0.13685666384101874
+40759,The Old Road,belloc hilaire,History,F,F,-0.11013651085927267
+40760,"Fifty Years in Chains; or, the Life of an American Slave",ball charles,Biography / Memoir / Autobiography,T,T,0.1738330519727329
+40878,Turner,monkhouse w cosmo,Arts / Music / Architecture / Photography,F,F,-0.14736119955671392
+40907,A Dash for a Throne,marchmont arthur w,Adventure / Action,F,F,-0.07780355060784601
+40973,"Under the Stars and Bars : $b or, Memories of four years service with the Oglethorpes, of Augusta, Georgia",clark walter a,Biography / Memoir / Autobiography,T,T,0.02214192206033834
+41011,Pony Tracks,remington frederic,Travel / Geography / Places,F,F,-0.09237778912149566
+41085,The New Life (La Vita Nuova),dante alighieri,Literature / Criticism / Writing,T,T,0.05665793641073931
+41176,The Great Airship: A Tale of Adventure.,brereton f s,Fiction,F,T,0.026863660417252744
+41177,John Ermine of the Yellowstone,remington frederic,Western,F,T,0.0536662655882736
+41232,Hungry Hearts,yezierska anzia,Fiction,T,F,-0.13541218688259637
+41242,The Americans,schoonmaker edwin davies,Arts / Music / Architecture / Photography,T,F,-0.0034279194502679616
+41271,"History of the Johnstown Flood
+Including all the Fearful Record; the Breaking of the South Fork Dam; the Sweeping Out of the Conemaugh Valley; the Over-Throw of Johnstown; the Massing of the Wreck at the Railroad Bridge; Escapes, Rescues, Searches for Survivors and the Dead; Relief Organizations, Stupendous Charities, etc., etc., With Full Accounts also of the Destruction on the Susquehanna and Juniata Rivers, and the Bald Eagle Creek.",johnson willis fletcher,History,F,F,-0.04455120392960567
+41286,Miss Marjoribanks,oliphant mrs,Historical Fiction,T,T,0.03906469319151894
+41355,Miss Ravenel's conversion from secession to loyalty,de forest john william,Historical Fiction,F,T,0.029279079664440447
+41378,Coleridge,bensusan s l,Biography / Memoir / Autobiography,T,F,-0.2135793053400013
+41394,Michigan Trees: A Handbook of the Native and Most Important Introduced Species,otis charles herbert,Nature / Environment / Science,T,F,-0.9336200652009744
+41405,The Accumulation of Capital,luxemburg rosa,Social Sciences / Society / Politics,T,F,-0.08344041634871079
+41475,Old Times in Dixie Land: A Southern Matron's Memories,merrick caroline e,Historical Fiction,F,T,0.053038917165427725
+41535,Pistol and Revolver Shooting,himmelwright a l a,General / Misc / Unclassified,F,F,-0.4299782355572126
+41541,Rubens,bensusan s l,Arts / Music / Architecture / Photography,F,T,0.014628236440527366
+41636,Ravenshoe,kingsley henry,Historical Fiction,F,F,-0.03887529871338659
+41648,Millais,baldry a l,Arts / Music / Architecture / Photography,F,F,-0.12282022872622525
+41652,The Wages of Virtue,wren percival christopher,Adventure / Action,F,F,-0.01856920778387368
+42415,"Storm Warriors; or, Life-Boat Work on the Goodwin Sands",gilmore john,Adventure / Action,T,F,-0.09725238050970468
+42431,Lawrence,bensusan s l,Biography / Memoir / Autobiography,F,F,-0.2330761946970387
+42455,The Mystery of the Sea,stoker bram,Adventure / Action,T,T,0.2592162563759061
+42528,Tintoretto,bensusan s l,Arts / Music / Architecture / Photography,F,F,-0.2504865381274365
+42531,The Honey-Pot,barcynska countess,Romance,F,T,0.11154440071810665
+42702,Passing By,baring maurice,Historical Fiction,F,T,0.10192290416513482
+42703,Overlooked,baring maurice,Fiction,T,T,0.15768820706001074
+42967,Moscow: A Story of the French Invasion of 1812,whishaw frederick,Fiction,F,F,-0.005250114523411234
+42988,Nursing as Caring: A Model for Transforming Practice,boykin anne,Philosophy / Psychology / Ethics,F,T,0.017945706043818968
+42989,"The Plattner Story, and Others",wells h g,Science Fiction,T,T,0.0877625407337649
+43041,Double or Nothing,sharkey jack,Science Fiction,T,T,0.036120037156641666
+43074,Mary Queen of Scots in History,campbell c a,General / Misc / Unclassified,T,F,-0.0799694862502454
+43135,The Riddle of the Purple Emperor,hanshew mary e,Mystery / Detective / Crime,F,F,-0.06320780196454552
+43325,Her Benny: A Story of Street Life,hocking silas k,Adventure / Action,T,F,-0.004959761888521265
+43347,Rossetti,pissarro lucien,Arts / Music / Architecture / Photography,F,F,-0.35561396632337877
+43396,The Desert World,mangin arthur,History,F,F,-0.20086121658300726
+43404,The Days of My Life: An Autobiography,oliphant mrs,General / Misc / Unclassified,F,T,0.07455183318866718
+43415,Insomnia; and Other Disorders of Sleep,lyman henry m,Poetry,T,F,-0.0038171072227101577
+43452,The Master of Game: The Oldest English Book on Hunting,edward of norwich,Sports / Recreation / Games,F,T,0.016601254823995645
+43514,Chinese Diamonds for the King of Kings,goforth rosalind,General / Misc / Unclassified,T,F,-0.23800724028695935
+43582,The Mystery at Dark Cedars,lavell edith,Mystery / Detective / Crime,F,F,-0.1382379445528798
+43583,The Mystery of the Fires,lavell edith,Mystery / Detective / Crime,F,F,-0.23837326503757902
+43584,The Mystery of the Secret Band,lavell edith,Mystery / Detective / Crime,F,F,-0.1692670821107134
+43588,Palestine,conder c r,Travel / Geography / Places,T,F,-0.1059855331480959
+43678,"Anne of Geierstein; Or, The Maiden of the Mist. Volume 1 (of 2)",scott walter,Historical Fiction,T,F,-0.08274885124643507
+43763,Snap-Dragons; Old Father Christmas,ewing juliana horatia,Fantasy,F,T,0.020512929202967198
+44094,Civilisation: Its Cause and Cure; and Other Essays,carpenter edward,Nature / Environment / Science,F,F,-0.0961728124097951
+44215,The Book of Camp-Lore and Woodcraft,beard daniel carter,Sports / Recreation / Games,T,F,-0.04862679025755694
+44228,Boat-Building and Boating,beard daniel carter,Sports / Recreation / Games,F,F,-0.182496059817937
+44274,My Adventures with Your Money,rice george graham,Social Sciences / Society / Politics,T,F,-0.13728947666903774
+44291,The Potter and the Clay,winnington ingram arthur f,Religion / Spirituality / Theology,T,T,0.05069617140215182
+44376,The Knights Templars,addison c g,History,F,F,-0.08795158042834415
+44413,The sea rovers,wilson rufus rockwell,History,F,F,-0.11392188836157398
+44486,Dodo: A Detail of the Day. Volumes 1 and 2,benson e f,Nature / Environment / Science,T,T,0.11166434170873228
+44505,Across America by Motor-cycle,shepherd c k,Travel / Geography / Places,T,T,0.02946364690008066
+44536,Georgian Folk Tales,wardrop marjory scott,Social Sciences / Society / Politics,F,T,0.19114003524808776
+44587,John Inglesant: A Romance (Volume 1 of 2),shorthouse j h,Historical Fiction,F,F,-0.04142495296910165
+44630,From a Swedish homestead,lagerlof selma,Literature / Criticism / Writing,F,T,0.1884984470862251
+44729,The Passenger Pigeon,mershon wm b,Nature / Environment / Science,T,F,-0.15296440881950288
+44738,Devonshire,knight francis a,Romance,T,F,-0.35106465472991366
+44791,Lady Byron Vindicated: A History of the Byron Controversy,stowe harriet beecher,Biography / Memoir / Autobiography,F,T,0.10601070166224161
+44818,Christ Legends,lagerlof selma,Religion / Spirituality / Theology,T,T,0.0766322708154036
+44862,"Linda Carlton, Air Pilot",lavell edith,Mystery / Detective / Crime,F,F,-0.07753752866649895
+44867,The Discovery of the Future,wells h g,History,T,T,0.003627830353218035
+44963,For Faith and Freedom,besant walter,Historical Fiction,F,F,-0.0009508177190169619
+45081,The Apostles,renan ernest,Religion / Spirituality / Theology,F,F,-0.011251780503347875
+45398,"The Girls of Friendly Terrace; or, Peggy Raymond's Success",smith harriet l,Fiction,F,F,-0.06437167736880088
+45540,The Christ Myth,drews arthur,Religion / Spirituality / Theology,F,F,-0.2045661193289976
+45601,The four Corners,blanchard amy ella,Fiction,T,F,-0.022276983779541897
+45683,The Wonder-Child: An Australian Story,turner ethel,Regional / Cultural Studies,F,T,0.04942373296170568
+45719,Arundel,benson e f,Historical Fiction,T,T,0.24718012929840233
+45752,London,besant walter,Social Sciences / Society / Politics,T,F,-0.043848454005577096
+45797,Jose: Our Little Portuguese Cousin,sawyer edith a,Children's / Juvenile / Young Adult,F,F,-0.015368076546980166
+45871,A Fleet in Being: Notes of Two Trips With The Channel Squadron,kipling rudyard,Transportation / Military / War,F,F,-0.015461723679143101
+46034,Gibraltar,field henry m,Travel / Geography / Places,F,T,0.011882493369270166
+46059,"The Adopting of Rosa Marie
+(A Sequel to Dandelion Cottage)",rankin carroll watson,Fiction,F,F,-0.24052405738257282
+46091,"The Octoroon; or, Life in Louisiana. A Play in Five acts",boucicault dion,Drama / Plays,F,T,0.07540153008272109
+46119,The Valkyries,benson e f,General / Misc / Unclassified,T,T,0.2199979811367052
+46158,Tea and Tea Drinking,reade arthur,Cooking / Food / Home,F,F,-0.21168726052933473
+46238,Mazes and Labyrinths: A General Account of Their History and Development,matthews w h,General / Misc / Unclassified,F,F,-0.1768751537757389
+46346,The History of Miss Betsy Thoughtless,haywood eliza fowler,Literature / Criticism / Writing,T,F,-0.014098783325926999
+46386,"The Castaways of Pete's Patch
+(A Sequel to The Adopting of Rosa Marie)",rankin carroll watson,Fiction,F,F,-0.19027883662387488
+46397,Legends: Autobiographical Sketches,strindberg august,Science Fiction,T,T,0.348496267366115
+46435,Practical Instruction for Detectives: A Complete Course in Secret Service Study,manning emmerson wain,Mystery / Detective / Crime,F,F,-0.16138612916403006
+46617,The Plan of Salvation,morgan john,Religion / Spirituality / Theology,T,F,-0.09754582079346742
+46761,The Wheat Princess,webster jean,Romance,F,F,-0.047087320907122726
+46983,The Memoirs of a White Elephant,gautier judith,Fiction,F,T,0.14823321870179038
+47002,The Usurper: An Episode in Japanese History,gautier judith,Science Fiction,F,F,-0.008950784859062548
+47026,"Fletcherism: What It Is; Or, How I Became Young at Sixty",fletcher horace,Nature / Environment / Science,F,T,0.050313707527612175
+47056,Cyprus: Historical and Descriptive,loher franz von,History,F,F,-0.05231885658731726
+47151,Diaries of Court Ladies of Old Japan,izumi shikibu,Biography / Memoir / Autobiography,T,F,-0.08903568318219364
+47513,The Flea,russell harold,Children's / Juvenile / Young Adult,F,F,-0.32771608803274166
+47575,The Story of a Country Town,howe e w,Western,F,T,0.21695188485032632
+47817,The Brand: A Tale of the Flathead Reservation,broderick therese,Fantasy,F,T,0.11060179842269906
+47860,The Mercy of Allah,belloc hilaire,Humor / Satire,T,T,0.4350067741849816
+47880,The Philosophy of Immanuel Kant,lindsay a d,Philosophy / Psychology / Ethics,F,T,0.1300273679763573
+47898,Grasses : $b A handbook for use in the field and laboratory,ward h marshall,Nature / Environment / Science,F,F,-0.39965335695630744
+47958,The Minister's Wooing,stowe harriet beecher,Historical Fiction,T,T,0.07889277072768072
+48078,"History of Embalming
+and of Preparations in Anatomy, Pathology, and Natural History; Including an Account of a New Process for Embalming",gannal j n,History,F,T,0.02147804438806794
+48084,The White Cat,burgess gelett,Children's / Juvenile / Young Adult,T,T,0.0803451140295527
+48197,"Hester: A Story of Contemporary Life, Volume 1 (of 3)",oliphant mrs,Historical Fiction,T,T,0.36304541875521523
+48228,Averil,carey rosa nouchette,Romance,F,F,-0.04908300400418535
+48304,The Family at Misrule,turner ethel,Children's / Juvenile / Young Adult,T,T,0.0702116035858542
+48417,Pennsylvania Dutch: A Dialect of South German With an Infusion of English,haldeman samuel stehman,General / Misc / Unclassified,T,F,-0.01877946460655462
+48426,The Heroic Age,chadwick h munro,Social Sciences / Society / Politics,T,F,-0.14457056812497976
+48470,The Story of Joan of Arc,lang andrew,Religion / Spirituality / Theology,F,F,-0.07225315495191689
+48475,On the Stage--and Off: The Brief Career of a Would-Be Actor,jerome jerome k,Biography / Memoir / Autobiography,F,T,0.03547040374376274
+48690,The Revolt of Man,besant walter,Fiction,F,F,-0.14069590195940884
+48749,Liliom : $b a legend in seven scenes and a prologue,molnar ferenc,Drama / Plays,T,T,0.2173370118889543
+48868,"Georgia: Its History, Condition and Resources",drake samuel adams,Travel / Geography / Places,F,F,-0.2918577402372711
+49035,The Changeling,besant walter,Fantasy,T,F,-0.10280832104204149
+49091,The Man of Galilee,haygood atticus g,General / Misc / Unclassified,T,T,0.06011231758407774
+49104,The History of the Crusades (vol. 1 of 3),michaud j fr,History,T,T,0.07922236402979846
+49165,Brightside Crossing,nourse alan edward,Adventure / Action,F,F,-0.13134332239866084
+49198,Past Redemption: A Drama in Four Acts,baker george m,Horror / Gothic / Supernatural,T,T,0.18630601786798617
+49256,Gaza: A City of Many Battles (from the Family of Noah to the Present Day),dowling theodore edward,General / Misc / Unclassified,F,F,-0.3360104388102484
+49315,Ourika,duras claire de durfort duchesse de,Fiction,T,F,-0.0028945667116426366
+49344,The Queen's Favourite: A Story of the Restoration,pollard eliza f,Historical Fiction,T,F,-0.010947843228136406
+49389,"The Forbidden Room; Or, ""Mine Answer was My Deed""",allen phoebe,Children's / Juvenile / Young Adult,F,T,0.015325255279393475
+49407,"Nevada; or, The Lost Mine, A Drama in Three Acts",baker george m,Historical Fiction,T,F,-0.012120214522448257
+49467,Radiation,phillips percy,Nature / Environment / Science,T,F,-0.14610771688674656
+49480,Poison: A Farce,baker george m,Historical Fiction,F,F,-0.1401884759708107
+49493,Leda,huxley aldous,Historical Fiction,F,F,-0.05338589583331736
+49531,A Man Obsessed,nourse alan edward,Science Fiction,F,F,-0.11906671614109886
+49648,Red Rock: A Chronicle of Reconstruction,page thomas nelson,Arts / Music / Architecture / Photography,F,T,0.0015229041618315103
+49724,"Snow-White; or, The House in the Wood",richards laura elizabeth howe,Fiction,T,T,0.0651014668214858
+49748,Five Minute Stories,richards laura elizabeth howe,Children's / Juvenile / Young Adult,F,F,-0.03000463649149185
+49872,The Alhambra,irving washington,Travel / Geography / Places,T,F,-0.09958364054474715
+50054,"The Female Quixote; or, The Adventures of Arabella, v. 1-2",lennox charlotte,Historical Fiction,F,F,-0.04102111910307042
+50078,The Forlorn Hope: A Tale of Old Chelsea,hall s c mrs,Science Fiction,T,F,-0.1523630635663716
+50103,The Dwindling Years,del rey lester,Science Fiction,F,T,0.08520332726504111
+50152,Liverpool,scott dixon,Travel / Geography / Places,F,F,-0.10782867964440009
+50307,Fifteen sonnets of Petrarch,petrarca francesco,Poetry,F,T,0.12917632135765603
+50346,Women of India,rothfield otto,Social Sciences / Society / Politics,F,F,-0.09954713950582172
+50406,Operation Interstellar,smith george o,Science Fiction,F,F,-0.05706269858155284
+50539,The Man of Genius,lombroso cesare,Philosophy / Psychology / Ethics,F,T,0.10416265225826103
+50556,The Jews,belloc hilaire,Regional / Cultural Studies,T,F,-0.025349906562886493
+50592,Selected Letters of Saint Jane Frances de Chantal,chantal jeanne francoise de saint,Biography / Memoir / Autobiography,F,F,-0.011804994755674822
+50598,The Dark Frigate,hawes charles boardman,Adventure / Action,T,T,0.06028842161086896
+50670,Clio,france anatole,Poetry,F,T,0.12525394273746165
+50702,Venus Boy,sutton lee,Science Fiction,F,F,-0.15661346577397983
+50881,'Possum,bruce mary grant,Horror / Gothic / Supernatural,F,F,-0.016055795912080742
+51145,"Asmodeus; or, The Devil on Two Sticks",le sage alain rene,Horror / Gothic / Supernatural,T,T,0.08984936203579094
+51362,Lex,haggert w t,Romance,T,T,0.07335219043691495
+51391,Famous Impostors,stoker bram,Literature / Criticism / Writing,F,F,-0.05753862047057745
+51418,"""1812"" : $b Napoleon I in Russia",vereshchagin vasilii vasilevich,History,T,F,-0.04579515978342686
+51433,Hunt the Hunter,neville kris,Science Fiction,T,F,-0.1674651189276598
+51544,The State: Its History and Development Viewed Sociologically,oppenheimer franz,General / Misc / Unclassified,T,F,-0.15906380448012528
+51701,Grandmother: The Story of a Life That Never Was Lived,richards laura elizabeth howe,Fiction,F,F,-0.03109668017750071
+51735,Big Baby,sharkey jack,Humor / Satire,T,F,-0.16616737602386059
+51746,My Reminiscences of East Africa,lettow vorbeck paul emil von,Biography / Memoir / Autobiography,T,F,-0.18421266601086478
+51877,The Fraud of Feminism,bax ernest belfort,Social Sciences / Society / Politics,F,T,0.0038992895776156274
+51880,"Buddhist birth stories; or, Jataka tales, Volume 1",fausbll v,Regional / Cultural Studies,F,F,-0.18930470052845005
+51889,Robert Emmet: A Survey of His Rebellion and of His Romance,guiney louise imogen,Biography / Memoir / Autobiography,F,F,-0.09864900940211094
+51897,"The Poetry of Science; or, Studies of the Physical Phenomena of Nature",hunt robert,Nature / Environment / Science,T,F,-0.09171067196884022
+52052,"The puzzle king : $b Amusing arithmetic, book-keeping blunders, commercial comicalities, curious ""catches"", peculiar problems, perplexing paradoxes, quaint questions, queer quibbles, school stories, interesting items, tricks with figures, cards, draughts, dice, dominoes, etc., etc., etc.",scott john,Sports / Recreation / Games,T,F,-0.03972968994947646
+52057,"Abandonment; or, Absolute Surrender to Divine Providence",caussade jean pierre de,Religion / Spirituality / Theology,F,T,0.1210704066318689
+52127,The History of Korea (vol. 1 of 2),hulbert homer b,History,T,F,-0.1453013991617022
+52169,The inner house,besant walter,Science Fiction,F,T,0.002890538578737804
+52495,Amurath to Amurath,bell gertrude lowthian,Travel / Geography / Places,T,T,0.14072742047435044
+52523,Indian Palmistry,dale j b mrs,General / Misc / Unclassified,F,F,-0.023189903030508205
+52548,The Seafarers,bloundelle burton john,Historical Fiction,T,T,0.14592120724220167
+52579,Honor Bright: A Story for Girls,richards laura elizabeth howe,Children's / Juvenile / Young Adult,F,F,-0.12323600740995126
+52704,As It Was Written: A Jewish Musician's Story,harland henry,Social Sciences / Society / Politics,F,T,0.17021575803721295
+52733,Denounced: A Romance,bloundelle burton john,Science Fiction,T,T,0.017675962652250535
+52734,The Scourge of God: A Romance of Religious Persecution,bloundelle burton john,Historical Fiction,T,T,0.089298831382939
+52868,Japanese Homes and Their Surroundings,morse edward sylvester,Arts / Music / Architecture / Photography,T,F,-0.10869433665648172
+52914,The Will to Power: An Attempted Transvaluation of All Values. Book I and II,nietzsche friedrich wilhelm,Philosophy / Psychology / Ethics,T,T,0.0075941760909527655
+52924,"The Colleen Bawn; or, the Brides of Garryowen",boucicault dion,Historical Fiction,F,T,0.09410284128481085
+52979,The Sword of Gideon,bloundelle burton john,Adventure / Action,T,F,-0.0943558100573369
+53262,Manners for Men,humphry mrs,Philosophy / Psychology / Ethics,F,F,-0.15738247575719194
+53341,The Dorrington Deed-Box,morrison arthur,Mystery / Detective / Crime,F,F,-0.03318400297924585
+53507,The New Army in Training,kipling rudyard,History,F,T,0.14795540818950847
+53583,Ombra,oliphant mrs,Fantasy,F,T,0.10304481110884485
+53727,Azalea: The Story of a Little Girl in the Blue Ridge Mountains,peattie elia wilkinson,Romance,T,T,0.06632428482459683
+53763,The Intermediate Sex: A Study of Some Transitional Types of Men and Women,carpenter edward,Social Sciences / Society / Politics,F,F,-0.24973232105639678
+53771,Bee: The Princess of the Dwarfs,france anatole,Folklore / Mythology / Fairy Tales,T,T,0.016293819040215166
+53851,Deborah: A tale of the times of Judas Maccabaeus,ludlow james m,Historical Fiction,F,T,0.06890706236443368
+53891,"Bobbie, General Manager: A Novel",prouty olive higgins,Historical Fiction,F,T,0.0956637530273215
+53917,Disraeli: A Study in Personality and Ideas,sichel walter,Biography / Memoir / Autobiography,F,F,-0.02789682119282646
+54222,Blood and Sand,blasco ibanez vicente,Literature / Criticism / Writing,T,F,-0.06500791293775608
+54254,The Search After Hapiness [sic]: A Tale,bronte charlotte,Children's / Juvenile / Young Adult,F,T,0.0711582702052852
+54335,The Women of Mormondom,tullidge edward w,History,F,F,-0.26832511729903313
+54417,"Military History: Lectures Delivered at Trinity College, Cambridge",fortescue j w sir,History,F,F,-0.16328486867628156
+54532,"The Night-Side of Nature; Or, Ghosts and Ghost-Seers",crowe catherine,Horror / Gothic / Supernatural,T,T,0.026654200620335917
+54606,The Flower Garden,bennett ida d,Nature / Environment / Science,F,F,-0.28838793688194986
+54615,The Miracles of Antichrist: A Novel,lagerlof selma,Religion / Spirituality / Theology,T,T,0.10483823391443273
+54701,Gothic Architecture,corroyer edouard,Horror / Gothic / Supernatural,F,F,-0.17703423622645442
+54959,The Pearl Fishers,stacpoole h de vere,Adventure / Action,F,T,0.1467199474232494
+54995,Uncle Wiggily's Fortune,garis howard roger,Children's / Juvenile / Young Adult,F,F,-0.06436729198164008
+55012,Dred: A Tale of the Great Dismal Swamp,stowe harriet beecher,Historical Fiction,T,T,0.02017222589078696
+55017,"The Diary of Dr. John William Polidori, 1816, Relating to Byron, Shelley, etc.",polidori john william,Biography / Memoir / Autobiography,F,F,-0.026417984857734708
+55078,The Birthplace,james henry,Fiction,T,T,0.1619360330678702
+55093,Life in the Far West,ruxton george frederick augustus,History,T,F,-0.11644901774919193
+55264,On Growth and Form,thompson d arcy wentworth,Nature / Environment / Science,T,F,-0.0019733051201632577
+55309,The Crimson Cryptogram: A Detective Story,hume fergus,Mystery / Detective / Crime,F,F,-0.048053674215069675
+55505,"Nequa; or, The Problem of the Ages",grigsby alcanoan o,Social Sciences / Society / Politics,F,T,0.06536671262124134
+55535,Mightier than the Sword,courlander alphonse,Fiction,F,T,0.1290224729140315
+55571,Whom God Hath Joined: A Question of Marriage,hume fergus,Historical Fiction,F,F,-0.05695691904984382
+55642,The Sacred Herb,hume fergus,Mystery / Detective / Crime,F,F,-0.0894288674336306
+55670,Men I'm Not Married To; Women I'm Not Married To,parker dorothy,Humor / Satire,T,T,0.3411447067975205
+55694,"Flash Evans, Camera News Hawk",bell frank,Fiction,F,F,-0.14039310746211714
+55738,The Genetic Effects of Radiation,asimov isaac,General / Misc / Unclassified,T,F,-0.3351944969284004
+55759,A Colored Man Round the World,dorr david f,Travel / Geography / Places,F,F,-0.1752621539424351
+55773,Mrs. Maybrick's Own Story: My Fifteen Lost Years,maybrick florence elizabeth,Social Sciences / Society / Politics,F,F,-0.12215096880290725
+55815,Peggy Plays Off-Broadway,hughes virginia,Mystery / Detective / Crime,F,T,0.01091777020289776
+55826,Peggy Goes Straw Hat,hughes virginia,Children's / Juvenile / Young Adult,F,F,-0.0918455037046024
+55830,Peggy on the Road,hughes virginia,Children's / Juvenile / Young Adult,F,F,-0.09765735830637923
+55831,The Spider,hume fergus,Horror / Gothic / Supernatural,T,F,-0.041117044724933764
+55948,The Abysmal Brute,london jack,Sports / Recreation / Games,T,T,0.012474583702591262
+55955,Ports of Entry: Missionary Herald,home missions council,Social Sciences / Society / Politics,F,F,-0.5697175237204903
+55961,The Millionaire Mystery,hume fergus,Mystery / Detective / Crime,T,F,-0.06768965942409709
+56077,Love Insurance,biggers earl derr,Romance,T,F,-0.10174174772447162
+56081,A Traitor in London,hume fergus,Fiction,F,T,0.08111099143286996
+56088,John Marshall,thayer james bradley,Biography / Memoir / Autobiography,T,F,-0.2204650335648344
+56242,The Gates of Dawn,hume fergus,Fantasy,F,T,0.03791777203957646
+56243,The Mikado Jewel,hume fergus,Mystery / Detective / Crime,F,F,-0.08177305321348975
+56263,"How to be a man : $b a book for boys, containing useful hints on the formation of character",newcomb harvey,Philosophy / Psychology / Ethics,F,F,-0.06939237663220642
+56308,When I was your age,richards laura elizabeth howe,General / Misc / Unclassified,T,T,0.025271824689640114
+56462,"The Old Man; or, Ravings and Ramblings round Conistone",gibson alexander craig,Travel / Geography / Places,T,F,-0.19438621378752294
+56481,"""Peanut"": The Story of a Boy",paine albert bigelow,Western,F,T,0.19371555474669502
+56484,The Future in America: A Search After Realities,wells h g,Social Sciences / Society / Politics,F,F,-0.011066191780239114
+56522,Mazeppa,whishaw frederick,Literature / Criticism / Writing,F,T,0.06561368397710388
+56524,Psychology and Crime,holmes thomas,Mystery / Detective / Crime,F,F,-0.11681872981476221
+56555,The Magical Mimics in Oz,snow jack,Fantasy,F,F,-0.21477396444723146
+56683,The Shaggy Man of Oz,snow jack,Fantasy,F,F,-0.03982256985604101
+56690,Adventures of the Teenie Weenies,donahey william,Fantasy,F,F,-0.12890041549027426
+56809,Turgenev: A Study,garnett edward,Literature / Criticism / Writing,F,F,-0.24194709197676792
+56889,The Blue Star,pratt fletcher,Fantasy,F,T,0.020116399128076737
+56948,An Autumn Sowing,benson e f,Historical Fiction,F,T,0.2727864779109749
+57006,The Freaks of Mayfair,benson e f,Regional / Cultural Studies,T,T,0.11216089062434305
+57158,The Puppet Show of Memory,baring maurice,Biography / Memoir / Autobiography,F,F,-0.03165692982896131
+57203,Left to Themselves: Being the Ordeal of Philip and Gerald,prime stevenson edward,Adventure / Action,F,F,-0.1259265088211479
+57260,"The Fable of the Bees; Or, Private Vices, Public Benefits",mandeville bernard,Philosophy / Psychology / Ethics,T,T,0.01811089345284539
+57268,Oliver Cromwell and the Rule of the Puritans in England,firth c h,History,T,F,-0.21685180963760903
+57276,Yellow Star: A Story of East and West,eastman elaine goodale,Historical Fiction,T,F,-0.010612866715038182
+57288,Indians of the Mesa Verde,watson don,Regional / Cultural Studies,F,F,-0.16346707346169387
+57342,The Lives and Opinions of Eminent Philosophers,diogenes laertius,Biography / Memoir / Autobiography,T,T,0.14304928762637512
+57560,Limitations: A Novel,benson e f,Mystery / Detective / Crime,T,T,0.11485155589556247
+57659,Iceland: Horseback tours in saga land,russell w s c,Travel / Geography / Places,F,F,-0.017554388746360436
+57673,The Garden God: A Tale of Two Boys,reid forrest,Literature / Criticism / Writing,F,T,0.09752087969688637
+57742,Robert Fulton,sutcliffe alice crary,General / Misc / Unclassified,F,F,-0.09767004734225537
+57782,The Cliff-Dwellers: A Novel,fuller henry blake,Historical Fiction,F,T,0.01728333462007039
+58099,Mother of Pearl,france anatole,Fiction,T,F,-0.014488169416449271
+58253,The Minister's Wife,oliphant mrs,Fiction,T,T,0.08116200241546541
+58295,One Hundred Years in Yosemite: The Story of a Great Park and Its Friends,russell carl parcher,History,F,F,-0.2920279987971911
+58361,"Armenia: A year at Erzeroom, and on the frontiers of Russia, Turkey, and Persia",curzon robert,Travel / Geography / Places,F,F,-0.00992274644921433
+58471,Partial Portraits,james henry,Historical Fiction,F,T,0.04318644180206309
+58530,English Wayfaring Life in the Middle Ages (XIVth Century),jusserand j j,History,T,T,0.018824156645438544
+58546,Christmas Candles: Plays for Boys and Girls,carter elsie hobart,Romance,T,T,0.1231969082955399
+58783,"The Letters of S. Ambrose, Bishop of Milan",ambrose saint bishop of milan,Biography / Memoir / Autobiography,F,T,0.2782447270420028
+58796,Through the Wheat,boyd thomas,Historical Fiction,F,F,-0.022271426514341566
+58866,The Murder on the Links,christie agatha,Mystery / Detective / Crime,T,T,0.035903803731163225
+58881,A Philosophical Essay on Probabilities,laplace pierre simon marquis de,Philosophy / Psychology / Ethics,T,T,0.14747277185898727
+58884,The Osbornes,benson e f,Historical Fiction,F,T,0.21769769373129783
+58938,English Hours,james henry,Travel / Geography / Places,F,F,-0.0021636415523763625
+58974,Our Town,bixby jerome,Horror / Gothic / Supernatural,F,F,-0.051417395210621955
+59004,Burgess Unabridged: A new dictionary of words you have always needed,burgess gelett,Humor / Satire,F,T,0.050416402547121444
+59015,"The Shadowy Third, and Other Stories",glasgow ellen anderson gholson,Horror / Gothic / Supernatural,F,T,0.13094100881687024
+59022,Myself When Young: Confessions,waugh alec,Biography / Memoir / Autobiography,T,T,0.11421287204473429
+59114,"My Southern Home: Or, the South and Its People",brown william wells,Social Sciences / Society / Politics,F,T,0.03494685021267409
+59249,The flower beneath the foot : $b being a record of the early life of St. Laura de Nazianzi and the times in which she lived,firbank ronald,Humor / Satire,F,F,-0.1866975493938144
+59312,"Cancer: Its Cause and Treatment, Volume 2 (of 2)",bulkley lucius duncan,General / Misc / Unclassified,F,F,-0.02041276067417651
+59370,The Silver Fox,ross martin,Romance,F,T,0.1215530175359036
+59386,The history of human marriage,westermarck edward,Social Sciences / Society / Politics,T,F,-0.1501604472489132
+59441,Nacha Regules,galvez manuel,Historical Fiction,F,T,0.24189971460730347
+59800,Picture-Show,sassoon siegfried,Poetry,F,T,0.13983376256079472
+59844,The Science of Getting Rich,wattles w d,Social Sciences / Society / Politics,T,T,0.099841082207789
+59848,Kangaroo,lawrence d h,Literature / Criticism / Writing,F,F,-0.047688390770854946
+59862,American renaissance; a review of domestic architecture,dow joy wheeler,Arts / Music / Architecture / Photography,T,F,-0.08789834065870401
+59928,The Kingdom of Man,lankester e ray sir,History,F,T,0.0348764886846879
+59941,Vinzi: A Story of the Swiss Alps,spyri johanna,Fiction,T,F,-0.1116861861162038
+60017,Uncle Wiggily's Automobile,garis howard roger,Children's / Juvenile / Young Adult,F,F,-0.07699282941639408
+60173,Russia in the Shadows,wells h g,Social Sciences / Society / Politics,T,T,0.01788750066104676
+60211,"The Outdoor Girls Around the Campfire; or, The Old Maid of the Mountains",hope laura lee,Adventure / Action,F,F,-0.08598652543319708
+60245,Fort Robinson: Outpost on the Plains,grange roger t,Transportation / Military / War,T,F,-0.46970471912005807
+60447,The Twins of Emu Plains,bruce mary grant,Children's / Juvenile / Young Adult,F,T,0.08612557639648315
+60468,Devil worship : $b The sacred books and traditions of the Yezidiz,joseph isya,Religion / Spirituality / Theology,F,F,-0.06711431511785398
+60479,"1900; or, The last President",lockwood ingersoll,Arts / Music / Architecture / Photography,T,F,-0.10319372171961645
+60483,Antic Hay,huxley aldous,Humor / Satire,T,F,-0.04981080373115986
+60547,Studies in Classic American Literature,lawrence d h,Literature / Criticism / Writing,T,F,-0.06476951047236783
+60593,The Cinder Buggy: A Fable in Iron and Steel,garrett garet,Historical Fiction,F,T,0.1762200888791144
+60614,Rat in the Skull,phillips rog,Science Fiction,F,F,-0.050263165554855396
+60749,A Thousand-Mile Walk to the Gulf,muir john,Travel / Geography / Places,T,T,0.004665404504860976
+60771,The Poet Assassinated,apollinaire guillaume,Historical Fiction,T,T,0.09195785271004474
+60802,Colin,benson e f,Historical Fiction,F,T,0.14441455179338947
+60825,"The Convent School; Or, Early Experiences of a Young Flagellant",coote rosa belinda,Fiction,T,F,-0.21668704866272231
+60866,On the Margin: Notes and Essays,huxley aldous,Historical Fiction,F,F,-0.020716509660774596
+60901,"The Vanished Pomps of Yesterday
+Being Some Random Reminiscences of a British Diplomat",hamilton frederic lord,Social Sciences / Society / Politics,F,F,-0.10985520752003887
+60914,Prometheus Illbound,gide andre,Literature / Criticism / Writing,F,T,0.28345291774912873
+60929,Our National Parks,muir john,Nature / Environment / Science,T,T,0.09787496675994882
+60963,The Impersonator,wicks robert,Mystery / Detective / Crime,T,F,-0.2798309973110724
+60976,Rip Van Winkle,irving washington,Historical Fiction,T,T,0.042032914283378006
+60979,Reminiscences of a Stock Operator,lefevre edwin,Social Sciences / Society / Politics,T,T,0.14106851988793145
+61028,The Perfect World: A romance of strange people and strange places,scrymsour ella m,Science Fiction,F,F,-0.06680193552193363
+61168,The Man in the Brown Suit,christie agatha,Mystery / Detective / Crime,T,T,0.05880415718518196
+61262,Poirot Investigates,christie agatha,Mystery / Detective / Crime,T,T,0.004578291415550401
+61295,Little Wanderers,morley margaret warner,Children's / Juvenile / Young Adult,F,F,-0.06781786372368062
+61378,Joyce,oliphant mrs,Historical Fiction,F,T,0.11805878051508352
+61426,Joan and Peter: The story of an education,wells h g,Historical Fiction,F,T,0.011586570767794018
+61464,Erasmus,jebb r c,Biography / Memoir / Autobiography,F,F,-0.12989486137677603
+61481,Silence is—Deadly,shurtleff bertrand,Science Fiction,T,F,-0.1831376741276557
+61482,The Mystery of Mrs. Blencarrow,oliphant mrs,Fiction,F,T,0.08395777777195676
+61547,The Undying Fire: A contemporary novel,wells h g,Historical Fiction,F,T,0.23010542988425106
+61567,"Stonehenge, a Temple Restor'd to the British Druids",stukeley william,History,F,F,-0.07896005797050495
+61886,Behind the veil at the Russian court,radziwill catherine princess,History,F,F,-0.07804704121885214
+61895,Space-Wolf,cummings ray,Science Fiction,T,F,-0.07125826898973829
+62025,Positions,mulcaster richard,Social Sciences / Society / Politics,T,T,0.04224276003620896
+62119,Come Hither: A Collection of Rhymes and Poems for the Young of All Ages,de la mare walter,Romance,T,F,-0.014489049864665123
+62171,Out of This World,hasse henry,Science Fiction,F,T,0.0055904212055589275
+62254,"Fabiola; Or, The Church of the Catacombs",wiseman nicholas patrick,Historical Fiction,T,F,-0.08230822560536476
+62363,Love in Idleness: A Bar Harbour Tale,crawford f marion,Romance,F,T,0.07568972873872502
+62440,The Magical Land of Noom,gruelle johnny,Fantasy,F,F,-0.0006333626199705056
+62561,Letters of Marque,kipling rudyard,Social Sciences / Society / Politics,F,F,-0.07330704440364838
+62931,The Bubonic Plague,mitra a active th century,Nature / Environment / Science,F,F,-0.4289499530942209
+62979,The Ivory Tower,james henry,Romance,F,T,0.2022150580968579
+62990,Islam,small annie h,Religion / Spirituality / Theology,F,F,-0.29882558045486574
+63010,Verse,crapsey adelaide,Poetry,F,F,-0.20125357695905496
+63346,On,belloc hilaire,Historical Fiction,T,T,0.22336518596959917
+63445,Indiana,sand george,Literature / Criticism / Writing,T,T,0.1725058671272419
+63663,Survival,wells basil,Adventure / Action,F,F,-0.07400605970689302
+63683,Color Blind,stearns charles a,Romance,F,T,0.16347260624545554
+63719,The Louvre: Fifty Plates in Colour,konody paul g,Arts / Music / Architecture / Photography,F,F,-0.4753017569742903
+63870,A Southern Woman's Story,pember phoebe yates,Historical Fiction,T,F,-0.06048644453039405
+63980,1970: A Vision of the Coming Age,collins john,Poetry,F,F,-0.11407392217930208
+64009,It,howard hayden,Religion / Spirituality / Theology,T,F,-0.0006414473301103608
+64029,Life at the Zoo: Notes and Traditions of the Regent's Park Gardens,cornish c j,Nature / Environment / Science,F,F,-0.10247580072096608
+64191,The Seminoles of Florida,moore willson minnie,Regional / Cultural Studies,F,F,-0.12215528184009362
+64426,Lynch Law in Georgia,wells barnett ida b,Regional / Cultural Studies,T,F,-0.33615489687840516
+64433,The Amazing Emperor Heliogabalus,hay john stuart,General / Misc / Unclassified,F,F,-0.10430327864560643
+64457,The Common Reader,woolf virginia,Literature / Criticism / Writing,T,T,0.09923715773244435
+64599,The Princess Casamassima: A Novel,james henry,Historical Fiction,T,T,0.10629945420547211
+64629,Sticks and Stones: A Study of American Architecture and Civilization,mumford lewis,Arts / Music / Architecture / Photography,F,T,0.07103031026529812
+64753,Adam Smith,hirst francis w,Biography / Memoir / Autobiography,T,F,-0.24252370164818265
+64797,The Oversight,breuer miles j,Science Fiction,F,T,0.0007827179798396821
+64880,The Facts of Life,miller p schuyler,Science Fiction,T,T,0.28309160100058434
+64882,The Servile State,belloc hilaire,Religion / Spirituality / Theology,T,T,0.12139207491390018
+64971,"The Rising Son; or, the Antecedents and Advancement of the Colored Race",brown william wells,History,F,F,-0.17205065675484985
+65204,"Around the Boree Log, and Other Verses",o brien john,Poetry,F,T,0.06359756246997092
+65238,The Secret of Chimneys,christie agatha,Mystery / Detective / Crime,T,F,-0.08637682296151973
+65324,The Old Way,marlowe stephen,Science Fiction,T,F,-0.12324721638099821
+65458,The Primrose Path: A Chapter in the Annals of the Kingdom of Fife,oliphant mrs,Mystery / Detective / Crime,T,T,0.11181024306841866
+65481,Gabrielle de Bergerac,james henry,Historical Fiction,F,F,-0.007430307627934604
+65495,"What Cheer; Or, Roger Williams in Banishment: A Poem",durfee job,Poetry,F,F,-0.11265142482719086
+65496,Pioneer Work in Opening the Medical Profession to Women,blackwell elizabeth,Biography / Memoir / Autobiography,F,T,0.31193329621538324
+65519,"The Escape; Or, A Leap For Freedom: A Drama, in Five Acts",brown william wells,Drama / Plays,T,T,0.13295285854520578
+65552,"On Time; or, Bound to Get There",optic oliver,Transportation / Military / War,F,F,-0.21743160804958755
+65853,The Driver,garrett garet,Transportation / Military / War,T,T,0.06627094754474076
+65894,Beyond the Law,gregory jackson,Western,F,T,0.1563536252037228
+65902,Tomorrow the World!,krepps robert w,Science Fiction,T,T,0.14401124165416357
+65910,"Norse mythology; or, The religion of our forefathers, containing all the myths of the Eddas, systematized and interpreted",anderson rasmus bjorn,Folklore / Mythology / Fairy Tales,F,T,0.10520021316824046
+65995,The Mine with the Iron Door,wright harold bell,Western,F,T,0.14687255126655271
+66057,The tale of Genji,murasaki shikibu,Romance,T,T,0.08656711524429712
+66076,Peace with Honour,grier sydney c,History,F,T,0.07598763131208121
+66084,Sir Gawain and the Green Knight: A Middle-English Arthurian Romance Retold in Modern Prose,weston jessie l,Fantasy,F,T,0.06946519795515414
+66146,The Cream of the Jest: A comedy of evasions,cabell james branch,Fantasy,F,T,0.1299301889739659
+66173,"Leaves From the Journal of Our Life in the Highlands, From 1848 to 1861",victoria queen of great britain,Biography / Memoir / Autobiography,F,F,-0.24030124076320597
+66191,Barren Ground,glasgow ellen anderson gholson,Historical Fiction,T,T,0.14667418818778438
+66266,"Roses: or, a Monograph of the Genus Rosa",andrews henry cranke active,General / Misc / Unclassified,F,F,-0.3059642255470678
+66358,Rasputin and the Russian Revolution,radziwill catherine princess,History,F,T,0.12069021525843861
+66390,Imre: A Memorandum,prime stevenson edward,Romance,T,T,0.022307425265542316
+66409,Tales of the Unexpected,wells h g,Science Fiction,F,T,0.15072580226854393
+66477,Stern,friedman bruce jay,Romance,T,F,-0.016863892482031836
+66559,Conversations on the Plurality of Worlds,fontenelle m de,Nature / Environment / Science,T,T,0.032458384045538954
+66697,The Fighter,terhune albert payson,Fiction,F,F,-0.04073807734674974
+66745,Belshazzar: A Tale of the Fall of Babylon,davis william stearns,Historical Fiction,F,F,-0.04837345951408913
+66821,The Dead-Line,tuttle w c,Western,F,T,0.0588123553341829
+66849,"Captain Bill McDonald, Texas Ranger: A Story of Frontier Reform",paine albert bigelow,Western,F,F,-0.14497704014212714
+66851,The Prize,grier sydney c,Romance,T,F,-0.04281207297282236
+66906,Mårbacka,lagerlof selma,Biography / Memoir / Autobiography,T,T,0.03246707915886102
+67098,Winnie-the-Pooh,milne a a,Fiction,T,T,0.10642776240352815
+67115,Their Child,herrick robert,Fiction,F,T,0.027191230720637505
+67133,Waheenee: An Indian Girl's Story,waheenee,Biography / Memoir / Autobiography,T,F,-0.030884756691753376
+67187,The Gates of Morning,stacpoole h de vere,Fiction,F,T,0.3108423989221283
+67259,The Big Idea,cummings ray,Nature / Environment / Science,F,F,-0.13428922139102184
+67285,"The Rover Boys at Big Bear Lake; or, The Camps of the Rival Cadets",stratemeyer edward,Fiction,F,F,-0.11586482151353923
+67351,News from No Man's Land,green james,Biography / Memoir / Autobiography,F,T,0.03608063221246863
+67353,Lynch-law; an investigation into the history of lynching in the United States,cutler james elbert,Western,F,F,-0.09721496832470129
+67486,Life of Christ,papini giovanni,Religion / Spirituality / Theology,F,T,0.13511524555544593
+67522,Rainbow gold; poems old and new selected for boys and girls,teasdale sara,Poetry,F,F,-0.14292011696741508
+67571,The Black Tiger,o connor patrick,Fiction,T,F,-0.027226888039479903
+67576,"Thistledown: A Book of Scotch Humour, Character, Folk-lore, Story & Anecdote",ford robert,Social Sciences / Society / Politics,F,F,-0.01450832949255586
+67580,Under the Skin,perri leslie,Science Fiction,T,F,-0.02043463479819886
+67661,Gallipoli Diary,gillam john graham,Travel / Geography / Places,F,F,-0.16035509626670869
+67744,The Silver Stallion: A Comedy of Redemption,cabell james branch,Fantasy,F,F,-0.07827665313693934
+67745,Yorktown: Climax of the Revolution,hatch charles e jr,History,T,F,-0.3332966909820007
+67751,In the Cause of Freedom,marchmont arthur w,Romance,F,F,-0.01599600168575016
+67801,In the Name of the People,marchmont arthur w,Romance,F,F,-0.036969158595794964
+67915,Sun,lawrence d h,Poetry,T,T,0.003420998998150194
+68003,The Long Way,smith george o,Science Fiction,T,F,-0.11999423515083307
+68006,Recoil,smith george o,Science Fiction,T,T,0.028592457118008778
+68008,Venus Equilateral,smith george o,Science Fiction,F,F,-0.0950582150487517
+68161,Trouble Times Two,smith george o,Science Fiction,T,F,-0.03826619960998593
+68213,Michael Field,sturgeon mary,Historical Fiction,F,T,0.05229693040753326
+68223,The fixer,smith george o,Science Fiction,F,F,-0.020096184760243364
+68256,Rat Race,smith george o,Science Fiction,F,T,0.07886412230647366
+68272,Trouble,smith george o,Science Fiction,T,T,0.1266662913360118
+68280,Latent Image,smith george o,Science Fiction,T,F,-0.009433180108089226
+68284,Happy : $b The life of a bee,mccaleb walter flavius,General / Misc / Unclassified,F,T,0.11145373112997763
+68451,Mirrors of Moscow,bryant louise,History,F,T,0.0044749499949140095
+68463,The Salton Sea: An account of Harriman's fight with the Colorado River,kennan george,General / Misc / Unclassified,F,F,-0.29889813130318965
+68582,Danton: A study,belloc hilaire,Literature / Criticism / Writing,F,T,0.21812313526901803
+68616,Anastasia: The autobiography of H.I.H. the Grand Duchess Anastasia Nicholaevna of Russia,smith eugenia,Children's / Juvenile / Young Adult,T,F,-0.10998646930225507
+68628,The skeleton key,capes bernard,Mystery / Detective / Crime,F,T,0.05047436525824549
+68717,The American scene,james henry,Travel / Geography / Places,F,T,0.1023340466115454
+68832,In self-defense,tuttle w c,Western,F,T,1.0576130984989218
+69078,"Post mortem: Essays, historical and medical",maclaurin c,Biography / Memoir / Autobiography,T,T,0.04477954635259221
+69087,The murder of Roger Ackroyd,christie agatha,Mystery / Detective / Crime,T,F,-0.10832782712267951
+69178,An account of the slave trade on the coast of Africa,falconbridge alexander,Social Sciences / Society / Politics,F,F,-0.30158599508118306
+69208,Sir Lawrence Alma Tadema,zimmern helen,Literature / Criticism / Writing,F,F,-0.33353420966103187
+69228,George Romney,williamson george c,Biography / Memoir / Autobiography,F,F,-0.11649146807177163
+69249,Sketches of Southern life,harper frances ellen watkins,Poetry,F,F,-0.06158584266338405
+69255,"Of one blood: or, The hidden self",hopkins pauline e,Horror / Gothic / Supernatural,T,T,0.06564609510897192
+69276,The story of Islam,lunt theodore r w,History,F,T,0.23019059738038536
+69284,Essay on Burns,carlyle thomas,General / Misc / Unclassified,F,F,-0.1232544032721166
+69402,"Twice round the clock; or, The hours of the day and night in London",sala george augustus,Historical Fiction,F,F,-0.048534210559228186
+69410,Christina Alberta's father,wells h g,Historical Fiction,F,T,0.025745048700181704
+69412,"Mountains and molehills; or, Recollections of a burnt journal",marryat frank,Social Sciences / Society / Politics,F,T,0.05128045449470066
+69415,"""The spirit of '76"": Some recollections of the artist and the painting",devereux henry kelsey,History,F,F,-0.23216511852897295
+69542,Marie Antoinette,belloc hilaire,History,T,T,0.05740703679372972
+69611,The Tower Rooms,bruce mary grant,Mystery / Detective / Crime,F,T,0.07014456139425364
+69614,Have you an educated heart?,burgess gelett,Philosophy / Psychology / Ethics,F,T,0.1610603173620343
+69627,Thoughts: Selected from the writings of favorite authors,fabiola hospital association oakland calif,Regional / Cultural Studies,F,F,-0.010224479502587471
+69648,Roger Williams,hall may emery,History,T,F,-0.16313980208971418
+69762,Hellflower,smith george o,Science Fiction,F,T,0.10549355253870997
+69856,"Orpheus; or, The music of the future",turner w j,Philosophy / Psychology / Ethics,F,T,0.1414114458499417
+69877,The fire in the flint,white walter,Mystery / Detective / Crime,T,T,0.16331976972207357
+69912,The Popish Plot: A study in the history of the reign of Charles II,pollock john,History,F,F,-0.13688665605902287
+70034,The stainless steel rat,harrison harry,Mystery / Detective / Crime,T,T,0.07697082925736008
+70073,Caprice,firbank ronald,Historical Fiction,F,F,-0.0953074678590369
+70077,Beyond the sunset,smith arthur d howden,Adventure / Action,F,T,0.057842761975061954
+70087,Winona : $b A tale of Negro life in the South and Southwest,hopkins pauline e,Fiction,T,F,-0.028453927520985543
+70114,The Big Four,christie agatha,Mystery / Detective / Crime,T,F,-0.028866757806401216
+70135,The lost oases,hasanayn ahmad muhammad,Nature / Environment / Science,F,T,0.3232265997515982
+70263,Daughter of the sky : $b The story of Amelia Earhart,briand paul l jr,Historical Fiction,T,T,0.02877002909002821
+70295,Uncle Wiggily's Airship : $b Bedtime Stories,garis howard roger,Fiction,T,F,-0.10500311459646265
+70348,Imitation of death,del rey lester,Mystery / Detective / Crime,F,F,-0.02670779304605614
+70390,The monster-hunters,rolt wheeler francis,Horror / Gothic / Supernatural,T,F,-0.01926190243599013
+70549,Fugue,marlowe stephen,Science Fiction,F,F,-0.13282104606877246
+70641,Three little maids,turner ethel,Fiction,F,F,-0.008590047127652546
+70675,Chicago by day and night : $b the pleasure seeker's guide to the Paris of America,vynne harold r,Travel / Geography / Places,T,F,-0.20141870712638651
+70777,Porto Bello gold,smith arthur d howden,Adventure / Action,F,T,0.03418822899477542
+70912,The curse of Yig,bishop zealia b,Horror / Gothic / Supernatural,T,T,0.21385682293166178
+70958,Joking apart,dowdall mrs,Humor / Satire,F,T,0.05189944098443289
+70964,The wrong letter,masterman walter s,Mystery / Detective / Crime,F,T,0.002367505178738077
+70999,The human species,quatrefages a de,Nature / Environment / Science,F,T,0.03193791539913207
+71069,Mere mortals : $b Medico-historical essays,maclaurin c,Biography / Memoir / Autobiography,F,F,-0.02772510780329053
+71086,The outcast,lagerlof selma,Horror / Gothic / Supernatural,F,T,0.05161561101112584
+71091,"Father Duffy's story : $b a tale of humor and heroism, of life and death with the Fighting Sixty-ninth",duffy francis patrick,Travel / Geography / Places,T,F,-0.17903379910291659
+71092,Gypsy folk-tales,groome francis hindes,Folklore / Mythology / Fairy Tales,T,T,0.07157760765480105
+71117,Thunder on the left,morley christopher,Fantasy,F,T,0.09436025880914548
+71152,A lady and her husband,blanco white amber reeves,Literature / Criticism / Writing,F,T,0.148606268210615
+71285,Dead letters,baring maurice,Biography / Memoir / Autobiography,F,F,-0.031096931200372928
+71361,Children of loneliness,yezierska anzia,Fiction,T,T,0.050724430157314926
+71428,"Rings for the finger : $b from the earliest known times to the present, with full descriptions of the origin, early making, materials, the archæology, history, for affection, for love, for engagement, for wedding, commemorative, mourning, etc.",kunz george frederick,Folklore / Mythology / Fairy Tales,F,F,-0.25602513469639926
+71431,The life of St. Patrick and his place in history,bury j b,History,F,F,-0.09817789542813175
+71465,Tropic death,walrond eric,Literature / Criticism / Writing,F,F,-0.08079100853024336
+71502,"American politics (non-partisan) from the beginning to date : $b embodying a history of all the political parties, with their views and records on all important questions. Great speeches on all great issues, and tabulated history and chronological events.",cooper thomas v,Social Sciences / Society / Politics,F,F,-0.04117744177523085
+71711,Tales out of school,stockton frank r,Children's / Juvenile / Young Adult,F,T,0.07850709589305202
+71766,Rachel Dyer : $b A North American story,neal john,Historical Fiction,F,T,0.16293547808880987
+71863,Nigeria : $b Its peoples and its problems,morel e d,Social Sciences / Society / Politics,F,F,-0.1195101231076608
+71865,Mrs. Dalloway,woolf virginia,Literature / Criticism / Writing,T,T,0.5119129286601736
+72009,"Scaffolding : $b a treatise on the design & erection of scaffolds, gantries, and stagings, with an account of the appliances used in connection therewith for the use of contractors, builders, clerks of works, etc., with a chapter on the legal aspect of the question",thatcher a g h,Poetry,F,F,-0.43431245115195616
+72088,"Bomba the jungle boy on Jaguar Island : $b or, Adrift on the river of mystery",rockwood roy,Adventure / Action,F,T,0.0895333648149882
+72356,The caravaners,von arnim elizabeth,Historical Fiction,T,T,0.11384784784165869
+72381,"Tantalus : $b or, The future of Man",schiller f c s,Social Sciences / Society / Politics,F,F,-0.11608609473808158
+72411,The glories of Mary,liguori alfonso maria de saint,Religion / Spirituality / Theology,T,T,0.17459789460375524
+72412,Mahan on naval warfare : $b Selections from the writing of Rear Admiral Alfred T. Mahan,mahan a t,History,T,F,-0.13705202467089245
+72431,Down to Earth,harrison harry,Science Fiction,F,T,0.05617877613704935
+72482,Modern cookery for private families,acton eliza,Cooking / Food / Home,T,F,-0.584656278175229
+72514,The Normans in European history,haskins charles homer,History,T,F,-0.06737184462244591
+72528,Thicker than water : $b a story of Hashknife Hartley,tuttle w c,Western,F,T,0.0011762241712487357
+72553,A long way back,bova ben,Science Fiction,T,F,-0.23864012398798987
+72610,The Christmas gift : $b A story for little folks,optic oliver,Children's / Juvenile / Young Adult,T,T,0.03320481449296346
+72611,Black April,peterkin julia,History,T,F,-0.038836081626256
+72662,A time to die,calin harold,Romance,T,F,-0.047511962044757286
+72716,"Hell on ice : $b The saga of the ""Jeannette""",ellsberg edward,Travel / Geography / Places,T,F,-0.025897575197189347
+72731,A drunk man looks at the thistle,macdiarmid hugh,Poetry,T,T,0.11186328015838266
+72732,The life of Florence Nightingale,tooley sarah a,Biography / Memoir / Autobiography,F,F,-0.08074795775741715
+72735,Jamaica Anansi stories,beckwith martha warren,Folklore / Mythology / Fairy Tales,F,T,0.04523773300713847
+72824,The mystery of the Blue Train,christie agatha,Mystery / Detective / Crime,T,T,0.007748394658000047
+72828,A candle in the wind,taylor mary imlay,Adventure / Action,F,T,0.05897672568541064
+72852,The age of the crusades,ludlow james m,History,F,T,0.006818719406119651
+72913,Beyond the stars,cummings ray,Science Fiction,T,F,-0.0416883663245419
+72917,The reaping,taylor mary imlay,Fiction,T,T,0.013197549285240787
+72979,Introduction to Sally,von arnim elizabeth,Historical Fiction,F,T,0.1128243887852442
+73134,"Through by daylight : $b Or, the young engineer of the Lake Shore Railroad",optic oliver,Transportation / Military / War,F,T,0.08555977250917339
+73178,Crisis!,kornbluth c m,Science Fiction,T,T,0.07422250159304748
+73308,Love,von arnim elizabeth,Romance,T,T,0.08294432353611654
+73397,"Vasari on technique : $b Being the introduction to the three arts of design, architecture, sculpture, and painting. Prefixed to the lives of the most excellent painters, sculptors and architects",vasari giorgio,Arts / Music / Architecture / Photography,T,F,-0.04540675425457938
+73404,"Enfranchisement of women : $b Reprinted from the Westminster and Foreign Quarterly Review, for July 1851",mill harriet hardy taylor,Social Sciences / Society / Politics,F,F,-0.15160279128806392
+73444,Memoirs of a London doll,horne r h,Children's / Juvenile / Young Adult,F,F,-0.09979519476504886
+73450,The lost clue,walton o f mrs,Historical Fiction,T,T,0.061107084244342455
+73575,The hounds of Tindalos,long frank belknap,Horror / Gothic / Supernatural,T,T,0.15144501416054634
+73580,"Procrustes : $b or, The future of English education",pink m alderton,Social Sciences / Society / Politics,F,F,-0.2645543018856566
+73590,Rahab,frank waldo david,Religion / Spirituality / Theology,F,T,0.07354578523242265
+73672,Jocelyn,galsworthy john,Fiction,T,T,0.06777657565194646
+73677,The Plumed Serpent,lawrence d h,Literature / Criticism / Writing,T,T,0.03770374868761546
+73770,The cable : $b a novel,taggart marion ames,Romance,F,T,0.03965596677354634
+73771,The house without a key,biggers earl derr,Mystery / Detective / Crime,T,F,-0.2638915883480534
+73784,By motor to the Golden Gate,post emily,Travel / Geography / Places,T,T,0.009354640815398508
+73819,An awfully big adventure,bartimeus,Historical Fiction,T,T,0.14467511997346957
+73921,Domestic service,salmon lucy maynard,General / Misc / Unclassified,F,F,-0.2342467473093861
+74010,"The boy, me and the cat : $b Cruise of the Mascot, 1912-1913",plummer henry merrihew,Travel / Geography / Places,T,T,0.11522915045558421
+74074,The cottage,long frank belknap,Romance,T,T,0.04371616677254549
+74163,The Tenth (Irish) Division in Gallipoli,cooper bryan,Travel / Geography / Places,T,F,-0.1581335589621432
+74217,The Bobbsey twins keeping house,hope laura lee,Children's / Juvenile / Young Adult,F,T,0.06556163218580498
+74254,Life in the sick-room : $b Essays,martineau harriet,Philosophy / Psychology / Ethics,F,T,0.4769269990951791
+74310,Lucia in London,benson e f,Historical Fiction,T,T,0.06994224068544523
+74315,"Thrasymachus : $b or, The future of morals",joad c e m,Philosophy / Psychology / Ethics,F,T,0.0006743293871061661
+74417,"The kaleidoscope : $b its history, theory and construction. With its application to the fine and useful arts",brewster david,General / Misc / Unclassified,T,F,-0.15993702908734925
+74437,Those barren leaves,huxley aldous,Humor / Satire,T,F,-0.08829421504178135
+74458,Victoria,hamsun knut,Historical Fiction,F,T,0.16290755467062318
+74748,Straws and prayer-books; dizain des diversions,cabell james branch,Literature / Criticism / Writing,F,F,-0.035281754016008186
+75074,Elementary cryptanalysis,gaines helen fouche,General / Misc / Unclassified,T,F,-0.4505318537091487
+75283,Outlines of Mahayana Buddhism,suzuki daisetz teitaro,Religion / Spirituality / Theology,F,F,-0.08503836101253959
+75288,The Seven Dials mystery,christie agatha,Mystery / Detective / Crime,T,F,-0.10041791039589068
+75418,"Ouroboros; or, the mechanical extension of mankind",garrett garet,Nature / Environment / Science,F,T,0.0528395072380797
+75422,The sirens : $b An ode,binyon laurence,Horror / Gothic / Supernatural,F,T,0.26544399313215467
+75428,Adrienne,le feuvre amy,Romance,T,F,-0.03636299686734242
+75451,The play's the thing,molnar ferenc,Drama / Plays,F,T,0.2330505665088119
+75476,The poisoned chocolates case,berkeley anthony,Mystery / Detective / Crime,T,F,-0.1219066429413511
+75540,Pieter Bruegel the Elder : $b A study of his paintings,barker virgil,Arts / Music / Architecture / Photography,F,F,-0.02226126572116121
+75562,"The Assassination Bureau, Ltd.",london jack,Mystery / Detective / Crime,T,F,-0.11346749765655822
+75600,"The old Worcester jug : $b or, John Griffin's little maid",thorne eglanton,Fiction,F,T,0.030425874620833043
+75608,The city in the sea,stacpoole h de vere,Horror / Gothic / Supernatural,T,T,0.1627403022060147
+75629,Economics for Helen,belloc hilaire,Social Sciences / Society / Politics,F,F,-0.03524680030991769
+75654,The story of utopias,mumford lewis,Philosophy / Psychology / Ethics,T,T,0.047924351050469736
+75666,Hay fever : $b A light comedy in three acts,coward noel,Drama / Plays,F,T,0.7010949648763852
+75705,Desert : $b A legend,armstrong martin,Fiction,T,T,0.17616620606030642
+75781,East of Eden,glenn isa,Historical Fiction,T,T,0.34146575727645284
+75786,The open conspiracy : $b Blue prints for a world revolution,wells h g,Social Sciences / Society / Politics,T,F,-0.09290936387859634
+75864,"""This was a man"" : $b A comedy in three acts",coward noel,Drama / Plays,T,T,0.14815723209390408
+75948,"The book of wonders : $b gives plain and simple answers to the thousands of everyday questions that are asked and which all should be able to, but cannot answer...",bodmer rudolph j,Fantasy,T,T,0.044110194937990496
+75995,Pistol marksmanship,united states marine corps,Transportation / Military / War,F,F,-0.5892098501954577
+75997,The room,stern g b,Historical Fiction,F,F,-0.0371275775096544
+76059,The thing in the woods,williams harper,Horror / Gothic / Supernatural,F,T,0.005346788963804623
+76077,Probation : $b a novel,fothergill jessie,Romance,T,T,0.05676585602512774
+76087,A day in old Rome : $b a picture of Roman life,davis william stearns,Social Sciences / Society / Politics,F,F,-0.2114600465647467
+76174,Legend-led,le feuvre amy,Children's / Juvenile / Young Adult,F,F,-0.11533263476730089
+76205,The Spring Song,reid forrest,Horror / Gothic / Supernatural,F,T,0.08138930357327127
+76208,His brother's keeper,tuttle w c,Western,T,F,-0.029815067195820874
+76339,The Roman hat mystery : $b A problem in deduction,queen ellery,Mystery / Detective / Crime,T,F,-0.016997790575073432
+76352,The world below,wright s fowler,Fantasy,T,T,0.20901408237578334
+76460,The art of fiction,besant walter,Philosophy / Psychology / Ethics,T,F,-0.15514118670198043
+76483,What is truth?,wattles w d,Philosophy / Psychology / Ethics,F,T,0.22426833391329803
+76649,The autobiography of Calvin Coolidge,coolidge calvin,Biography / Memoir / Autobiography,F,T,0.0346043277138552
+76733,Celtic art in Pagan and Christian times,allen j romilly,Arts / Music / Architecture / Photography,F,F,-0.29232093262115466
+76764,Landscape with figures,fraser ronald,Fantasy,F,T,0.08943258962447616
+76788,Round the Horn before the mast,lubbock basil,Transportation / Military / War,F,F,-0.12720608496502056
+76869,Buddhism,small annie h,Religion / Spirituality / Theology,F,F,-0.15558106634538071
+76898,The war in Nicaragua,walker william,History,F,F,-0.28322257659997946
+76899,The man who saved New York,cummings ray,Science Fiction,T,T,0.02347870896818463
+76965,The counterfeiters : $b (Les faux-monnayeurs),gide andre,Literature / Criticism / Writing,T,T,0.17358934556624112
+76988,"Aeolus; or, the future of the flying machine",stewart oliver major,Transportation / Military / War,F,F,-0.1965853803024863
+77155,Scepticism and animal faith : $b Introduction to a system of philosophy,santayana george,Philosophy / Psychology / Ethics,F,T,0.5952905929604103
+77173,The crusades,cox george w,History,F,T,0.40266323293977857
+77177,"Bear and forbear : $b or, The young skipper of lake Ucayga",optic oliver,Mystery / Detective / Crime,F,T,0.07899241790315087
+77265,A surgeon in khaki,martin arthur anderson,Travel / Geography / Places,F,T,0.2558405274796277
+77332,Green Thursday : $b stories,peterkin julia,Fiction,F,T,0.131095500788934
+77602,The hidden staircase,keene carolyn,Mystery / Detective / Crime,T,T,0.025885849877705196
+77637,Napoleon and Josephine : $b The rise of the empire,geer walter,Social Sciences / Society / Politics,T,T,0.23644548689269557
+77641,Mornings in Mexico,lawrence d h,Travel / Geography / Places,T,T,0.1980038760725412
+77663,The Táin,hutton mary a,Folklore / Mythology / Fairy Tales,T,T,0.3048113782498342
+77755,The wandering Jew,conway moncure daniel,Literature / Criticism / Writing,F,T,0.3535397447216839
+77791,The peyote cult,la barre weston,Religion / Spirituality / Theology,F,T,0.04096329043791354
+77826,Belchamber,sturgis howard overing,Literature / Criticism / Writing,F,T,0.5760679088906558
+77835,"A cowboy detective : $b a true story of twenty-two years with a world-famous detective agency; giving the inside facts of the bloody Coeur d'Alene labor riots, and the many ups and downs of the author throughout the United States, Alaska, British Columbia and Old Mexico, also exciting scenes among the moonshiners of Kentucky and Virginia",siringo charles a,Mystery / Detective / Crime,T,T,0.21479320476485753
+77847,Tim,sturgis howard overing,Fiction,F,T,0.6658911800441262
+77903,Manhood : $b The facts of life presented to men,wood clement,Nature / Environment / Science,F,T,0.08045554419868313
+77924,The secret of the old clock,keene carolyn,Mystery / Detective / Crime,T,T,0.09357770524545257
+77926,"Salmagundi : $b or, The whimwhams and opinions of Launcelot Langstaff, esq., and others",irving william,Humor / Satire,F,T,0.5059304202951469
+77957,The dragon,shiel m p,Literature / Criticism / Writing,F,T,0.6161220287409076
+77989,The Gostak and the Doshes,breuer miles j,Science Fiction,F,T,0.29889074304504093
+78016,Herman Melville,mumford lewis,Historical Fiction,T,T,0.6720111031519105
+78020,"The cruise of the Nona : $b The story of a cruise from Holyhead to the Wash, with reflections and judgments on life and letters, men and manners",belloc hilaire,Travel / Geography / Places,T,T,0.631876340287144
+78108,The bitter tea of General Yen,stone grace zaring,Historical Fiction,T,T,0.25039629858595536
+78124,"1066 and all that : $b A memorable history of England, comprising all the parts you can remember, including 103 good things, 5 bad kings and 2 genuine dates",sellar walter carruthers,History,T,T,0.016227104923408994
+78153,Thirteen days,marks jeannette augustus,History,F,T,0.009314200754537606
+78211,Circe : $b A dramatic fantasy,flagg isaac,Drama / Plays,F,T,0.5292503568542374
+78218,The great betrayal (La trahison des clercs),benda julien,Science Fiction,T,T,0.46242419370451415
+78220,Murder at the vicarage,christie agatha,Mystery / Detective / Crime,T,T,0.07860973548180189
+78230,Accepting the universe : $b Essays in naturalism,burroughs john,History,F,T,0.5154892467458937
+78273,Psychopathology and politics,lasswell harold d,Social Sciences / Society / Politics,F,T,0.25394240221904535
+78306,Science and poetry,richards i a,Historical Fiction,F,T,0.2796052396581039
+78342,Partners in crime,christie agatha,Mystery / Detective / Crime,F,F,-0.10231847151733152
+78431,Always another dawn : $b The story of a rocket test pilot,crossfield a scott,Biography / Memoir / Autobiography,T,F,-0.0479312612684433
+78484,Neddy : $b The autobiography of a donkey,welsh charles,Mystery / Detective / Crime,F,T,0.5709060566428908
+78535,The paper dragon : $b a Raggedy Ann adventure,gruelle johnny,Fantasy,F,F,-0.23059112112858862
+78542,Precious bane,webb mary,Historical Fiction,T,T,0.30928707329662675
+78572,Quartet,rhys jean,Fiction,F,T,0.37528437210307886
+78587,The medicine-man,tuttle w c,Western,F,T,0.1247631764339072
+78612,My days and dreams,carpenter edward,Biography / Memoir / Autobiography,F,T,0.5425362635796857
+78657,"Bransford in Arcadia : $b or, The little eohippus",rhodes eugene manlove,Western,F,T,0.24816193511336487
+78704,The bungalow mystery,keene carolyn,Mystery / Detective / Crime,T,T,0.008814305736722329
+78748,Four plays,milne a a,Historical Fiction,F,T,0.06143550223477258
+78821,"Medical ethics : $b or, a code of institutes and precepts, adapted to the professional conduct of physicians and surgeons",percival thomas,Philosophy / Psychology / Ethics,F,F,-0.005058728527200506
+78824,Girls together,blanchard amy ella,Historical Fiction,F,T,0.0968239008458901
+78900,Salt of the Earth,tuttle w c,Western,F,T,0.9131608227480006
+78955,Inside information,tuttle w c,Western,F,T,0.2680671388862702
+78975,The immoralist,gide andre,Literature / Criticism / Writing,T,T,0.6128550299547899
+79006,The Hotel,bowen elizabeth,Romance,F,T,0.3544996474938521
+79014,Gestalt psychology,kohler wolfgang,Philosophy / Psychology / Ethics,F,T,0.035433168268241375
+79040,"Kronstadt : $b Being the story of Marian Best and of Paul Zassulic, her lover, together with some account of the Russian fortress of Kronstadt, and of those who would have betrayed it",pemberton max,Adventure / Action,F,T,0.29899834880381815
+79073,The last September,bowen elizabeth,Mystery / Detective / Crime,T,T,0.2484736191254014
+79120,Figures of speech,tuttle w c,Western,F,T,0.6212201321939236
+79154,The green overcoat,belloc hilaire,Historical Fiction,F,T,0.2752987866574503
+79172,The Stone Age,wood clement,History,F,F,-0.09472733284958633
+79210,Miss Mole : $b A novel,young e h,Historical Fiction,T,T,0.7022834752539134
+79212,The meddler,tuttle w c,Western,T,T,0.09550765469626214
+79269,The haunted house,belloc hilaire,Horror / Gothic / Supernatural,F,T,0.41060956877305466
+79360,The planet of peril,kline otis adelbert,Science Fiction,T,T,0.3133269301507409
+79392,Little Caesar,burnett w r,Mystery / Detective / Crime,T,T,0.0674568044696115
+79449,The conquered,mitchison naomi,Historical Fiction,F,T,0.4632615381421262
+79477,Towards democracy,carpenter edward,Poetry,F,T,0.4642625629402005
+79509,Summer camp,herbert anne,Fiction,F,F,-0.14671538010496482
+79525,The flapper wife,burton beatrice,Historical Fiction,F,T,0.11677360908788963
+79537,Days with Walt Whitman : $b With some notes on his life and work,carpenter edward,Historical Fiction,F,T,0.3855129504540259
+79551,Ex-wife,parrott ursula,Historical Fiction,F,T,0.2177998895744539
+79562,"Switch off : $b or, The war of the students",optic oliver,Fiction,F,T,0.04716720422517573
+79620,Tama of the light country,cummings ray,Science Fiction,F,F,-0.008029038671059356
+79637,"What the butler winked at : $b being the life and adventures of Eric Horne (butler), for fifty-seven years in service with the nobility and gentry",horne eric,Biography / Memoir / Autobiography,F,T,0.2611148453639164
+79654,Race and reason : $b A Yankee view,putnam carleton,Regional / Cultural Studies,F,T,0.17212209924739738
+79672,"Alberuni's India (Volume 1 of 2) : $b An account of the religion, philosophy, literature, geography, chronology, astronomy, customs, laws and astrology of India about A.D. 1030",alberuni,Social Sciences / Society / Politics,F,T,0.5166389452604443
+79681,The hour before the dawn : $b An appeal to men,butler josephine elizabeth grey,Philosophy / Psychology / Ethics,F,T,0.4946500858089458
+79693,Strait is the gate (La porte étroite),gide andre,Historical Fiction,F,T,0.6129519582043127
+79704,The mountain man,horton robert j,Mystery / Detective / Crime,F,T,0.11204461966456801
+79724,Powder,coburn walt,Western,F,T,0.10202531699126118
+79734,A Japanese artist in London,makino yoshio,Biography / Memoir / Autobiography,F,F,-0.13972549395181988
+79790,My life and loves in Greenwich Village,bodenheim maxwell,Biography / Memoir / Autobiography,F,T,0.33348806186433444
+79820,The yellow danger : $b The story of the world's greatest war,shiel m p,Transportation / Military / War,F,T,0.264254695089212
+79924,A last diary,barbellion w n p,Biography / Memoir / Autobiography,F,T,0.43146418261945685
+79947,"Sixty-four, ninety-four!",mottram r h,General / Misc / Unclassified,F,T,0.32889933256772863

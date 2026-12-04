@@ -1,0 +1,29 @@
+category,books,T,balanced_accuracy
+Adventure / Action,274,105,0.5488870104254719
+Arts / Music / Architecture / Photography,102,45,0.4666666666666667
+Biography / Memoir / Autobiography,353,147,0.5764480549501354
+Children's / Juvenile / Young Adult,325,127,0.5192674779288953
+Cooking / Food / Home,76,32,0.4914772727272727
+Drama / Plays,211,85,0.5172735760971054
+Fantasy,177,82,0.45943517329910144
+Fiction,646,295,0.5024433821043991
+Folklore / Mythology / Fairy Tales,151,66,0.5172905525846703
+General / Misc / Unclassified,177,93,0.570852534562212
+Historical Fiction,958,347,0.555422442539985
+History,582,235,0.5193880679379483
+Horror / Gothic / Supernatural,182,85,0.5068526379624014
+Humor / Satire,115,51,0.5088848039215687
+Literature / Criticism / Writing,228,94,0.5515242934264846
+Mystery / Detective / Crime,400,138,0.5635025998451155
+Nature / Environment / Science,223,87,0.5687964841108858
+Philosophy / Psychology / Ethics,172,62,0.5785923753665689
+Poetry,169,71,0.6033342914630642
+Regional / Cultural Studies,72,28,0.5422077922077921
+Religion / Spirituality / Theology,411,191,0.5334721561161352
+Romance,311,124,0.5526134207348629
+Science Fiction,256,103,0.5351545148803858
+Social Sciences / Society / Politics,320,121,0.5355911790356742
+Sports / Recreation / Games,48,23,0.5739130434782609
+Transportation / Military / War,64,22,0.5064935064935064
+Travel / Geography / Places,312,123,0.5168408826945412
+Western,135,64,0.46588908450704225

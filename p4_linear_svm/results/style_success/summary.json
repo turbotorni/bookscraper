@@ -1,0 +1,251 @@
+{
+  "mode": "style_success",
+  "n_features": 104,
+  "finished": "2026-12-02 17:22:10",
+  "inputs": "104 stylometric features from P3 only (no metadata, no word pairs, no downloads)",
+  "label": "popular T = the group's success_category is successful (popularity score above the category average), F = unsuccessful; all books",
+  "n_train": 7450,
+  "n_train_authors": 3694,
+  "share_T_train": 0.40885906040268455,
+  "n_heldout": 1881,
+  "n_heldout_authors": 916,
+  "cv": {
+    "accuracy": {
+      "mean": 0.5380250010665169,
+      "sd": 0.016805956026323222
+    },
+    "balanced_accuracy": {
+      "mean": 0.5345848111930602,
+      "sd": 0.022503761865754396
+    },
+    "roc_auc": {
+      "mean": 0.5545530789277245,
+      "sd": 0.021938968241435975
+    },
+    "f1_macro": {
+      "mean": 0.5310488137939325,
+      "sd": 0.01975329313051923
+    }
+  },
+  "cv_params_per_fold": [
+    {
+      "svm__C": 0.0001
+    },
+    {
+      "svm__C": 0.01
+    },
+    {
+      "svm__C": 0.1
+    },
+    {
+      "svm__C": 0.001
+    },
+    {
+      "svm__C": 0.01
+    }
+  ],
+  "permutation": {
+    "observed": 0.5382362448634638,
+    "null_mean": 0.5003580050260503,
+    "null_sd": 0.007451165213619559,
+    "null_95th": 0.5123488326565083,
+    "p_value": 0.001996007984031936,
+    "n": 500,
+    "params": {
+      "svm__C": 0.01
+    },
+    "scheme": "T/F shuffled within category; folds and C fixed"
+  },
+  "top_features": [
+    {
+      "direction": "towards T (popular)",
+      "feature": "sent_frac_simple",
+      "mean_weight": 0.1391084731666653,
+      "sd_weight": 0.16636623085727556,
+      "sign_stability": 0.8
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "sent_p90_len",
+      "mean_weight": 0.12949554444037198,
+      "sd_weight": 0.15171454437407528,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "pos_POS",
+      "mean_weight": 0.12458256413876925,
+      "sd_weight": 0.1598425303018704,
+      "sign_stability": 0.8
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "pos_VBD",
+      "mean_weight": 0.11824367664406218,
+      "sd_weight": 0.13272664523158026,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "sent_frac_coord_clause",
+      "mean_weight": 0.08449056362364518,
+      "sd_weight": 0.05419392602861626,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "dep_ccomp",
+      "mean_weight": 0.07762616573360741,
+      "sd_weight": 0.06228155071419935,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "pos_CC",
+      "mean_weight": 0.06451259057491918,
+      "sd_weight": 0.09829732372874686,
+      "sign_stability": 0.6
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "dep_pobj",
+      "mean_weight": 0.06420130647938779,
+      "sd_weight": 0.05161576921048585,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "dep_predet",
+      "mean_weight": 0.054423719818406435,
+      "sd_weight": 0.042264396252990555,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "pos_VBN",
+      "mean_weight": 0.05432900976866859,
+      "sd_weight": 0.03308562133344013,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "lex_ttr_10k",
+      "mean_weight": 0.04943252212784101,
+      "sd_weight": 0.022387356657490292,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards T (popular)",
+      "feature": "pos_VBZ",
+      "mean_weight": 0.04902190735160905,
+      "sd_weight": 0.054782474923666245,
+      "sign_stability": 0.8
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_case",
+      "mean_weight": -0.1408810390298993,
+      "sd_weight": 0.15241385586725537,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_cc",
+      "mean_weight": -0.0651790933116417,
+      "sd_weight": 0.07590925525402609,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_auxpass",
+      "mean_weight": -0.06171674047365744,
+      "sd_weight": 0.03315370818541752,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "pos_JJ",
+      "mean_weight": -0.05632501180702729,
+      "sd_weight": 0.04475666886739503,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_nsubjpass",
+      "mean_weight": -0.050312891296209195,
+      "sd_weight": 0.02638397043632222,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "pos_PDT",
+      "mean_weight": -0.04878642473562232,
+      "sd_weight": 0.03903952134065069,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "read_frac_complex_words",
+      "mean_weight": -0.047176938489445354,
+      "sd_weight": 0.03204998450101824,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "pos_NNP",
+      "mean_weight": -0.04649213615940325,
+      "sd_weight": 0.03266687705249195,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_prt",
+      "mean_weight": -0.04566671741262606,
+      "sd_weight": 0.04472366932016809,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "sent_frac_quoted",
+      "mean_weight": -0.04435669745727386,
+      "sd_weight": 0.021713559415284904,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_det",
+      "mean_weight": -0.043935211336820615,
+      "sd_weight": 0.05700368667379153,
+      "sign_stability": 1.0
+    },
+    {
+      "direction": "towards F (not popular)",
+      "feature": "dep_ROOT",
+      "mean_weight": -0.03891908273693836,
+      "sd_weight": 0.035922304996105575,
+      "sign_stability": 1.0
+    }
+  ],
+  "heldout": {
+    "run_at": "2026-12-02 17:22:16",
+    "C": {
+      "svm__C": 0.001
+    },
+    "accuracy": 0.5459861775651249,
+    "balanced_accuracy": 0.5475032494136927,
+    "balanced_accuracy_ci95": [
+      0.52262831864455,
+      0.5710504163476456
+    ],
+    "roc_auc": 0.5709949798913094,
+    "share_T": 0.4003189792663477,
+    "confusion": {
+      "T_predicted_T": 418,
+      "T_predicted_F": 335,
+      "F_predicted_T": 519,
+      "F_predicted_F": 609
+    },
+    "ci_method": "bootstrap over held-out authors, 1000 resamples",
+    "final_model_top_weights_agree_with_cv": 0.9583333333333334
+  }
+}
