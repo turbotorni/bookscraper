@@ -1,0 +1,7 @@
+﻿book_id_a,title_a,author_a,book_id_b,title_b,author_b,source,full_text_jaccard,minhash_similarity,title_jaccard,author_jaccard,title_contained,high_text_similarity,decision,decision_reason
+12719,Sonnet # 29,"Shakespeare, William",12721,Sonnet #55,"Shakespeare, William",text_lsh+metadata,1.0,1.0,0.5555555555555556,1.0,0,1,merge,Near-identical full text plus supporting metadata
+17352,"The Awakening
+(The Resurrection)","Tolstoy, Leo, graf",1938,Resurrection,"Tolstoy, Leo, graf",metadata,0.020804905150915192,0.01,0.38461538461538464,1.0,1,0,merge,Explicit alternate title and same author (translations included)
+26290,War of the Worlds,"Wells, H. G. (Herbert George)",36,The war of the worlds,"Wells, H. G. (Herbert George)",metadata,0.0,0.0,0.9375,1.0,1,0,merge,Near-identical title and same author
+30143,"Out on the Pampas; Or, The Young Settlers","Henty, G. A. (George Alfred)",6472,"On the Pampas; Or, The Young Settlers","Henty, G. A. (George Alfred)",text_lsh+metadata,0.9339150336146474,0.91,0.8823529411764706,1.0,1,1,merge,High full-text Jaccard with compatible author and title
+32325,The Adventures of Huckleberry Finn (Tom Sawyer's Comrade),"Twain, Mark",76,Adventures of Huckleberry Finn,"Twain, Mark",text_lsh+metadata,0.9633207097570317,0.97,0.5283018867924528,1.0,1,1,merge,High full-text Jaccard with compatible author and title
